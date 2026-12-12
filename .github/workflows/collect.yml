@@ -1,0 +1,70 @@
+name: Collect schedule
+
+on:
+  schedule:
+    - cron: '0 4 * * 1' # Mondays 04:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+env:
+  PAGE_BRANCH: chore/page
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+      - run: npm test
+
+      # Fails (and publishes nothing) if the page layout changed and arenas can't be read.
+      - name: Scrape upcoming games
+        run: npm run scrape
+
+      - name: Build site
+        run: npm run build
+
+      - name: Publish to ${{ env.PAGE_BRANCH }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if git ls-remote --exit-code --heads origin "$PAGE_BRANCH" > /dev/null; then
+            git fetch --depth=1 origin "$PAGE_BRANCH"
+            git worktree add -B "$PAGE_BRANCH" pages "origin/$PAGE_BRANCH"
+          else
+            git worktree add --orphan -b "$PAGE_BRANCH" pages
+          fi
+
+          rsync -a --delete --exclude .git dist/ pages/
+          touch pages/.nojekyll
+
+          cd pages
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes to publish."
+            exit 0
+          fi
+          git commit -m "chore: update schedule data $(date -u +%F)" -m "Source: ${GITHUB_SHA}"
+          git push origin "$PAGE_BRANCH"
+
+      - name: Summary
+        run: |
+          node -e '
+            const d = require("./dist/data/games.json");
+            const known = d.games.filter((g) => g.arenaId).length;
+            console.log(`### ${d.games.length} upcoming games, ${known} with arena, ${d.arenas.length} arenas`);
+          ' >> "$GITHUB_STEP_SUMMARY"
