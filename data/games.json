@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T21:43:56.941Z",
+ "generatedAt": "2026-12-12T22:11:56.147Z",
  "season": "2026-27",
  "leagues": [
   {
@@ -1743,7 +1743,7 @@
    "league": "u14",
    "date": "2027-01-16",
    "time": "11:10",
-   "arenaId": null,
+   "arenaId": "kapfenberg-stadthalle",
    "home": "KSV Eishockey Juniors",
    "away": "EC Lower Austria Stars",
    "homeShort": "KSV",
@@ -4479,7 +4479,7 @@
    "league": "u14",
    "date": "2027-02-20",
    "time": "11:40",
-   "arenaId": null,
+   "arenaId": "zeltweg-aichfeldhalle",
    "home": "EV Zeltweg-Murtal Lions",
    "away": "EC iDM VSV",
    "homeShort": "EVZ",
