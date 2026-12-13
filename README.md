@@ -19,7 +19,7 @@ Upcoming ÖEHV games (U12–U20, DEBL, DEBL2) **per arena**, scraped weekly from
 - **PWA**: `web/public/manifest.webmanifest`, `sw.js` and `icons/` make the site installable and
   usable offline (network first for `games.json` and pages, cache first for assets). Bump `VERSION` in
   `sw.js` to invalidate old caches. The service worker is only registered in production builds.
-- **Action** (`.github/workflows/collect.yml`): every Monday 04:00 UTC (and manually),
+- **Action** (`.github/workflows/collect.yml`): every Thursday 04:00 UTC (and manually),
   scrape → test → build → commit `dist/` (site + `data/games.json`) to branch `chore/page`.
   GitHub Pages serves that branch.
 
