@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T22:11:56.147Z",
+ "generatedAt": "2026-12-13T09:22:39.534Z",
  "season": "2026-27",
  "leagues": [
   {
@@ -189,12 +189,6 @@
    "name": "Stadthalle"
   },
   {
-   "id": "villach-stadthalle-2",
-   "label": "Villach - Stadthalle 2",
-   "city": "Villach",
-   "name": "Stadthalle 2"
-  },
-  {
    "id": "wien-neuro-io-arena-halle-2",
    "label": "Wien - neuro.io arena Halle 2",
    "city": "Wien",
@@ -226,66 +220,6 @@
   }
  ],
  "games": [
-  {
-   "id": "cba26051-26e8-47fe-a150-15511c6c7098",
-   "league": "debl",
-   "date": "2026-12-12",
-   "time": "13:15",
-   "arenaId": "klagenfurt-heidi-horten-arena",
-   "home": "EC-KAC Frauen",
-   "away": "HDK Maribor",
-   "homeShort": "KAC",
-   "awayShort": "HKM",
-   "url": "https://www.eishockey.at/game-center/debl/spiel/cba26051-26e8-47fe-a150-15511c6c7098?saison=22297"
-  },
-  {
-   "id": "940b5a86-80e8-45ea-a965-902a56470b44",
-   "league": "u12",
-   "date": "2026-12-12",
-   "time": "13:30",
-   "arenaId": "linz-linz-ag-eisarena-a",
-   "home": "Black Wings Linz",
-   "away": "Frisch Saftig Steirisch Graz 99 Juniors",
-   "homeShort": "BWL",
-   "awayShort": "99J",
-   "url": "https://www.eishockey.at/game-center/u12/spiel/940b5a86-80e8-45ea-a965-902a56470b44?saison=21582"
-  },
-  {
-   "id": "c74b4e14-e47d-46df-9f28-d8dc5508dc4d",
-   "league": "debl2",
-   "date": "2026-12-12",
-   "time": "14:15",
-   "arenaId": "graz-merkur-eisstadion-halle-a",
-   "home": "Graz99ers Huskies III",
-   "away": "SPG Kitzbühel/Kufstein",
-   "homeShort": "99H",
-   "awayShort": "KEC",
-   "url": "https://www.eishockey.at/game-center/debl2/spiel/c74b4e14-e47d-46df-9f28-d8dc5508dc4d?saison=22326"
-  },
-  {
-   "id": "72c8bd10-94d7-4634-be17-cd5c4b8b4697",
-   "league": "debl",
-   "date": "2026-12-12",
-   "time": "15:15",
-   "arenaId": "villach-stadthalle-2",
-   "home": "Villach Lady Hawks II",
-   "away": "MAC Marilyn Budapest",
-   "homeShort": "VLH",
-   "awayShort": "MAC",
-   "url": "https://www.eishockey.at/game-center/debl/spiel/72c8bd10-94d7-4634-be17-cd5c4b8b4697?saison=22297"
-  },
-  {
-   "id": "d444aa64-df21-428b-8fa3-88279fb8b146",
-   "league": "u12",
-   "date": "2026-12-12",
-   "time": "16:40",
-   "arenaId": "innsbruck-tiwag-arena",
-   "home": "HC TIWAG Innsbruck",
-   "away": "EC iDM VSV",
-   "homeShort": "HCI",
-   "awayShort": "VSV",
-   "url": "https://www.eishockey.at/game-center/u12/spiel/d444aa64-df21-428b-8fa3-88279fb8b146?saison=21582"
-  },
   {
    "id": "a8ac2c3a-a808-47de-95f1-60aadcf3be37",
    "league": "u12",
@@ -423,7 +357,7 @@
    "league": "u14",
    "date": "2026-12-19",
    "time": "11:10",
-   "arenaId": "kapfenberg-stadthalle",
+   "arenaId": null,
    "home": "KSV Eishockey Juniors",
    "away": "Frisch Saftig Steirisch Graz 99 Juniors",
    "homeShort": "KSV",
@@ -651,7 +585,7 @@
    "league": "u16",
    "date": "2026-12-19",
    "time": "17:55",
-   "arenaId": "linz-linz-ag-eisarena-a",
+   "arenaId": null,
    "home": "Black Wings Linz",
    "away": "EC-KAC",
    "homeShort": "BWL",
@@ -1023,7 +957,7 @@
    "league": "u16",
    "date": "2027-01-06",
    "time": "16:00",
-   "arenaId": "linz-linz-ag-eisarena-a",
+   "arenaId": null,
    "home": "Black Wings Linz",
    "away": "EC Red Bull Salzburg",
    "homeShort": "BWL",
@@ -3219,7 +3153,7 @@
    "league": "u14",
    "date": "2027-01-30",
    "time": null,
-   "arenaId": null,
+   "arenaId": "klagenfurt-sepp-puschnig-halle",
    "home": "EC-KAC",
    "away": "EC Lower Austria Stars",
    "homeShort": "KAC",

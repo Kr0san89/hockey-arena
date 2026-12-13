@@ -4,10 +4,13 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Kommende Eishockey-Spiele (ÖEHV Nachwuchs, DEBL, DEBL2) nach Spielort." />
+    <meta name="theme-color" content="#0d2240" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icons/icon.svg" />
     <title>Hockey Arena – Spiele nach Spielort</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏒</text></svg>" />
-    <script type="module" crossorigin src="./assets/index--gRORBJ2.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D8bZ4r_Z.css">
+    <script type="module" crossorigin src="./assets/index-Cs9KQyWu.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-RL_Pz31l.css">
   </head>
   <body>
     <header class="site-header">
@@ -20,8 +23,11 @@
     <main class="wrap layout">
       <aside class="arenas" aria-labelledby="arenas-title">
         <h2 id="arenas-title">Spielorte</h2>
-        <input id="arena-search" type="search" placeholder="Ort oder Halle suchen …" autocomplete="off" aria-label="Spielort suchen" />
-        <nav id="arena-list" class="arena-list"></nav>
+        <button type="button" id="arena-toggle" class="arena-toggle" aria-expanded="false" aria-controls="arena-panel"></button>
+        <div id="arena-panel" class="arena-panel">
+          <input id="arena-search" type="search" placeholder="Ort oder Halle suchen …" autocomplete="off" aria-label="Spielort suchen" />
+          <nav id="arena-list" class="arena-list"></nav>
+        </div>
       </aside>
 
       <section class="games" aria-live="polite">
