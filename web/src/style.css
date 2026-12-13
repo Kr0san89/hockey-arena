@@ -81,6 +81,12 @@ h2 {
   display: flex;
   flex-direction: column;
 }
+.arena-panel {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
 #arena-search {
   width: 100%;
   font: inherit;
@@ -147,6 +153,10 @@ h2 {
 .arena.active .count {
   background: rgba(255, 255, 255, 0.18);
   color: #fff;
+}
+
+.arena-toggle {
+  display: none;
 }
 
 /* Games */
@@ -287,8 +297,58 @@ h2 {
     grid-template-columns: 1fr;
   }
   .arenas {
-    position: static;
-    max-height: 50vh;
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    max-height: none;
+    padding: 6px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(13, 34, 64, 0.08);
+  }
+  .arenas h2 {
+    display: none;
+  }
+  .arena-toggle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    font: inherit;
+    font-weight: 600;
+    color: inherit;
+    background: none;
+    border: 0;
+    padding: 10px 8px;
+    cursor: pointer;
+    text-align: left;
+  }
+  .arena-toggle-label {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .chev {
+    transition: transform 0.15s;
+    color: var(--muted);
+  }
+  .arenas.open .chev {
+    transform: rotate(180deg);
+  }
+  .arena-panel {
+    display: none;
+    min-height: 0;
+    padding: 4px 6px 6px;
+  }
+  .arenas.open .arena-panel {
+    display: flex;
+    flex-direction: column;
+  }
+  .arena-list {
+    max-height: 55vh;
+  }
+  .arena {
+    padding: 6px 10px;
   }
   .game {
     grid-template-columns: 3.2rem auto 1fr;

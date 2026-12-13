@@ -38,9 +38,27 @@ async function main() {
     history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
   }
 
+  const aside = document.querySelector<HTMLElement>('.arenas')!;
+  const toggle = $<HTMLButtonElement>('arena-toggle');
+  function setOpen(open: boolean) {
+    aside.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+  }
+  function updateToggle() {
+    let text = 'Spielort wählen';
+    if (state.arena === TBA_ID) text = 'Spielort noch nicht bekannt';
+    else if (state.arena) text = data.arenas.find((a) => a.id === state.arena)?.label ?? text;
+    toggle.innerHTML = `<span class="arena-toggle-label">📍 <span></span></span><span class="chev" aria-hidden="true">▾</span>`;
+    toggle.querySelector('.arena-toggle-label span')!.textContent = text;
+  }
+  toggle.addEventListener('click', () => setOpen(!aside.classList.contains('open')));
+  setOpen(!state.arena);
+
   function render() {
+    updateToggle();
     renderArenaList($('arena-list'), data, state.leagues, state.arena, state.query, (id) => {
       state.arena = id;
+      setOpen(false);
       syncUrl();
       render();
       if (window.matchMedia('(max-width: 800px)').matches) $('games-head').scrollIntoView({ behavior: 'smooth' });

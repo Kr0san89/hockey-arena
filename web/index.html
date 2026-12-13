@@ -21,8 +21,11 @@
     <main class="wrap layout">
       <aside class="arenas" aria-labelledby="arenas-title">
         <h2 id="arenas-title">Spielorte</h2>
-        <input id="arena-search" type="search" placeholder="Ort oder Halle suchen …" autocomplete="off" aria-label="Spielort suchen" />
-        <nav id="arena-list" class="arena-list"></nav>
+        <button type="button" id="arena-toggle" class="arena-toggle" aria-expanded="false" aria-controls="arena-panel"></button>
+        <div id="arena-panel" class="arena-panel">
+          <input id="arena-search" type="search" placeholder="Ort oder Halle suchen …" autocomplete="off" aria-label="Spielort suchen" />
+          <nav id="arena-list" class="arena-list"></nav>
+        </div>
       </aside>
 
       <section class="games" aria-live="polite">
