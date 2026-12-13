@@ -68,3 +68,9 @@ async function main() {
 main().catch((err: Error) => {
   $('game-list').innerHTML = `<p class="empty error">${err.message}</p>`;
 });
+
+if ('serviceWorker' in navigator && import.meta.env.PROD) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  });
+}

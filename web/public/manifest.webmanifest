@@ -1,0 +1,15 @@
+{
+  "name": "Hockey Arena – Spiele nach Spielort",
+  "short_name": "Hockey Arena",
+  "description": "Kommende Eishockey-Spiele (ÖEHV Nachwuchs, DEBL, DEBL2) nach Spielort.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f7fb",
+  "theme_color": "#0d2240",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/icon-maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}

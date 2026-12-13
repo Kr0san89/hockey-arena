@@ -16,6 +16,9 @@ Upcoming ÖEHV games (U12–U20, DEBL, DEBL2) **per arena**, scraped weekly from
   Arenas shown as "Noch nicht bekannt" on eishockey.at are normal for games weeks ahead.
 - **Site** (`web/`): Vite + TypeScript, no framework. Pick an arena, filter by category.
   The selection is kept in the URL, e.g. `?arena=innsbruck-tiwag-arena&liga=u12,u14`.
+- **PWA**: `web/public/manifest.webmanifest`, `sw.js` and `icons/` make the site installable and
+  usable offline (network first for `games.json` and pages, cache first for assets). Bump `VERSION` in
+  `sw.js` to invalidate old caches. The service worker is only registered in production builds.
 - **Action** (`.github/workflows/collect.yml`): every Monday 04:00 UTC (and manually),
   scrape → test → build → commit `dist/` (site + `data/games.json`) to branch `chore/page`.
   GitHub Pages serves that branch.
