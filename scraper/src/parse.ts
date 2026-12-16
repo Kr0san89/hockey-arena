@@ -1,6 +1,7 @@
 import { asElement, className, elements, parseRows, textOf } from './rsc.ts';
 
-const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
+/** Game ids: hockeydata uuid, or e.g. "icehl-8360" for the ICE Hockey League. */
+const GAME_ID = /^(?:[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}|[a-z]+-\d+)$/;
 const DATE_TIME = /(\d{2})\.(\d{2})\.(\d{4})(?:\s*·\s*(\d{1,2}:\d{2}))?/;
 
 export interface TeamRef {
@@ -9,8 +10,8 @@ export interface TeamRef {
 }
 
 export interface LeaguePage {
-  /** hockeydata division id used in `?saison=` of team and game links. */
-  seasonId: string;
+  /** Division id used in `?saison=` of team and game links; null if the season has no schedule (yet). */
+  seasonId: string | null;
   teams: TeamRef[];
 }
 
@@ -50,7 +51,7 @@ function padTime(t: string | undefined): string | null {
   return `${h.padStart(2, '0')}:${min}`;
 }
 
-/** League schedule page: list of teams (from the team filter) and the internal season id. */
+/** League page: list of teams (from the team filter) and the internal season id. */
 export function parseLeague(payload: string, league: string): LeaguePage {
   const els = elements(parseRows(payload));
   const teams = new Map<number, TeamRef>();
@@ -61,17 +62,19 @@ export function parseLeague(payload: string, league: string): LeaguePage {
       if (t && typeof t.id === 'number' && typeof t.name === 'string') teams.set(t.id, { id: t.id, name: t.name });
     }
   }
-  const seasonId = new RegExp(`/game-center/${league}/(?:team|spiel)/[^"?]+\\?saison=(\\d+)`).exec(payload)?.[1];
-  if (!seasonId) throw new Error(`${league}: no season id found on league page`);
+  const seasonId = new RegExp(`/game-center/${league}/(?:team|spiel)/[^"?]+\\?saison=(\\d+)`).exec(payload)?.[1] ?? null;
   return { seasonId, teams: [...teams.values()] };
 }
 
-/** Team page: every game of the team's season, one `<li>` keyed by the game uuid. */
-export function parseTeamPage(payload: string): ScheduleRow[] {
-  // The page renders the schedule more than once (e.g. compact + full list): dedupe by uuid.
+/**
+ * Game list, one `<li>` keyed by the game id: a team page (the team's whole season) or a
+ * league page (with `&spiele=<n>` the whole season of the league).
+ */
+export function parseSchedule(payload: string): ScheduleRow[] {
+  // The page renders the schedule more than once (e.g. compact + full list): dedupe by game id.
   const rows = new Map<string, ScheduleRow>();
   for (const li of elements(parseRows(payload))) {
-    if (li.type !== 'li' || !li.key || !UUID.test(li.key) || rows.has(li.key)) continue;
+    if (li.type !== 'li' || !li.key || !GAME_ID.test(li.key) || rows.has(li.key)) continue;
     const inner = elements([li.props.children]);
     const dt = DATE_TIME.exec(textOf(li));
     if (!dt) continue;
@@ -96,7 +99,8 @@ export function parseTeamPage(payload: string): ScheduleRow[] {
 const TBA = /noch nicht bekannt/i;
 
 function cleanArena(text: string): string {
-  return text.replace(/\s*·\s*[\d.]+\s*Zuschauer\s*$/i, '').trim();
+  // Attendance may use a no-break space as thousands separator ("1 146 Zuschauer").
+  return text.replace(/\s*·\s*[\d.\s]+Zuschauer\s*$/i, '').trim();
 }
 
 /** Game detail page: teams, date/time and arena. */

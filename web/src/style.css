@@ -8,10 +8,16 @@
   --red: #c8102e;
   --radius: 10px;
   --u12: #2f80ed;
+  --u13: #1279a8;
   --u14: #0e9f8e;
+  --u15: #2e8b57;
   --u16: #7b61ff;
+  --u17: #a35d00;
   --u18: #e07b00;
   --u20: #c8102e;
+  --l-ice: #13315c; /* not --ice: that is the page background */
+  --alps: #5d6d7e;
+  --oeel: #8b5a2b;
   --debl: #b8327a;
   --debl2: #8a4fb0;
   color-scheme: light;
@@ -202,10 +208,16 @@ h2 {
 }
 
 .league-u12 { --c: var(--u12); }
+.league-u13 { --c: var(--u13); }
 .league-u14 { --c: var(--u14); }
+.league-u15 { --c: var(--u15); }
 .league-u16 { --c: var(--u16); }
+.league-u17 { --c: var(--u17); }
 .league-u18 { --c: var(--u18); }
 .league-u20 { --c: var(--u20); }
+.league-ice { --c: var(--l-ice); }
+.league-alps { --c: var(--alps); }
+.league-oeel { --c: var(--oeel); }
 .league-debl { --c: var(--debl); }
 .league-debl2 { --c: var(--debl2); }
 
