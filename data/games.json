@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T09:22:39.534Z",
+ "generatedAt": "2026-12-17T08:38:59.428Z",
  "season": "2026-27",
  "leagues": [
   {
@@ -21,6 +21,18 @@
   {
    "slug": "u20",
    "label": "U20"
+  },
+  {
+   "slug": "ice",
+   "label": "ICE"
+  },
+  {
+   "slug": "alps",
+   "label": "Alps"
+  },
+  {
+   "slug": "oeel",
+   "label": "ÖEL"
   },
   {
    "slug": "debl",
@@ -57,6 +69,12 @@
    "name": "Intercable Arena"
   },
   {
+   "id": "budapest-kissstadion-mac",
+   "label": "Budapest - Kissstadion (MAC)",
+   "city": "Budapest",
+   "name": "Kissstadion (MAC)"
+  },
+  {
    "id": "budapest-tuskecsarnok-bja",
    "label": "Budapest - Tüskecsarnok (BJA)",
    "city": "Budapest",
@@ -75,6 +93,12 @@
    "name": "Vasas Jégcentrum"
   },
   {
+   "id": "dornbirn-messestadion",
+   "label": "Dornbirn - Messestadion",
+   "city": "Dornbirn",
+   "name": "Messestadion"
+  },
+  {
    "id": "feldkirch-vorarlberghalle",
    "label": "Feldkirch - Vorarlberghalle",
    "city": "Feldkirch",
@@ -87,6 +111,12 @@
    "name": "Eis Arena 2"
   },
   {
+   "id": "gmunden-eishalle",
+   "label": "Gmunden - Eishalle",
+   "city": "Gmunden",
+   "name": "Eishalle"
+  },
+  {
    "id": "graz-merkur-eisstadion-halle-a",
    "label": "Graz - Merkur Eisstadion (Halle A)",
    "city": "Graz",
@@ -97,6 +127,12 @@
    "label": "Graz - Merkur Eisstadion (Halle B)",
    "city": "Graz",
    "name": "Merkur Eisstadion (Halle B)"
+  },
+  {
+   "id": "hohenems-eisstadion",
+   "label": "Hohenems - Eisstadion",
+   "city": "Hohenems",
+   "name": "Eisstadion"
   },
   {
    "id": "innsbruck-tiwag-arena",
@@ -147,16 +183,34 @@
    "name": "Eisarena"
   },
   {
+   "id": "kundl-eisarena",
+   "label": "Kundl - Eisarena",
+   "city": "Kundl",
+   "name": "Eisarena"
+  },
+  {
    "id": "linz-linz-ag-eisarena-a",
    "label": "Linz - LINZ AG Eisarena A",
    "city": "Linz",
    "name": "LINZ AG Eisarena A"
   },
   {
+   "id": "lustenau-rheinhalle",
+   "label": "Lustenau - Rheinhalle",
+   "city": "Lustenau",
+   "name": "Rheinhalle"
+  },
+  {
    "id": "miskolc-miskolci-jegcsarnok-rink-1",
    "label": "Miskolc - Miskolci Jégcsarnok - Rink 1",
    "city": "Miskolc",
    "name": "Miskolci Jégcsarnok - Rink 1"
+  },
+  {
+   "id": "salzburg-red-bull-akademie-ice1",
+   "label": "Salzburg - Red Bull Akademie ICE1",
+   "city": "Salzburg",
+   "name": "Red Bull Akademie ICE1"
   },
   {
    "id": "salzburg-red-bull-akademie-ice2",
@@ -187,6 +241,24 @@
    "label": "Villach - Stadthalle",
    "city": "Villach",
    "name": "Stadthalle"
+  },
+  {
+   "id": "villach-stadthalle-2",
+   "label": "Villach - Stadthalle 2",
+   "city": "Villach",
+   "name": "Stadthalle 2"
+  },
+  {
+   "id": "wattens-alpenstadion",
+   "label": "Wattens - Alpenstadion",
+   "city": "Wattens",
+   "name": "Alpenstadion"
+  },
+  {
+   "id": "wien-heumarkt-eislaufplatz",
+   "label": "Wien - Heumarkt Eislaufplatz",
+   "city": "Wien",
+   "name": "Heumarkt Eislaufplatz"
   },
   {
    "id": "wien-neuro-io-arena-halle-2",
@@ -221,76 +293,52 @@
  ],
  "games": [
   {
-   "id": "a8ac2c3a-a808-47de-95f1-60aadcf3be37",
-   "league": "u12",
-   "date": "2026-12-13",
-   "time": "11:30",
-   "arenaId": "linz-linz-ag-eisarena-a",
-   "home": "Black Wings Linz",
-   "away": "HC Ferlach",
-   "homeShort": "BWL",
-   "awayShort": "HCF",
-   "url": "https://www.eishockey.at/game-center/u12/spiel/a8ac2c3a-a808-47de-95f1-60aadcf3be37?saison=21582"
+   "id": "9a946038-1896-4580-80f2-771e59c9711f",
+   "league": "alps",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "arenaId": "klagenfurt-heidi-horten-arena",
+   "home": "EC-KAC Future Team",
+   "away": "HC Gherdeina valgardena.it",
+   "homeShort": "KFT",
+   "awayShort": "GHE",
+   "url": "https://www.eishockey.at/game-center/alps/spiel/9a946038-1896-4580-80f2-771e59c9711f?saison=21947"
   },
   {
-   "id": "5501bd17-ecba-4405-b3f4-94a48742ab5d",
-   "league": "u12",
-   "date": "2026-12-13",
-   "time": "11:40",
-   "arenaId": "innsbruck-tiwag-arena",
-   "home": "HC TIWAG Innsbruck",
-   "away": "EC iDM VSV",
-   "homeShort": "HCI",
-   "awayShort": "VSV",
-   "url": "https://www.eishockey.at/game-center/u12/spiel/5501bd17-ecba-4405-b3f4-94a48742ab5d?saison=21582"
+   "id": "b9b0bddd-f3ea-4254-84e0-0870c97d04b1",
+   "league": "alps",
+   "date": "2026-12-17",
+   "time": "19:30",
+   "arenaId": "kitzbuhel-sportpark",
+   "home": "Adler Stadtwerke Kitzbühel",
+   "away": "Red Bull Hockey Juniors",
+   "homeShort": "KEC",
+   "awayShort": "RBJ",
+   "url": "https://www.eishockey.at/game-center/alps/spiel/b9b0bddd-f3ea-4254-84e0-0870c97d04b1?saison=21947"
   },
   {
-   "id": "79627a7b-6a5a-46f3-b87b-50eff8a3a108",
-   "league": "debl",
-   "date": "2026-12-13",
-   "time": "14:15",
-   "arenaId": "linz-linz-ag-eisarena-a",
-   "home": "Sportunion DHC IceCats Linz AG",
-   "away": "Hokejski Klub Siscia",
-   "homeShort": "ICE",
-   "awayShort": "HKS",
-   "url": "https://www.eishockey.at/game-center/debl/spiel/79627a7b-6a5a-46f3-b87b-50eff8a3a108?saison=22297"
+   "id": "ee4bf84e-3300-4557-8ee7-72cd9a62eabf",
+   "league": "alps",
+   "date": "2026-12-17",
+   "time": "19:30",
+   "arenaId": "zell-am-see-hockey-arena",
+   "home": "EK Die Zeller Eisbären",
+   "away": "Sportivi Ghiaccio Cortina",
+   "homeShort": "EKZ",
+   "awayShort": "SGC",
+   "url": "https://www.eishockey.at/game-center/alps/spiel/ee4bf84e-3300-4557-8ee7-72cd9a62eabf?saison=21947"
   },
   {
-   "id": "bc504aee-7783-48bc-b81a-f9a0a85915e3",
-   "league": "debl",
-   "date": "2026-12-13",
-   "time": "15:45",
-   "arenaId": "graz-merkur-eisstadion-halle-a",
-   "home": "Graz99ers Huskies II",
-   "away": "MAC Marilyn Budapest",
-   "homeShort": "99H",
-   "awayShort": "MAC",
-   "url": "https://www.eishockey.at/game-center/debl/spiel/bc504aee-7783-48bc-b81a-f9a0a85915e3?saison=22297"
-  },
-  {
-   "id": "214d8dcf-61ca-4293-85d0-cefbce66edaf",
+   "id": "88458fd9-e6bd-4389-9988-1c7e3ec44ac1",
    "league": "u20",
-   "date": "2026-12-16",
-   "time": "17:30",
-   "arenaId": "salzburg-red-bull-akademie-ice2",
-   "home": "EC Red Bull Salzburg",
-   "away": "Icehawks Hockey Club",
-   "homeShort": "RBS",
-   "awayShort": "IHC",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/214d8dcf-61ca-4293-85d0-cefbce66edaf?saison=21488"
-  },
-  {
-   "id": "b8279e53-36fa-4058-a220-5c8af53266e0",
-   "league": "u14",
    "date": "2026-12-18",
-   "time": "17:30",
-   "arenaId": "kapfenberg-stadthalle",
-   "home": "KSV Eishockey Juniors",
-   "away": "EV Zeltweg-Murtal Lions",
-   "homeShort": "KSV",
-   "awayShort": "EVZ",
-   "url": "https://www.eishockey.at/game-center/u14/spiel/b8279e53-36fa-4058-a220-5c8af53266e0?saison=21579"
+   "time": "15:00",
+   "arenaId": "budapest-ute-szilagyi-utcai-jegcsarnok",
+   "home": "Ujpesti Jegkorong Akademia",
+   "away": "Hiti Academy Bled Hawks",
+   "homeShort": "UJA",
+   "awayShort": "HABH",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/88458fd9-e6bd-4389-9988-1c7e3ec44ac1?saison=21488"
   },
   {
    "id": "0037d6dd-8b34-46b8-8609-bf269b944b48",
@@ -305,6 +353,30 @@
    "url": "https://www.eishockey.at/game-center/u20/spiel/0037d6dd-8b34-46b8-8609-bf269b944b48?saison=21488"
   },
   {
+   "id": "a983f045-f892-406a-855f-22db121c031c",
+   "league": "oeel",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "arenaId": "wien-heumarkt-eislaufplatz",
+   "home": "Wiener Eislauf-Verein",
+   "away": "ASKÖ Grizzlies Linz",
+   "homeShort": "WEV",
+   "awayShort": "AGL",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/a983f045-f892-406a-855f-22db121c031c?saison=21405"
+  },
+  {
+   "id": "63a75b6d-aebb-4633-b49c-aa964e3e3920",
+   "league": "oeel",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "arenaId": "graz-merkur-eisstadion-halle-a",
+   "home": "ATSE Graz - Eishockey",
+   "away": "KSV Kängurus",
+   "homeShort": "ATSE",
+   "awayShort": "KSV",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/63a75b6d-aebb-4633-b49c-aa964e3e3920?saison=21405"
+  },
+  {
    "id": "b5fc9c30-214e-4bbb-a646-a47d45591fcd",
    "league": "u20",
    "date": "2026-12-18",
@@ -317,16 +389,52 @@
    "url": "https://www.eishockey.at/game-center/u20/spiel/b5fc9c30-214e-4bbb-a646-a47d45591fcd?saison=21488"
   },
   {
-   "id": "88458fd9-e6bd-4389-9988-1c7e3ec44ac1",
-   "league": "u20",
+   "id": "icehl-8367",
+   "league": "ice",
    "date": "2026-12-18",
-   "time": null,
-   "arenaId": null,
-   "home": "Ujpesti Jegkorong Akademia",
-   "away": "Hiti Academy Bled Hawks",
-   "homeShort": "UJA",
-   "awayShort": "HABH",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/88458fd9-e6bd-4389-9988-1c7e3ec44ac1?saison=21488"
+   "time": "19:15",
+   "arenaId": "villach-stadthalle",
+   "home": "EC iDM Wärmepumpen VSV",
+   "away": "HCB Südtirol Alperia",
+   "homeShort": "VSV",
+   "awayShort": "HCB",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8367?saison=2026"
+  },
+  {
+   "id": "icehl-8369",
+   "league": "ice",
+   "date": "2026-12-18",
+   "time": "19:15",
+   "arenaId": "innsbruck-tiwag-arena",
+   "home": "HC TIWAG Innsbruck - Die Haie",
+   "away": "EC-KAC",
+   "homeShort": "HCI",
+   "awayShort": "KAC",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8369?saison=2026"
+  },
+  {
+   "id": "icehl-8480",
+   "league": "ice",
+   "date": "2026-12-18",
+   "time": "19:15",
+   "arenaId": "salzburg-volksgarten-eisarena",
+   "home": "EC Red Bull Salzburg",
+   "away": "Steinbach Black Wings Linz",
+   "homeShort": "RBS",
+   "awayShort": "BWL",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8480?saison=2026"
+  },
+  {
+   "id": "7603973b-e2d6-407f-829e-02dbe7ad9dab",
+   "league": "oeel",
+   "date": "2026-12-18",
+   "time": "19:30",
+   "arenaId": "wattens-alpenstadion",
+   "home": "WSG Swarovski Wattens - Penguins",
+   "away": "EHC Lustenau",
+   "homeShort": "WSG",
+   "awayShort": "EHC",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/7603973b-e2d6-407f-829e-02dbe7ad9dab?saison=21405"
   },
   {
    "id": "914eed35-9fa4-4901-abe0-d0b539095ef8",
@@ -357,7 +465,7 @@
    "league": "u14",
    "date": "2026-12-19",
    "time": "11:10",
-   "arenaId": null,
+   "arenaId": "kapfenberg-stadthalle",
    "home": "KSV Eishockey Juniors",
    "away": "Frisch Saftig Steirisch Graz 99 Juniors",
    "homeShort": "KSV",
@@ -581,11 +689,35 @@
    "url": "https://www.eishockey.at/game-center/debl/spiel/a291bd7b-9295-4a98-9a36-acb2bd35bb3b?saison=22297"
   },
   {
+   "id": "c29754c4-894c-4e0b-b154-eca906ea9014",
+   "league": "debl",
+   "date": "2026-12-19",
+   "time": "17:25",
+   "arenaId": "budapest-kissstadion-mac",
+   "home": "MAC Marilyn Budapest",
+   "away": "EAC Women Capitals",
+   "homeShort": "MAC",
+   "awayShort": "EAC",
+   "url": "https://www.eishockey.at/game-center/debl/spiel/c29754c4-894c-4e0b-b154-eca906ea9014?saison=22297"
+  },
+  {
+   "id": "e7ced2bd-48b4-44de-8b02-f77473dfba1d",
+   "league": "oeel",
+   "date": "2026-12-19",
+   "time": "17:30",
+   "arenaId": "kufstein-eisarena",
+   "home": "HC Kufstein",
+   "away": "EHC Kundl",
+   "homeShort": "HCK",
+   "awayShort": "KUN",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/e7ced2bd-48b4-44de-8b02-f77473dfba1d?saison=21405"
+  },
+  {
    "id": "ebd14cff-edc5-4d64-a3dc-7f1ef85e7754",
    "league": "u16",
    "date": "2026-12-19",
    "time": "17:55",
-   "arenaId": null,
+   "arenaId": "linz-linz-ag-eisarena-a",
    "home": "Black Wings Linz",
    "away": "EC-KAC",
    "homeShort": "BWL",
@@ -603,6 +735,42 @@
    "homeShort": "VIC",
    "awayShort": "RBS",
    "url": "https://www.eishockey.at/game-center/u20/spiel/ee5c1158-2324-4a11-9c55-4340d5f95f86?saison=21488"
+  },
+  {
+   "id": "f04ee93e-14f5-47b5-9dbc-8187388f273f",
+   "league": "debl2",
+   "date": "2026-12-19",
+   "time": "18:30",
+   "arenaId": "villach-stadthalle-2",
+   "home": "VSV Lady Hawks III",
+   "away": "DEC Salzburg Eagles",
+   "homeShort": "VSV",
+   "awayShort": "SBG",
+   "url": "https://www.eishockey.at/game-center/debl2/spiel/f04ee93e-14f5-47b5-9dbc-8187388f273f?saison=22326"
+  },
+  {
+   "id": "f8797ed6-b7cc-43be-823e-54e95f10498b",
+   "league": "oeel",
+   "date": "2026-12-19",
+   "time": "18:30",
+   "arenaId": "gmunden-eishalle",
+   "home": "UEHV CAM4DENT Sharks Gmunden",
+   "away": "ATSE Graz - Eishockey",
+   "homeShort": "TSG",
+   "awayShort": "ATSE",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/f8797ed6-b7cc-43be-823e-54e95f10498b?saison=21405"
+  },
+  {
+   "id": "27c2de75-eae2-4958-9deb-4e2d201e7945",
+   "league": "oeel",
+   "date": "2026-12-19",
+   "time": "18:30",
+   "arenaId": "kapfenberg-stadthalle",
+   "home": "KSV Kängurus",
+   "away": "HDK Maribor",
+   "homeShort": "KSV",
+   "awayShort": "MAR",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/27c2de75-eae2-4958-9deb-4e2d201e7945?saison=21405"
   },
   {
    "id": "09d27f67-1487-4617-85ed-8a59d5962a4a",
@@ -653,6 +821,42 @@
    "url": "https://www.eishockey.at/game-center/u18/spiel/6675ea18-6d54-4798-81e2-3c1a7e4ff943?saison=21491"
   },
   {
+   "id": "4f1b6878-a60c-4c8d-94b3-aa22e04b4059",
+   "league": "u20",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "arenaId": "szekesfehervar-met-arena",
+   "home": "Fehervar Hockey Academy 19",
+   "away": "Alps Ice Academy",
+   "homeShort": "FEHA19",
+   "awayShort": "AIA",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/4f1b6878-a60c-4c8d-94b3-aa22e04b4059?saison=21488"
+  },
+  {
+   "id": "17fbe5a2-27fe-4f11-940e-60b0d336a421",
+   "league": "alps",
+   "date": "2026-12-19",
+   "time": "19:15",
+   "arenaId": "salzburg-volksgarten-eisarena",
+   "home": "Red Bull Hockey Juniors",
+   "away": "HC Migross Asiago",
+   "homeShort": "RBJ",
+   "awayShort": "HCA",
+   "url": "https://www.eishockey.at/game-center/alps/spiel/17fbe5a2-27fe-4f11-940e-60b0d336a421?saison=21947"
+  },
+  {
+   "id": "03483e90-fa75-4488-8779-02ab9cfde7e2",
+   "league": "oeel",
+   "date": "2026-12-19",
+   "time": "19:30",
+   "arenaId": "dornbirn-messestadion",
+   "home": "Dornbirner Eishockey Club",
+   "away": "SC Samina Hohenems",
+   "homeShort": "DEC",
+   "awayShort": "SCH",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/03483e90-fa75-4488-8779-02ab9cfde7e2?saison=21405"
+  },
+  {
    "id": "575940ca-27d2-49e9-8a27-0523c74b73c7",
    "league": "debl2",
    "date": "2026-12-19",
@@ -663,30 +867,6 @@
    "homeShort": "ICE",
    "awayShort": "KEC",
    "url": "https://www.eishockey.at/game-center/debl2/spiel/575940ca-27d2-49e9-8a27-0523c74b73c7?saison=22326"
-  },
-  {
-   "id": "c29754c4-894c-4e0b-b154-eca906ea9014",
-   "league": "debl",
-   "date": "2026-12-19",
-   "time": null,
-   "arenaId": null,
-   "home": "MAC Marilyn Budapest",
-   "away": "EAC Women Capitals",
-   "homeShort": "MAC",
-   "awayShort": "EAC",
-   "url": "https://www.eishockey.at/game-center/debl/spiel/c29754c4-894c-4e0b-b154-eca906ea9014?saison=22297"
-  },
-  {
-   "id": "f04ee93e-14f5-47b5-9dbc-8187388f273f",
-   "league": "debl2",
-   "date": "2026-12-19",
-   "time": null,
-   "arenaId": null,
-   "home": "VSV Lady Hawks III",
-   "away": "DEC Salzburg Eagles",
-   "homeShort": "VSV",
-   "awayShort": "SBG",
-   "url": "https://www.eishockey.at/game-center/debl2/spiel/f04ee93e-14f5-47b5-9dbc-8187388f273f?saison=22326"
   },
   {
    "id": "36cfe0f3-c504-412b-9688-b5e1d40c5917",
@@ -701,18 +881,6 @@
    "url": "https://www.eishockey.at/game-center/u18/spiel/36cfe0f3-c504-412b-9688-b5e1d40c5917?saison=21491"
   },
   {
-   "id": "4f1b6878-a60c-4c8d-94b3-aa22e04b4059",
-   "league": "u20",
-   "date": "2026-12-19",
-   "time": null,
-   "arenaId": null,
-   "home": "Fehervar Hockey Academy 19",
-   "away": "Alps Ice Academy",
-   "homeShort": "FEHA19",
-   "awayShort": "AIA",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/4f1b6878-a60c-4c8d-94b3-aa22e04b4059?saison=21488"
-  },
-  {
    "id": "fd3f93e2-88da-48dd-bf33-7ee3819bd035",
    "league": "u12",
    "date": "2026-12-20",
@@ -723,6 +891,18 @@
    "homeShort": "LAS",
    "awayShort": "HCF",
    "url": "https://www.eishockey.at/game-center/u12/spiel/fd3f93e2-88da-48dd-bf33-7ee3819bd035?saison=21582"
+  },
+  {
+   "id": "643863ad-1f24-42b4-b801-549be869c33f",
+   "league": "u14",
+   "date": "2026-12-20",
+   "time": "09:30",
+   "arenaId": "klagenfurt-sepp-puschnig-halle",
+   "home": "EC-KAC",
+   "away": "EAC Junior Capitals",
+   "homeShort": "KAC",
+   "awayShort": "EAC",
+   "url": "https://www.eishockey.at/game-center/u14/spiel/643863ad-1f24-42b4-b801-549be869c33f?saison=21579"
   },
   {
    "id": "e3956a38-4eab-4075-ad91-ea29aca0caf5",
@@ -809,18 +989,6 @@
    "url": "https://www.eishockey.at/game-center/u14/spiel/16b62158-bd29-4ddd-a0b1-cdcaf194c43e?saison=21579"
   },
   {
-   "id": "643863ad-1f24-42b4-b801-549be869c33f",
-   "league": "u14",
-   "date": "2026-12-20",
-   "time": "12:15",
-   "arenaId": "klagenfurt-heidi-horten-arena",
-   "home": "EC-KAC",
-   "away": "EAC Junior Capitals",
-   "homeShort": "KAC",
-   "awayShort": "EAC",
-   "url": "https://www.eishockey.at/game-center/u14/spiel/643863ad-1f24-42b4-b801-549be869c33f?saison=21579"
-  },
-  {
    "id": "233ab392-a560-473d-a009-e23971fd5c37",
    "league": "u20",
    "date": "2026-12-20",
@@ -869,6 +1037,18 @@
    "url": "https://www.eishockey.at/game-center/u18/spiel/fd6e3526-695f-4730-8e10-287bd63d1477?saison=21491"
   },
   {
+   "id": "icehl-8374",
+   "league": "ice",
+   "date": "2026-12-20",
+   "time": "16:00",
+   "arenaId": "wien-neuro-io-arena-haupthalle",
+   "home": "Vienna Capitals",
+   "away": "EC Red Bull Salzburg",
+   "homeShort": "VIC",
+   "awayShort": "RBS",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8374?saison=2026"
+  },
+  {
    "id": "4644f440-6369-4803-84bd-cbc8f24198f6",
    "league": "u18",
    "date": "2026-12-20",
@@ -879,6 +1059,30 @@
    "homeShort": "ELZV",
    "awayShort": "HCI",
    "url": "https://www.eishockey.at/game-center/u18/spiel/4644f440-6369-4803-84bd-cbc8f24198f6?saison=21491"
+  },
+  {
+   "id": "icehl-8376",
+   "league": "ice",
+   "date": "2026-12-20",
+   "time": "17:30",
+   "arenaId": "klagenfurt-heidi-horten-arena",
+   "home": "EC-KAC",
+   "away": "Pioneers Vorarlberg",
+   "homeShort": "KAC",
+   "awayShort": "PIV",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8376?saison=2026"
+  },
+  {
+   "id": "icehl-8377",
+   "league": "ice",
+   "date": "2026-12-20",
+   "time": "17:30",
+   "arenaId": "linz-linz-ag-eisarena-a",
+   "home": "Steinbach Black Wings Linz",
+   "away": "HC TIWAG Innsbruck - Die Haie",
+   "homeShort": "BWL",
+   "awayShort": "HCI",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8377?saison=2026"
   },
   {
    "id": "b63c4f45-0ecf-44fe-90f1-667849a36448",
@@ -893,6 +1097,330 @@
    "url": "https://www.eishockey.at/game-center/debl/spiel/b63c4f45-0ecf-44fe-90f1-667849a36448?saison=22297"
   },
   {
+   "id": "icehl-8379",
+   "league": "ice",
+   "date": "2026-12-22",
+   "time": "18:30",
+   "arenaId": "graz-merkur-eisstadion-halle-a",
+   "home": "Moser Medical Graz99ers",
+   "away": "HC Falkensteiner Pustertal",
+   "homeShort": "G99",
+   "awayShort": "HCP",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8379?saison=2026"
+  },
+  {
+   "id": "aeb468c7-ff22-4b20-9701-0abe08551c6b",
+   "league": "alps",
+   "date": "2026-12-22",
+   "time": "19:00",
+   "arenaId": "klagenfurt-heidi-horten-arena",
+   "home": "EC-KAC Future Team",
+   "away": "Sportivi Ghiaccio Cortina",
+   "homeShort": "KFT",
+   "awayShort": "SGC",
+   "url": "https://www.eishockey.at/game-center/alps/spiel/aeb468c7-ff22-4b20-9701-0abe08551c6b?saison=21947"
+  },
+  {
+   "id": "icehl-8380",
+   "league": "ice",
+   "date": "2026-12-22",
+   "time": "19:15",
+   "arenaId": "villach-stadthalle",
+   "home": "EC iDM Wärmepumpen VSV",
+   "away": "Hydro Fehervar AV 19",
+   "homeShort": "VSV",
+   "awayShort": "AVS",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8380?saison=2026"
+  },
+  {
+   "id": "icehl-8382",
+   "league": "ice",
+   "date": "2026-12-22",
+   "time": "19:15",
+   "arenaId": "innsbruck-tiwag-arena",
+   "home": "HC TIWAG Innsbruck - Die Haie",
+   "away": "FTC-Telekom",
+   "homeShort": "HCI",
+   "awayShort": "FTC",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8382?saison=2026"
+  },
+  {
+   "id": "icehl-8384",
+   "league": "ice",
+   "date": "2026-12-22",
+   "time": "19:15",
+   "arenaId": "linz-linz-ag-eisarena-a",
+   "home": "Steinbach Black Wings Linz",
+   "away": "Milano HC",
+   "homeShort": "BWL",
+   "awayShort": "MHC",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8384?saison=2026"
+  },
+  {
+   "id": "icehl-8385",
+   "league": "ice",
+   "date": "2026-12-22",
+   "time": "19:30",
+   "arenaId": "feldkirch-vorarlberghalle",
+   "home": "Pioneers Vorarlberg",
+   "away": "HCB Südtirol Alperia",
+   "homeShort": "PIV",
+   "awayShort": "HCB",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8385?saison=2026"
+  },
+  {
+   "id": "icehl-8386",
+   "league": "ice",
+   "date": "2026-12-26",
+   "time": "17:30",
+   "arenaId": "wien-neuro-io-arena-haupthalle",
+   "home": "Vienna Capitals",
+   "away": "FTC-Telekom",
+   "homeShort": "VIC",
+   "awayShort": "FTC",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8386?saison=2026"
+  },
+  {
+   "id": "icehl-8389",
+   "league": "ice",
+   "date": "2026-12-26",
+   "time": "18:00",
+   "arenaId": "feldkirch-vorarlberghalle",
+   "home": "Pioneers Vorarlberg",
+   "away": "Milano HC",
+   "homeShort": "PIV",
+   "awayShort": "MHC",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8389?saison=2026"
+  },
+  {
+   "id": "icehl-8390",
+   "league": "ice",
+   "date": "2026-12-26",
+   "time": "18:00",
+   "arenaId": "linz-linz-ag-eisarena-a",
+   "home": "Steinbach Black Wings Linz",
+   "away": "Hydro Fehervar AV 19",
+   "homeShort": "BWL",
+   "awayShort": "AVS",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8390?saison=2026"
+  },
+  {
+   "id": "03de0dff-7c93-410c-a31a-766e84304acb",
+   "league": "oeel",
+   "date": "2026-12-26",
+   "time": "18:00",
+   "arenaId": "hohenems-eisstadion",
+   "home": "SC Samina Hohenems",
+   "away": "EHC Lustenau",
+   "homeShort": "SCH",
+   "awayShort": "EHC",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/03de0dff-7c93-410c-a31a-766e84304acb?saison=21405"
+  },
+  {
+   "id": "9367edd6-0bee-487e-b012-8b015a278fc8",
+   "league": "alps",
+   "date": "2026-12-26",
+   "time": "19:30",
+   "arenaId": "kitzbuhel-sportpark",
+   "home": "Adler Stadtwerke Kitzbühel",
+   "away": "HD Jesenice",
+   "homeShort": "KEC",
+   "awayShort": "JES",
+   "url": "https://www.eishockey.at/game-center/alps/spiel/9367edd6-0bee-487e-b012-8b015a278fc8?saison=21947"
+  },
+  {
+   "id": "4043b435-0fbf-48dc-850a-297beff630f7",
+   "league": "alps",
+   "date": "2026-12-26",
+   "time": "19:30",
+   "arenaId": "zell-am-see-hockey-arena",
+   "home": "EK Die Zeller Eisbären",
+   "away": "Hockey Unterland Cavaliers",
+   "homeShort": "EKZ",
+   "awayShort": "HCU",
+   "url": "https://www.eishockey.at/game-center/alps/spiel/4043b435-0fbf-48dc-850a-297beff630f7?saison=21947"
+  },
+  {
+   "id": "026005e1-5b75-4037-b3da-631ad443ca67",
+   "league": "oeel",
+   "date": "2026-12-27",
+   "time": "13:30",
+   "arenaId": "linz-linz-ag-eisarena-a",
+   "home": "ASKÖ Grizzlies Linz",
+   "away": "UEHV CAM4DENT Sharks Gmunden",
+   "homeShort": "AGL",
+   "awayShort": "TSG",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/026005e1-5b75-4037-b3da-631ad443ca67?saison=21405"
+  },
+  {
+   "id": "icehl-8392",
+   "league": "ice",
+   "date": "2026-12-27",
+   "time": "15:30",
+   "arenaId": "graz-merkur-eisstadion-halle-a",
+   "home": "Moser Medical Graz99ers",
+   "away": "EC-KAC",
+   "homeShort": "G99",
+   "awayShort": "KAC",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8392?saison=2026"
+  },
+  {
+   "id": "39cca828-1c07-4ad3-a1d8-1cc70cd9b4a9",
+   "league": "oeel",
+   "date": "2026-12-27",
+   "time": "17:30",
+   "arenaId": "dornbirn-messestadion",
+   "home": "Dornbirner Eishockey Club",
+   "away": "WSG Swarovski Wattens - Penguins",
+   "homeShort": "DEC",
+   "awayShort": "WSG",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/39cca828-1c07-4ad3-a1d8-1cc70cd9b4a9?saison=21405"
+  },
+  {
+   "id": "icehl-8393",
+   "league": "ice",
+   "date": "2026-12-28",
+   "time": "18:30",
+   "arenaId": "graz-merkur-eisstadion-halle-a",
+   "home": "Moser Medical Graz99ers",
+   "away": "Olimpija Ljubljana",
+   "homeShort": "G99",
+   "awayShort": "OLL",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8393?saison=2026"
+  },
+  {
+   "id": "abf0046e-449a-4b83-8d69-dfea6f7e6a9f",
+   "league": "alps",
+   "date": "2026-12-28",
+   "time": "19:15",
+   "arenaId": "salzburg-volksgarten-eisarena",
+   "home": "Red Bull Hockey Juniors",
+   "away": "Sportivi Ghiaccio Cortina",
+   "homeShort": "RBJ",
+   "awayShort": "SGC",
+   "url": "https://www.eishockey.at/game-center/alps/spiel/abf0046e-449a-4b83-8d69-dfea6f7e6a9f?saison=21947"
+  },
+  {
+   "id": "icehl-8394",
+   "league": "ice",
+   "date": "2026-12-28",
+   "time": "19:15",
+   "arenaId": "villach-stadthalle",
+   "home": "EC iDM Wärmepumpen VSV",
+   "away": "Vienna Capitals",
+   "homeShort": "VSV",
+   "awayShort": "VIC",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8394?saison=2026"
+  },
+  {
+   "id": "icehl-8395",
+   "league": "ice",
+   "date": "2026-12-28",
+   "time": "19:15",
+   "arenaId": "innsbruck-tiwag-arena",
+   "home": "HC TIWAG Innsbruck - Die Haie",
+   "away": "Pioneers Vorarlberg",
+   "homeShort": "HCI",
+   "awayShort": "PIV",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8395?saison=2026"
+  },
+  {
+   "id": "a10ab4c6-c5fd-4671-9cb4-44f65e0f962a",
+   "league": "alps",
+   "date": "2026-12-28",
+   "time": "19:30",
+   "arenaId": "zell-am-see-hockey-arena",
+   "home": "EK Die Zeller Eisbären",
+   "away": "HC Meran/o Pircher",
+   "homeShort": "EKZ",
+   "awayShort": "HCM",
+   "url": "https://www.eishockey.at/game-center/alps/spiel/a10ab4c6-c5fd-4671-9cb4-44f65e0f962a?saison=21947"
+  },
+  {
+   "id": "5629aa39-1575-4ea1-8967-64fd2e36b7aa",
+   "league": "oeel",
+   "date": "2026-12-29",
+   "time": "19:00",
+   "arenaId": "kundl-eisarena",
+   "home": "EHC Kundl",
+   "away": "HC Kufstein",
+   "homeShort": "KUN",
+   "awayShort": "HCK",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/5629aa39-1575-4ea1-8967-64fd2e36b7aa?saison=21405"
+  },
+  {
+   "id": "icehl-8400",
+   "league": "ice",
+   "date": "2026-12-30",
+   "time": "18:45",
+   "arenaId": "linz-linz-ag-eisarena-a",
+   "home": "Steinbach Black Wings Linz",
+   "away": "EC iDM Wärmepumpen VSV",
+   "homeShort": "BWL",
+   "awayShort": "VSV",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8400?saison=2026"
+  },
+  {
+   "id": "d74136d2-0762-464a-ae9b-f59ea86e1306",
+   "league": "alps",
+   "date": "2026-12-30",
+   "time": "19:00",
+   "arenaId": "klagenfurt-heidi-horten-arena",
+   "home": "EC-KAC Future Team",
+   "away": "Red Bull Hockey Juniors",
+   "homeShort": "KFT",
+   "awayShort": "RBJ",
+   "url": "https://www.eishockey.at/game-center/alps/spiel/d74136d2-0762-464a-ae9b-f59ea86e1306?saison=21947"
+  },
+  {
+   "id": "icehl-8401",
+   "league": "ice",
+   "date": "2026-12-30",
+   "time": "19:15",
+   "arenaId": "salzburg-volksgarten-eisarena",
+   "home": "EC Red Bull Salzburg",
+   "away": "HC TIWAG Innsbruck - Die Haie",
+   "homeShort": "RBS",
+   "awayShort": "HCI",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8401?saison=2026"
+  },
+  {
+   "id": "icehl-8403",
+   "league": "ice",
+   "date": "2026-12-30",
+   "time": "19:15",
+   "arenaId": "wien-neuro-io-arena-haupthalle",
+   "home": "Vienna Capitals",
+   "away": "EC-KAC",
+   "homeShort": "VIC",
+   "awayShort": "KAC",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8403?saison=2026"
+  },
+  {
+   "id": "79f29579-7be1-4e0a-b144-4425ff0803f3",
+   "league": "alps",
+   "date": "2026-12-30",
+   "time": "19:30",
+   "arenaId": "kitzbuhel-sportpark",
+   "home": "Adler Stadtwerke Kitzbühel",
+   "away": "Hockey Unterland Cavaliers",
+   "homeShort": "KEC",
+   "awayShort": "HCU",
+   "url": "https://www.eishockey.at/game-center/alps/spiel/79f29579-7be1-4e0a-b144-4425ff0803f3?saison=21947"
+  },
+  {
+   "id": "icehl-8404",
+   "league": "ice",
+   "date": "2026-12-30",
+   "time": "19:30",
+   "arenaId": "feldkirch-vorarlberghalle",
+   "home": "Pioneers Vorarlberg",
+   "away": "HC Falkensteiner Pustertal",
+   "homeShort": "PIV",
+   "awayShort": "HCP",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8404?saison=2026"
+  },
+  {
    "id": "18c50a84-5c3b-4574-957c-58a57e4d7cf8",
    "league": "u20",
    "date": "2026-12-31",
@@ -903,6 +1431,114 @@
    "homeShort": "HCI",
    "awayShort": "IHC",
    "url": "https://www.eishockey.at/game-center/u20/spiel/18c50a84-5c3b-4574-957c-58a57e4d7cf8?saison=21488"
+  },
+  {
+   "id": "icehl-8407",
+   "league": "ice",
+   "date": "2027-01-01",
+   "time": "17:30",
+   "arenaId": "innsbruck-tiwag-arena",
+   "home": "HC TIWAG Innsbruck - Die Haie",
+   "away": "Steinbach Black Wings Linz",
+   "homeShort": "HCI",
+   "awayShort": "BWL",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8407?saison=2026"
+  },
+  {
+   "id": "icehl-8408",
+   "league": "ice",
+   "date": "2027-01-01",
+   "time": "17:30",
+   "arenaId": "graz-merkur-eisstadion-halle-a",
+   "home": "Moser Medical Graz99ers",
+   "away": "EC Red Bull Salzburg",
+   "homeShort": "G99",
+   "awayShort": "RBS",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8408?saison=2026"
+  },
+  {
+   "id": "icehl-8476",
+   "league": "ice",
+   "date": "2027-01-01",
+   "time": "17:30",
+   "arenaId": "wien-neuro-io-arena-haupthalle",
+   "home": "Vienna Capitals",
+   "away": "Hydro Fehervar AV 19",
+   "homeShort": "VIC",
+   "awayShort": "AVS",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8476?saison=2026"
+  },
+  {
+   "id": "icehl-8409",
+   "league": "ice",
+   "date": "2027-01-01",
+   "time": "18:00",
+   "arenaId": "villach-stadthalle",
+   "home": "EC iDM Wärmepumpen VSV",
+   "away": "FTC-Telekom",
+   "homeShort": "VSV",
+   "awayShort": "FTC",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8409?saison=2026"
+  },
+  {
+   "id": "icehl-8411",
+   "league": "ice",
+   "date": "2027-01-01",
+   "time": "19:15",
+   "arenaId": "klagenfurt-heidi-horten-arena",
+   "home": "EC-KAC",
+   "away": "Olimpija Ljubljana",
+   "homeShort": "KAC",
+   "awayShort": "OLL",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8411?saison=2026"
+  },
+  {
+   "id": "d361bd76-cf4b-4126-86ea-4c9dca0e40cd",
+   "league": "alps",
+   "date": "2027-01-02",
+   "time": "19:30",
+   "arenaId": "zell-am-see-hockey-arena",
+   "home": "EK Die Zeller Eisbären",
+   "away": "KHL Sisak",
+   "homeShort": "EKZ",
+   "awayShort": "SIS",
+   "url": "https://www.eishockey.at/game-center/alps/spiel/d361bd76-cf4b-4126-86ea-4c9dca0e40cd?saison=21947"
+  },
+  {
+   "id": "dc4b0524-f132-4e3e-ac59-34187ba3c914",
+   "league": "oeel",
+   "date": "2027-01-02",
+   "time": "19:30",
+   "arenaId": "wattens-alpenstadion",
+   "home": "WSG Swarovski Wattens - Penguins",
+   "away": "Dornbirner Eishockey Club",
+   "homeShort": "WSG",
+   "awayShort": "DEC",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/dc4b0524-f132-4e3e-ac59-34187ba3c914?saison=21405"
+  },
+  {
+   "id": "icehl-8417",
+   "league": "ice",
+   "date": "2027-01-03",
+   "time": "17:30",
+   "arenaId": "innsbruck-tiwag-arena",
+   "home": "HC TIWAG Innsbruck - Die Haie",
+   "away": "EC-KAC",
+   "homeShort": "HCI",
+   "awayShort": "KAC",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8417?saison=2026"
+  },
+  {
+   "id": "icehl-8418",
+   "league": "ice",
+   "date": "2027-01-03",
+   "time": "17:30",
+   "arenaId": "linz-linz-ag-eisarena-a",
+   "home": "Steinbach Black Wings Linz",
+   "away": "EC Red Bull Salzburg",
+   "homeShort": "BWL",
+   "awayShort": "RBS",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8418?saison=2026"
   },
   {
    "id": "138e363c-8737-4da6-b8ed-14c747365a85",
@@ -941,6 +1577,54 @@
    "url": "https://www.eishockey.at/game-center/debl2/spiel/42e744b9-4840-4c3f-b123-ece07b1a7c94?saison=22326"
   },
   {
+   "id": "0dae88ad-6952-4d4a-b329-b585a953aeb6",
+   "league": "alps",
+   "date": "2027-01-04",
+   "time": "19:00",
+   "arenaId": "klagenfurt-heidi-horten-arena",
+   "home": "EC-KAC Future Team",
+   "away": "EK Die Zeller Eisbären",
+   "homeShort": "KFT",
+   "awayShort": "EKZ",
+   "url": "https://www.eishockey.at/game-center/alps/spiel/0dae88ad-6952-4d4a-b329-b585a953aeb6?saison=21947"
+  },
+  {
+   "id": "e2f2b806-35a1-48e5-9e52-eef2e2d2a2b9",
+   "league": "alps",
+   "date": "2027-01-04",
+   "time": "19:15",
+   "arenaId": "salzburg-volksgarten-eisarena",
+   "home": "Red Bull Hockey Juniors",
+   "away": "Hockey Unterland Cavaliers",
+   "homeShort": "RBJ",
+   "awayShort": "HCU",
+   "url": "https://www.eishockey.at/game-center/alps/spiel/e2f2b806-35a1-48e5-9e52-eef2e2d2a2b9?saison=21947"
+  },
+  {
+   "id": "24899bea-700b-4a86-84b9-9a9bec71ba6f",
+   "league": "oeel",
+   "date": "2027-01-05",
+   "time": "18:30",
+   "arenaId": "kapfenberg-stadthalle",
+   "home": "KSV Kängurus",
+   "away": "ASKÖ Grizzlies Linz",
+   "homeShort": "KSV",
+   "awayShort": "AGL",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/24899bea-700b-4a86-84b9-9a9bec71ba6f?saison=21405"
+  },
+  {
+   "id": "fc49fab8-33a3-4040-bd2a-4d4e8bef29f7",
+   "league": "oeel",
+   "date": "2027-01-05",
+   "time": "19:30",
+   "arenaId": "kufstein-eisarena",
+   "home": "HC Kufstein",
+   "away": "Dornbirner Eishockey Club",
+   "homeShort": "HCK",
+   "awayShort": "DEC",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/fc49fab8-33a3-4040-bd2a-4d4e8bef29f7?saison=21405"
+  },
+  {
    "id": "abd16fcb-70fe-4947-8236-a88e1a124120",
    "league": "u14",
    "date": "2027-01-06",
@@ -953,11 +1637,35 @@
    "url": "https://www.eishockey.at/game-center/u14/spiel/abd16fcb-70fe-4947-8236-a88e1a124120?saison=21579"
   },
   {
+   "id": "icehl-8420",
+   "league": "ice",
+   "date": "2027-01-06",
+   "time": "15:00",
+   "arenaId": "villach-stadthalle",
+   "home": "EC iDM Wärmepumpen VSV",
+   "away": "Steinbach Black Wings Linz",
+   "homeShort": "VSV",
+   "awayShort": "BWL",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8420?saison=2026"
+  },
+  {
+   "id": "icehl-8421",
+   "league": "ice",
+   "date": "2027-01-06",
+   "time": "16:00",
+   "arenaId": "wien-neuro-io-arena-haupthalle",
+   "home": "Vienna Capitals",
+   "away": "Olimpija Ljubljana",
+   "homeShort": "VIC",
+   "awayShort": "OLL",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8421?saison=2026"
+  },
+  {
    "id": "d2e055ad-54ef-4956-bfe9-a10ad81e399a",
    "league": "u16",
    "date": "2027-01-06",
    "time": "16:00",
-   "arenaId": null,
+   "arenaId": "linz-linz-ag-eisarena-a",
    "home": "Black Wings Linz",
    "away": "EC Red Bull Salzburg",
    "homeShort": "BWL",
@@ -965,16 +1673,76 @@
    "url": "https://www.eishockey.at/game-center/u16/spiel/d2e055ad-54ef-4956-bfe9-a10ad81e399a?saison=21576"
   },
   {
-   "id": "487a4317-fae2-45a9-bec2-8dd0ca8a2c9e",
-   "league": "debl",
+   "id": "icehl-8422",
+   "league": "ice",
    "date": "2027-01-06",
-   "time": null,
-   "arenaId": null,
-   "home": "Ferencvarosi Torna Club",
-   "away": "EAC Women Capitals",
-   "homeShort": "FTC",
-   "awayShort": "EAC",
-   "url": "https://www.eishockey.at/game-center/debl/spiel/487a4317-fae2-45a9-bec2-8dd0ca8a2c9e?saison=22297"
+   "time": "16:30",
+   "arenaId": "salzburg-volksgarten-eisarena",
+   "home": "EC Red Bull Salzburg",
+   "away": "Pioneers Vorarlberg",
+   "homeShort": "RBS",
+   "awayShort": "PIV",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8422?saison=2026"
+  },
+  {
+   "id": "icehl-8423",
+   "league": "ice",
+   "date": "2027-01-06",
+   "time": "17:30",
+   "arenaId": "klagenfurt-heidi-horten-arena",
+   "home": "EC-KAC",
+   "away": "Moser Medical Graz99ers",
+   "homeShort": "KAC",
+   "awayShort": "G99",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8423?saison=2026"
+  },
+  {
+   "id": "3bf57244-4b31-4281-8d6c-1caf4b0471d8",
+   "league": "oeel",
+   "date": "2027-01-06",
+   "time": "17:30",
+   "arenaId": "lustenau-rheinhalle",
+   "home": "EHC Lustenau",
+   "away": "EHC Kundl",
+   "homeShort": "EHC",
+   "awayShort": "KUN",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/3bf57244-4b31-4281-8d6c-1caf4b0471d8?saison=21405"
+  },
+  {
+   "id": "9f907706-cabe-407a-a536-78b5309c0712",
+   "league": "alps",
+   "date": "2027-01-06",
+   "time": "19:30",
+   "arenaId": "kitzbuhel-sportpark",
+   "home": "Adler Stadtwerke Kitzbühel",
+   "away": "EC-KAC Future Team",
+   "homeShort": "KEC",
+   "awayShort": "KFT",
+   "url": "https://www.eishockey.at/game-center/alps/spiel/9f907706-cabe-407a-a536-78b5309c0712?saison=21947"
+  },
+  {
+   "id": "f51d5948-13d7-4875-b902-798e2527e349",
+   "league": "alps",
+   "date": "2027-01-06",
+   "time": "19:30",
+   "arenaId": "zell-am-see-hockey-arena",
+   "home": "EK Die Zeller Eisbären",
+   "away": "Wipptal Broncos Weihenstephan",
+   "homeShort": "EKZ",
+   "awayShort": "WSV",
+   "url": "https://www.eishockey.at/game-center/alps/spiel/f51d5948-13d7-4875-b902-798e2527e349?saison=21947"
+  },
+  {
+   "id": "c05ca93b-147a-4e7b-914a-1cc56a4d5056",
+   "league": "oeel",
+   "date": "2027-01-06",
+   "time": "19:30",
+   "arenaId": "wattens-alpenstadion",
+   "home": "WSG Swarovski Wattens - Penguins",
+   "away": "SC Samina Hohenems",
+   "homeShort": "WSG",
+   "awayShort": "SCH",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/c05ca93b-147a-4e7b-914a-1cc56a4d5056?saison=21405"
   },
   {
    "id": "8c104cbb-451f-4b6b-903e-7ccbd8c93aac",
@@ -1001,6 +1769,42 @@
    "url": "https://www.eishockey.at/game-center/debl/spiel/bb636fa3-32aa-493e-8a0b-15cfcfbbc3c0?saison=22297"
   },
   {
+   "id": "487a4317-fae2-45a9-bec2-8dd0ca8a2c9e",
+   "league": "debl",
+   "date": "2027-01-06",
+   "time": null,
+   "arenaId": null,
+   "home": "Ferencvarosi Torna Club",
+   "away": "EAC Women Capitals",
+   "homeShort": "FTC",
+   "awayShort": "EAC",
+   "url": "https://www.eishockey.at/game-center/debl/spiel/487a4317-fae2-45a9-bec2-8dd0ca8a2c9e?saison=22297"
+  },
+  {
+   "id": "1ee1b10e-9204-44b8-ae18-ada53073ba4c",
+   "league": "oeel",
+   "date": "2027-01-06",
+   "time": null,
+   "arenaId": "graz-merkur-eisstadion-halle-a",
+   "home": "ATSE Graz - Eishockey",
+   "away": "HDK Maribor",
+   "homeShort": "ATSE",
+   "awayShort": "MAR",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/1ee1b10e-9204-44b8-ae18-ada53073ba4c?saison=21405"
+  },
+  {
+   "id": "c3b5798c-4679-44b5-81e6-c65b392d52f6",
+   "league": "oeel",
+   "date": "2027-01-06",
+   "time": null,
+   "arenaId": "gmunden-eishalle",
+   "home": "UEHV CAM4DENT Sharks Gmunden",
+   "away": "Wiener Eislauf-Verein",
+   "homeShort": "TSG",
+   "awayShort": "WEV",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/c3b5798c-4679-44b5-81e6-c65b392d52f6?saison=21405"
+  },
+  {
    "id": "b2b5d25f-5dd8-430e-ad13-0233d1135d28",
    "league": "u20",
    "date": "2027-01-07",
@@ -1023,6 +1827,18 @@
    "homeShort": "HKMK",
    "awayShort": "HCI",
    "url": "https://www.eishockey.at/game-center/u20/spiel/4e67423b-5caf-4ca6-8973-f48936224de2?saison=21488"
+  },
+  {
+   "id": "icehl-8428",
+   "league": "ice",
+   "date": "2027-01-08",
+   "time": "18:30",
+   "arenaId": "graz-merkur-eisstadion-halle-a",
+   "home": "Moser Medical Graz99ers",
+   "away": "Vienna Capitals",
+   "homeShort": "G99",
+   "awayShort": "VIC",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8428?saison=2026"
   },
   {
    "id": "d015359b-2da4-46f2-a3ca-caa54fb17ab2",
@@ -1061,6 +1877,18 @@
    "url": "https://www.eishockey.at/game-center/u20/spiel/2484f3a0-ffb0-4472-95c9-32be684916ef?saison=21488"
   },
   {
+   "id": "8e62db2e-d8db-4236-8097-a21e7e24bd8c",
+   "league": "u18",
+   "date": "2027-01-09",
+   "time": "11:30",
+   "arenaId": "feldkirch-vorarlberghalle",
+   "home": "ELZ Vorarlberg",
+   "away": "Fehervar Hockey Academy 19",
+   "homeShort": "ELZV",
+   "awayShort": "FEHA19",
+   "url": "https://www.eishockey.at/game-center/u18/spiel/8e62db2e-d8db-4236-8097-a21e7e24bd8c?saison=21491"
+  },
+  {
    "id": "fc89d446-0d4e-4c96-b3b6-bd13dace27b9",
    "league": "u12",
    "date": "2027-01-09",
@@ -1095,6 +1923,30 @@
    "homeShort": "EAS",
    "awayShort": "KAC",
    "url": "https://www.eishockey.at/game-center/u16/spiel/de698c98-d307-4816-a47a-f3732ca0fe65?saison=21576"
+  },
+  {
+   "id": "47c90f12-2326-4681-a241-9859a832d564",
+   "league": "u12",
+   "date": "2027-01-09",
+   "time": "14:00",
+   "arenaId": "salzburg-red-bull-akademie-ice2",
+   "home": "EC Red Bull Salzburg",
+   "away": "HC TIWAG Innsbruck",
+   "homeShort": "RBS",
+   "awayShort": "HCI",
+   "url": "https://www.eishockey.at/game-center/u12/spiel/47c90f12-2326-4681-a241-9859a832d564?saison=21582"
+  },
+  {
+   "id": "883f75a5-cf7b-4a65-a640-e601971054ef",
+   "league": "alps",
+   "date": "2027-01-09",
+   "time": "14:30",
+   "arenaId": "klagenfurt-heidi-horten-arena",
+   "home": "EC-KAC Future Team",
+   "away": "Sportivi Ghiaccio Cortina",
+   "homeShort": "KFT",
+   "awayShort": "SGC",
+   "url": "https://www.eishockey.at/game-center/alps/spiel/883f75a5-cf7b-4a65-a640-e601971054ef?saison=21947"
   },
   {
    "id": "8893bbcb-9e5b-4bf6-b3eb-d953bd6a60ed",
@@ -1193,6 +2045,90 @@
    "url": "https://www.eishockey.at/game-center/debl2/spiel/c8a8c8d5-609b-4c00-bd1a-424379c3d6fd?saison=22326"
   },
   {
+   "id": "icehl-8431",
+   "league": "ice",
+   "date": "2027-01-09",
+   "time": "17:30",
+   "arenaId": "innsbruck-tiwag-arena",
+   "home": "HC TIWAG Innsbruck - Die Haie",
+   "away": "Hydro Fehervar AV 19",
+   "homeShort": "HCI",
+   "awayShort": "AVS",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8431?saison=2026"
+  },
+  {
+   "id": "1ef8fff7-0e93-44c2-9ba3-92025b26520c",
+   "league": "oeel",
+   "date": "2027-01-09",
+   "time": "17:30",
+   "arenaId": "lustenau-rheinhalle",
+   "home": "EHC Lustenau",
+   "away": "HC Kufstein",
+   "homeShort": "EHC",
+   "awayShort": "HCK",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/1ef8fff7-0e93-44c2-9ba3-92025b26520c?saison=21405"
+  },
+  {
+   "id": "bf173840-7211-4293-8cf4-8c49fd358191",
+   "league": "oeel",
+   "date": "2027-01-09",
+   "time": "17:30",
+   "arenaId": "hohenems-eisstadion",
+   "home": "SC Samina Hohenems",
+   "away": "WSG Swarovski Wattens - Penguins",
+   "homeShort": "SCH",
+   "awayShort": "WSG",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/bf173840-7211-4293-8cf4-8c49fd358191?saison=21405"
+  },
+  {
+   "id": "icehl-8432",
+   "league": "ice",
+   "date": "2027-01-09",
+   "time": "18:00",
+   "arenaId": "linz-linz-ag-eisarena-a",
+   "home": "Steinbach Black Wings Linz",
+   "away": "HC Falkensteiner Pustertal",
+   "homeShort": "BWL",
+   "awayShort": "HCP",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8432?saison=2026"
+  },
+  {
+   "id": "f49760e3-3c7e-4e58-9d0e-f4753a2f98e3",
+   "league": "alps",
+   "date": "2027-01-09",
+   "time": "19:30",
+   "arenaId": "kitzbuhel-sportpark",
+   "home": "Adler Stadtwerke Kitzbühel",
+   "away": "Red Bull Hockey Juniors",
+   "homeShort": "KEC",
+   "awayShort": "RBJ",
+   "url": "https://www.eishockey.at/game-center/alps/spiel/f49760e3-3c7e-4e58-9d0e-f4753a2f98e3?saison=21947"
+  },
+  {
+   "id": "icehl-8433",
+   "league": "ice",
+   "date": "2027-01-09",
+   "time": "19:30",
+   "arenaId": "feldkirch-vorarlberghalle",
+   "home": "Pioneers Vorarlberg",
+   "away": "EC iDM Wärmepumpen VSV",
+   "homeShort": "PIV",
+   "awayShort": "VSV",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8433?saison=2026"
+  },
+  {
+   "id": "1e4f33b6-6b67-4c88-be17-9d8eb0c6ee24",
+   "league": "oeel",
+   "date": "2027-01-09",
+   "time": "19:30",
+   "arenaId": "dornbirn-messestadion",
+   "home": "Dornbirner Eishockey Club",
+   "away": "EHC Kundl",
+   "homeShort": "DEC",
+   "awayShort": "KUN",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/1e4f33b6-6b67-4c88-be17-9d8eb0c6ee24?saison=21405"
+  },
+  {
    "id": "a9c56161-5efa-4383-9aff-fa1f61776685",
    "league": "debl",
    "date": "2027-01-09",
@@ -1203,18 +2139,6 @@
    "homeShort": "EAC",
    "awayShort": "MAC",
    "url": "https://www.eishockey.at/game-center/debl/spiel/a9c56161-5efa-4383-9aff-fa1f61776685?saison=22297"
-  },
-  {
-   "id": "47c90f12-2326-4681-a241-9859a832d564",
-   "league": "u12",
-   "date": "2027-01-09",
-   "time": null,
-   "arenaId": null,
-   "home": "EC Red Bull Salzburg",
-   "away": "HC TIWAG Innsbruck",
-   "homeShort": "RBS",
-   "awayShort": "HCI",
-   "url": "https://www.eishockey.at/game-center/u12/spiel/47c90f12-2326-4681-a241-9859a832d564?saison=21582"
   },
   {
    "id": "f374daef-6751-42a6-b911-edab72245626",
@@ -1253,6 +2177,18 @@
    "url": "https://www.eishockey.at/game-center/u16/spiel/c077231c-0b36-4339-92d6-4fb087323250?saison=21576"
   },
   {
+   "id": "249e54f4-cf6f-4c4f-aaab-29e451a827bd",
+   "league": "u18",
+   "date": "2027-01-09",
+   "time": null,
+   "arenaId": null,
+   "home": "Nordic Hockey Academy",
+   "away": "HC TIWAG Innsbruck - Die Haie",
+   "homeShort": "NHA",
+   "awayShort": "HCI",
+   "url": "https://www.eishockey.at/game-center/u18/spiel/249e54f4-cf6f-4c4f-aaab-29e451a827bd?saison=21491"
+  },
+  {
    "id": "c7a9f87c-ad5e-4124-802b-96b72c442c61",
    "league": "u18",
    "date": "2027-01-09",
@@ -1263,30 +2199,6 @@
    "homeShort": "DJA",
    "awayShort": "BWL",
    "url": "https://www.eishockey.at/game-center/u18/spiel/c7a9f87c-ad5e-4124-802b-96b72c442c61?saison=21491"
-  },
-  {
-   "id": "65f7e818-3168-4866-8059-828b01a5d9e5",
-   "league": "u18",
-   "date": "2027-01-09",
-   "time": null,
-   "arenaId": null,
-   "home": "Budapest Jegkorong Akademia",
-   "away": "Ujpesti Jegkorong Akademia",
-   "homeShort": "BJA",
-   "awayShort": "UJA",
-   "url": "https://www.eishockey.at/game-center/u18/spiel/65f7e818-3168-4866-8059-828b01a5d9e5?saison=21491"
-  },
-  {
-   "id": "8e62db2e-d8db-4236-8097-a21e7e24bd8c",
-   "league": "u18",
-   "date": "2027-01-09",
-   "time": null,
-   "arenaId": null,
-   "home": "ELZ Vorarlberg",
-   "away": "Fehervar Hockey Academy 19",
-   "homeShort": "ELZV",
-   "awayShort": "FEHA19",
-   "url": "https://www.eishockey.at/game-center/u18/spiel/8e62db2e-d8db-4236-8097-a21e7e24bd8c?saison=21491"
   },
   {
    "id": "9acf74e8-5b97-4748-bce7-5c35a16c99e3",
@@ -1301,16 +2213,28 @@
    "url": "https://www.eishockey.at/game-center/u18/spiel/9acf74e8-5b97-4748-bce7-5c35a16c99e3?saison=21491"
   },
   {
-   "id": "249e54f4-cf6f-4c4f-aaab-29e451a827bd",
+   "id": "65f7e818-3168-4866-8059-828b01a5d9e5",
    "league": "u18",
    "date": "2027-01-09",
    "time": null,
    "arenaId": null,
+   "home": "Budapest Jegkorong Akademia",
+   "away": "Ujpesti Jegkorong Akademia",
+   "homeShort": "BJA",
+   "awayShort": "UJA",
+   "url": "https://www.eishockey.at/game-center/u18/spiel/65f7e818-3168-4866-8059-828b01a5d9e5?saison=21491"
+  },
+  {
+   "id": "54bf9009-32de-4136-9492-3999b09e7010",
+   "league": "u20",
+   "date": "2027-01-09",
+   "time": null,
+   "arenaId": null,
    "home": "Nordic Hockey Academy",
-   "away": "HC TIWAG Innsbruck - Die Haie",
+   "away": "Icehawks Hockey Club",
    "homeShort": "NHA",
-   "awayShort": "HCI",
-   "url": "https://www.eishockey.at/game-center/u18/spiel/249e54f4-cf6f-4c4f-aaab-29e451a827bd?saison=21491"
+   "awayShort": "IHC",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/54bf9009-32de-4136-9492-3999b09e7010?saison=21488"
   },
   {
    "id": "eaf85857-f8e1-4e3f-9afc-d39a85179861",
@@ -1325,16 +2249,16 @@
    "url": "https://www.eishockey.at/game-center/u20/spiel/eaf85857-f8e1-4e3f-9afc-d39a85179861?saison=21488"
   },
   {
-   "id": "569cca38-9f22-4007-b76e-392a0b26e01d",
+   "id": "59a5570c-9174-42cf-927a-1a9facff294f",
    "league": "u20",
    "date": "2027-01-09",
    "time": null,
    "arenaId": null,
-   "home": "Hiti Academy Bled Hawks",
-   "away": "EC Red Bull Salzburg",
-   "homeShort": "HABH",
-   "awayShort": "RBS",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/569cca38-9f22-4007-b76e-392a0b26e01d?saison=21488"
+   "home": "HC TIWAG Innsbruck - Die Haie",
+   "away": "HD - mladi - Jesenice",
+   "homeShort": "HCI",
+   "awayShort": "HDJ",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/59a5570c-9174-42cf-927a-1a9facff294f?saison=21488"
   },
   {
    "id": "521a8339-2f03-4430-a40a-e6b29a3c6e0a",
@@ -1349,28 +2273,28 @@
    "url": "https://www.eishockey.at/game-center/u20/spiel/521a8339-2f03-4430-a40a-e6b29a3c6e0a?saison=21488"
   },
   {
-   "id": "59a5570c-9174-42cf-927a-1a9facff294f",
+   "id": "569cca38-9f22-4007-b76e-392a0b26e01d",
    "league": "u20",
    "date": "2027-01-09",
    "time": null,
    "arenaId": null,
-   "home": "HC TIWAG Innsbruck - Die Haie",
-   "away": "HD - mladi - Jesenice",
-   "homeShort": "HCI",
-   "awayShort": "HDJ",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/59a5570c-9174-42cf-927a-1a9facff294f?saison=21488"
+   "home": "Hiti Academy Bled Hawks",
+   "away": "EC Red Bull Salzburg",
+   "homeShort": "HABH",
+   "awayShort": "RBS",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/569cca38-9f22-4007-b76e-392a0b26e01d?saison=21488"
   },
   {
-   "id": "54bf9009-32de-4136-9492-3999b09e7010",
+   "id": "be5b0d8d-c4b0-445c-9446-275399cee81c",
    "league": "u20",
-   "date": "2027-01-09",
-   "time": null,
-   "arenaId": null,
-   "home": "Nordic Hockey Academy",
+   "date": "2027-01-10",
+   "time": "10:30",
+   "arenaId": "graz-merkur-eisstadion-halle-a",
+   "home": "Eishockey Akademie Steiermark",
    "away": "Icehawks Hockey Club",
-   "homeShort": "NHA",
+   "homeShort": "EAS",
    "awayShort": "IHC",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/54bf9009-32de-4136-9492-3999b09e7010?saison=21488"
+   "url": "https://www.eishockey.at/game-center/u20/spiel/be5b0d8d-c4b0-445c-9446-275399cee81c?saison=21488"
   },
   {
    "id": "7f939e7a-da04-481e-b16f-684254fa6edc",
@@ -1421,16 +2345,124 @@
    "url": "https://www.eishockey.at/game-center/u14/spiel/64be7f64-c8ab-465b-99c6-ba6b1501ae2d?saison=21579"
   },
   {
-   "id": "1ca00ce0-60fc-4bfd-a7ea-3aa07962f08e",
+   "id": "6961b1b1-2d99-4eac-9264-8921712f0db6",
+   "league": "u18",
+   "date": "2027-01-10",
+   "time": "14:00",
+   "arenaId": "salzburg-red-bull-akademie-ice2",
+   "home": "EC Red Bull Salzburg",
+   "away": "Fehervar Hockey Academy 19",
+   "homeShort": "RBS",
+   "awayShort": "FEHA19",
+   "url": "https://www.eishockey.at/game-center/u18/spiel/6961b1b1-2d99-4eac-9264-8921712f0db6?saison=21491"
+  },
+  {
+   "id": "icehl-8435",
+   "league": "ice",
+   "date": "2027-01-10",
+   "time": "16:00",
+   "arenaId": "wien-neuro-io-arena-haupthalle",
+   "home": "Vienna Capitals",
+   "away": "HC Falkensteiner Pustertal",
+   "homeShort": "VIC",
+   "awayShort": "HCP",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8435?saison=2026"
+  },
+  {
+   "id": "icehl-8436",
+   "league": "ice",
+   "date": "2027-01-10",
+   "time": "16:30",
+   "arenaId": "salzburg-volksgarten-eisarena",
+   "home": "EC Red Bull Salzburg",
+   "away": "FTC-Telekom",
+   "homeShort": "RBS",
+   "awayShort": "FTC",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8436?saison=2026"
+  },
+  {
+   "id": "icehl-8437",
+   "league": "ice",
+   "date": "2027-01-10",
+   "time": "17:00",
+   "arenaId": "feldkirch-vorarlberghalle",
+   "home": "Pioneers Vorarlberg",
+   "away": "Hydro Fehervar AV 19",
+   "homeShort": "PIV",
+   "awayShort": "AVS",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8437?saison=2026"
+  },
+  {
+   "id": "9ab2a2ef-8fc1-497b-8a2f-de1b9ea31738",
+   "league": "u20",
+   "date": "2027-01-10",
+   "time": "17:00",
+   "arenaId": "salzburg-red-bull-akademie-ice2",
+   "home": "EC Red Bull Salzburg",
+   "away": "Black Wings Linz",
+   "homeShort": "RBS",
+   "awayShort": "BWL",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/9ab2a2ef-8fc1-497b-8a2f-de1b9ea31738?saison=21488"
+  },
+  {
+   "id": "icehl-8438",
+   "league": "ice",
+   "date": "2027-01-10",
+   "time": "17:30",
+   "arenaId": "klagenfurt-heidi-horten-arena",
+   "home": "EC-KAC",
+   "away": "Milano HC",
+   "homeShort": "KAC",
+   "awayShort": "MHC",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8438?saison=2026"
+  },
+  {
+   "id": "icehl-8439",
+   "league": "ice",
+   "date": "2027-01-10",
+   "time": "17:30",
+   "arenaId": "innsbruck-tiwag-arena",
+   "home": "HC TIWAG Innsbruck - Die Haie",
+   "away": "EC iDM Wärmepumpen VSV",
+   "homeShort": "HCI",
+   "awayShort": "VSV",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8439?saison=2026"
+  },
+  {
+   "id": "icehl-8440",
+   "league": "ice",
+   "date": "2027-01-10",
+   "time": "17:30",
+   "arenaId": "graz-merkur-eisstadion-halle-a",
+   "home": "Moser Medical Graz99ers",
+   "away": "HCB Südtirol Alperia",
+   "homeShort": "G99",
+   "awayShort": "HCB",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8440?saison=2026"
+  },
+  {
+   "id": "fd7d15b2-09b5-4867-9d47-68c3d3b7404c",
+   "league": "oeel",
+   "date": "2027-01-10",
+   "time": "19:00",
+   "arenaId": "linz-linz-ag-eisarena-a",
+   "home": "ASKÖ Grizzlies Linz",
+   "away": "ATSE Graz - Eishockey",
+   "homeShort": "AGL",
+   "awayShort": "ATSE",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/fd7d15b2-09b5-4867-9d47-68c3d3b7404c?saison=21405"
+  },
+  {
+   "id": "67c037d0-aac2-46fb-a5bc-2b0cb405aa42",
    "league": "debl",
    "date": "2027-01-10",
    "time": null,
    "arenaId": null,
-   "home": "Rampage Veszprem",
-   "away": "Ferencvarosi Torna Club",
-   "homeShort": "RPV",
-   "awayShort": "FTC",
-   "url": "https://www.eishockey.at/game-center/debl/spiel/1ca00ce0-60fc-4bfd-a7ea-3aa07962f08e?saison=22297"
+   "home": "Sportunion DHC IceCats Linz AG",
+   "away": "MAC Marilyn Budapest",
+   "homeShort": "ICE",
+   "awayShort": "MAC",
+   "url": "https://www.eishockey.at/game-center/debl/spiel/67c037d0-aac2-46fb-a5bc-2b0cb405aa42?saison=22297"
   },
   {
    "id": "74c15d1c-6971-4d44-8877-722228348acf",
@@ -1445,16 +2477,28 @@
    "url": "https://www.eishockey.at/game-center/debl/spiel/74c15d1c-6971-4d44-8877-722228348acf?saison=22297"
   },
   {
-   "id": "67c037d0-aac2-46fb-a5bc-2b0cb405aa42",
+   "id": "1ca00ce0-60fc-4bfd-a7ea-3aa07962f08e",
    "league": "debl",
    "date": "2027-01-10",
    "time": null,
    "arenaId": null,
-   "home": "Sportunion DHC IceCats Linz AG",
-   "away": "MAC Marilyn Budapest",
-   "homeShort": "ICE",
-   "awayShort": "MAC",
-   "url": "https://www.eishockey.at/game-center/debl/spiel/67c037d0-aac2-46fb-a5bc-2b0cb405aa42?saison=22297"
+   "home": "Rampage Veszprem",
+   "away": "Ferencvarosi Torna Club",
+   "homeShort": "RPV",
+   "awayShort": "FTC",
+   "url": "https://www.eishockey.at/game-center/debl/spiel/1ca00ce0-60fc-4bfd-a7ea-3aa07962f08e?saison=22297"
+  },
+  {
+   "id": "befd89bf-5e5d-4314-89cf-02164eb186d7",
+   "league": "oeel",
+   "date": "2027-01-10",
+   "time": null,
+   "arenaId": "wien-heumarkt-eislaufplatz",
+   "home": "Wiener Eislauf-Verein",
+   "away": "KSV Kängurus",
+   "homeShort": "WEV",
+   "awayShort": "KSV",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/befd89bf-5e5d-4314-89cf-02164eb186d7?saison=21405"
   },
   {
    "id": "2ab4a734-7de6-4d1c-9bfe-3ed6bec61017",
@@ -1481,18 +2525,6 @@
    "url": "https://www.eishockey.at/game-center/u14/spiel/96c761f0-de3b-43e4-9f12-e5b393d7a605?saison=21579"
   },
   {
-   "id": "8ffcadc8-0386-4cdf-ada2-fbf0dafa453c",
-   "league": "u14",
-   "date": "2027-01-10",
-   "time": null,
-   "arenaId": null,
-   "home": "EC Red Bull Salzburg",
-   "away": "EK Zeller Eisbären",
-   "homeShort": "RBS",
-   "awayShort": "EKZ",
-   "url": "https://www.eishockey.at/game-center/u14/spiel/8ffcadc8-0386-4cdf-ada2-fbf0dafa453c?saison=21579"
-  },
-  {
    "id": "51e2930c-89f8-4fa2-925c-61d7952d76b6",
    "league": "u14",
    "date": "2027-01-10",
@@ -1503,6 +2535,18 @@
    "homeShort": "HCI",
    "awayShort": "KSV",
    "url": "https://www.eishockey.at/game-center/u14/spiel/51e2930c-89f8-4fa2-925c-61d7952d76b6?saison=21579"
+  },
+  {
+   "id": "8ffcadc8-0386-4cdf-ada2-fbf0dafa453c",
+   "league": "u14",
+   "date": "2027-01-10",
+   "time": null,
+   "arenaId": null,
+   "home": "EC Red Bull Salzburg",
+   "away": "EK Zeller Eisbären",
+   "homeShort": "RBS",
+   "awayShort": "EKZ",
+   "url": "https://www.eishockey.at/game-center/u14/spiel/8ffcadc8-0386-4cdf-ada2-fbf0dafa453c?saison=21579"
   },
   {
    "id": "ece3de76-b598-46d1-b6bd-4cd7cc4f2f09",
@@ -1553,40 +2597,16 @@
    "url": "https://www.eishockey.at/game-center/u18/spiel/b6417a9d-ba0c-4b39-90eb-c932f8cfb098?saison=21491"
   },
   {
-   "id": "6961b1b1-2d99-4eac-9264-8921712f0db6",
-   "league": "u18",
-   "date": "2027-01-10",
-   "time": null,
-   "arenaId": null,
-   "home": "EC Red Bull Salzburg",
-   "away": "Fehervar Hockey Academy 19",
-   "homeShort": "RBS",
-   "awayShort": "FEHA19",
-   "url": "https://www.eishockey.at/game-center/u18/spiel/6961b1b1-2d99-4eac-9264-8921712f0db6?saison=21491"
-  },
-  {
-   "id": "9ab2a2ef-8fc1-497b-8a2f-de1b9ea31738",
+   "id": "5a69bd7c-97aa-44a8-8d92-087d4a6086a0",
    "league": "u20",
    "date": "2027-01-10",
    "time": null,
    "arenaId": null,
-   "home": "EC Red Bull Salzburg",
-   "away": "Black Wings Linz",
-   "homeShort": "RBS",
-   "awayShort": "BWL",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/9ab2a2ef-8fc1-497b-8a2f-de1b9ea31738?saison=21488"
-  },
-  {
-   "id": "8dfb57e7-d637-4ed3-b0ed-f01f39644994",
-   "league": "u20",
-   "date": "2027-01-10",
-   "time": null,
-   "arenaId": null,
-   "home": "Budapest Jegkorong Akademia",
-   "away": "Fehervar Hockey Academy 19",
-   "homeShort": "BJA",
-   "awayShort": "FEHA19",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/8dfb57e7-d637-4ed3-b0ed-f01f39644994?saison=21488"
+   "home": "Vasas SC",
+   "away": "Okanagan Hockey Academy",
+   "homeShort": "VAS",
+   "awayShort": "OHA",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/5a69bd7c-97aa-44a8-8d92-087d4a6086a0?saison=21488"
   },
   {
    "id": "0bd959db-62b5-4e96-849e-09de3da77f4f",
@@ -1601,28 +2621,28 @@
    "url": "https://www.eishockey.at/game-center/u20/spiel/0bd959db-62b5-4e96-849e-09de3da77f4f?saison=21488"
   },
   {
-   "id": "be5b0d8d-c4b0-445c-9446-275399cee81c",
+   "id": "8dfb57e7-d637-4ed3-b0ed-f01f39644994",
    "league": "u20",
    "date": "2027-01-10",
    "time": null,
    "arenaId": null,
-   "home": "Eishockey Akademie Steiermark",
-   "away": "Icehawks Hockey Club",
-   "homeShort": "EAS",
-   "awayShort": "IHC",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/be5b0d8d-c4b0-445c-9446-275399cee81c?saison=21488"
+   "home": "Budapest Jegkorong Akademia",
+   "away": "Fehervar Hockey Academy 19",
+   "homeShort": "BJA",
+   "awayShort": "FEHA19",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/8dfb57e7-d637-4ed3-b0ed-f01f39644994?saison=21488"
   },
   {
-   "id": "5a69bd7c-97aa-44a8-8d92-087d4a6086a0",
-   "league": "u20",
-   "date": "2027-01-10",
-   "time": null,
-   "arenaId": null,
-   "home": "Vasas SC",
-   "away": "Okanagan Hockey Academy",
-   "homeShort": "VAS",
-   "awayShort": "OHA",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/5a69bd7c-97aa-44a8-8d92-087d4a6086a0?saison=21488"
+   "id": "58755639-dc14-49b8-bd6d-c0c324d76e39",
+   "league": "alps",
+   "date": "2027-01-12",
+   "time": "19:30",
+   "arenaId": "zell-am-see-hockey-arena",
+   "home": "EK Die Zeller Eisbären",
+   "away": "Red Bull Hockey Juniors",
+   "homeShort": "EKZ",
+   "awayShort": "RBJ",
+   "url": "https://www.eishockey.at/game-center/alps/spiel/58755639-dc14-49b8-bd6d-c0c324d76e39?saison=21947"
   },
   {
    "id": "58cc4766-f4cf-49a8-a84e-3a30109b950e",
@@ -1637,6 +2657,78 @@
    "url": "https://www.eishockey.at/game-center/debl2/spiel/58cc4766-f4cf-49a8-a84e-3a30109b950e?saison=22326"
   },
   {
+   "id": "a649481b-152a-48f3-b5f9-ffb1c68d6d2c",
+   "league": "u20",
+   "date": "2027-01-15",
+   "time": "17:30",
+   "arenaId": "bled-ledena-dvorana",
+   "home": "Hiti Academy Bled Hawks",
+   "away": "Nordic Hockey Academy",
+   "homeShort": "HABH",
+   "awayShort": "NHA",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/a649481b-152a-48f3-b5f9-ffb1c68d6d2c?saison=21488"
+  },
+  {
+   "id": "icehl-8442",
+   "league": "ice",
+   "date": "2027-01-15",
+   "time": "19:15",
+   "arenaId": "klagenfurt-heidi-horten-arena",
+   "home": "EC-KAC",
+   "away": "EC iDM Wärmepumpen VSV",
+   "homeShort": "KAC",
+   "awayShort": "VSV",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8442?saison=2026"
+  },
+  {
+   "id": "icehl-8444",
+   "league": "ice",
+   "date": "2027-01-15",
+   "time": "19:15",
+   "arenaId": "linz-linz-ag-eisarena-a",
+   "home": "Steinbach Black Wings Linz",
+   "away": "Moser Medical Graz99ers",
+   "homeShort": "BWL",
+   "awayShort": "G99",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8444?saison=2026"
+  },
+  {
+   "id": "icehl-8445",
+   "league": "ice",
+   "date": "2027-01-15",
+   "time": "19:15",
+   "arenaId": "wien-neuro-io-arena-haupthalle",
+   "home": "Vienna Capitals",
+   "away": "HC TIWAG Innsbruck - Die Haie",
+   "homeShort": "VIC",
+   "awayShort": "HCI",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8445?saison=2026"
+  },
+  {
+   "id": "5a86c2f5-af3d-4fc6-87e1-47afd875628a",
+   "league": "oeel",
+   "date": "2027-01-15",
+   "time": "19:30",
+   "arenaId": "hohenems-eisstadion",
+   "home": "SC Samina Hohenems",
+   "away": "EHC Kundl",
+   "homeShort": "SCH",
+   "awayShort": "KUN",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/5a86c2f5-af3d-4fc6-87e1-47afd875628a?saison=21405"
+  },
+  {
+   "id": "30147b75-8c8b-4aff-924f-e290b3406089",
+   "league": "oeel",
+   "date": "2027-01-15",
+   "time": "19:30",
+   "arenaId": "wattens-alpenstadion",
+   "home": "WSG Swarovski Wattens - Penguins",
+   "away": "HC Kufstein",
+   "homeShort": "WSG",
+   "awayShort": "HCK",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/30147b75-8c8b-4aff-924f-e290b3406089?saison=21405"
+  },
+  {
    "id": "fc9303d3-4347-4c76-8784-b24a12027de8",
    "league": "u20",
    "date": "2027-01-15",
@@ -1647,18 +2739,6 @@
    "homeShort": "FEHA19",
    "awayShort": "HDJ",
    "url": "https://www.eishockey.at/game-center/u20/spiel/fc9303d3-4347-4c76-8784-b24a12027de8?saison=21488"
-  },
-  {
-   "id": "a649481b-152a-48f3-b5f9-ffb1c68d6d2c",
-   "league": "u20",
-   "date": "2027-01-15",
-   "time": null,
-   "arenaId": null,
-   "home": "Hiti Academy Bled Hawks",
-   "away": "Nordic Hockey Academy",
-   "homeShort": "HABH",
-   "awayShort": "NHA",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/a649481b-152a-48f3-b5f9-ffb1c68d6d2c?saison=21488"
   },
   {
    "id": "29b4fdcb-0bbb-477e-907e-bf9a799df885",
@@ -1683,6 +2763,30 @@
    "homeShort": "KSV",
    "awayShort": "LAS",
    "url": "https://www.eishockey.at/game-center/u14/spiel/d5889304-50a1-4fe1-86e0-ff6750ef1748?saison=21579"
+  },
+  {
+   "id": "6a2b7edc-d0d5-4f76-9a7f-9f23da8b25d1",
+   "league": "u16",
+   "date": "2027-01-16",
+   "time": "11:45",
+   "arenaId": "wien-neuro-io-arena-halle-2",
+   "home": "EV Vienna Capitals",
+   "away": "Eishockey Akademie Steiermark",
+   "homeShort": "VIC",
+   "awayShort": "EAS",
+   "url": "https://www.eishockey.at/game-center/u16/spiel/6a2b7edc-d0d5-4f76-9a7f-9f23da8b25d1?saison=21576"
+  },
+  {
+   "id": "3650652b-5df7-4c11-b4ef-c172a68db472",
+   "league": "u14",
+   "date": "2027-01-16",
+   "time": "12:40",
+   "arenaId": "graz-merkur-eisstadion-halle-b",
+   "home": "Frisch Saftig Steirisch Graz 99 Juniors",
+   "away": "Black Wings Linz",
+   "homeShort": "99J",
+   "awayShort": "BWL",
+   "url": "https://www.eishockey.at/game-center/u14/spiel/3650652b-5df7-4c11-b4ef-c172a68db472?saison=21579"
   },
   {
    "id": "cc915346-60d2-4b91-b490-e44844994e0a",
@@ -1745,6 +2849,30 @@
    "url": "https://www.eishockey.at/game-center/u18/spiel/3a101420-c740-4932-b595-a018646f7e14?saison=21491"
   },
   {
+   "id": "icehl-8448",
+   "league": "ice",
+   "date": "2027-01-16",
+   "time": "17:30",
+   "arenaId": "graz-merkur-eisstadion-halle-a",
+   "home": "Moser Medical Graz99ers",
+   "away": "HC TIWAG Innsbruck - Die Haie",
+   "homeShort": "G99",
+   "awayShort": "HCI",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8448?saison=2026"
+  },
+  {
+   "id": "07d1a1b2-ba7e-4a9b-9398-c1734f62b81f",
+   "league": "oeel",
+   "date": "2027-01-16",
+   "time": "17:30",
+   "arenaId": "lustenau-rheinhalle",
+   "home": "EHC Lustenau",
+   "away": "Dornbirner Eishockey Club",
+   "homeShort": "EHC",
+   "awayShort": "DEC",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/07d1a1b2-ba7e-4a9b-9398-c1734f62b81f?saison=21405"
+  },
+  {
    "id": "58b1156e-d8eb-4656-94ee-c4b4c4ad237c",
    "league": "u12",
    "date": "2027-01-16",
@@ -1781,6 +2909,42 @@
    "url": "https://www.eishockey.at/game-center/u18/spiel/a6a8675a-4e41-423a-ae63-237b78cfb45e?saison=21491"
   },
   {
+   "id": "1ecd64d4-507f-406b-89e7-8f938a1f6890",
+   "league": "oeel",
+   "date": "2027-01-16",
+   "time": null,
+   "arenaId": "linz-linz-ag-eisarena-a",
+   "home": "ASKÖ Grizzlies Linz",
+   "away": "KSV Kängurus",
+   "homeShort": "AGL",
+   "awayShort": "KSV",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/1ecd64d4-507f-406b-89e7-8f938a1f6890?saison=21405"
+  },
+  {
+   "id": "b75d1783-8b37-4040-ba00-1abfcce8e857",
+   "league": "oeel",
+   "date": "2027-01-16",
+   "time": null,
+   "arenaId": "graz-merkur-eisstadion-halle-a",
+   "home": "ATSE Graz - Eishockey",
+   "away": "HDK Maribor",
+   "homeShort": "ATSE",
+   "awayShort": "MAR",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/b75d1783-8b37-4040-ba00-1abfcce8e857?saison=21405"
+  },
+  {
+   "id": "55fd9ffd-a1c0-4bc0-b483-19ef3dcc562e",
+   "league": "oeel",
+   "date": "2027-01-16",
+   "time": null,
+   "arenaId": "gmunden-eishalle",
+   "home": "UEHV CAM4DENT Sharks Gmunden",
+   "away": "Wiener Eislauf-Verein",
+   "homeShort": "TSG",
+   "awayShort": "WEV",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/55fd9ffd-a1c0-4bc0-b483-19ef3dcc562e?saison=21405"
+  },
+  {
    "id": "d41af3d6-b201-41fd-9c15-d87b5502a0cb",
    "league": "u12",
    "date": "2027-01-16",
@@ -1791,18 +2955,6 @@
    "homeShort": "LAS",
    "awayShort": "EAC",
    "url": "https://www.eishockey.at/game-center/u12/spiel/d41af3d6-b201-41fd-9c15-d87b5502a0cb?saison=21582"
-  },
-  {
-   "id": "3650652b-5df7-4c11-b4ef-c172a68db472",
-   "league": "u14",
-   "date": "2027-01-16",
-   "time": null,
-   "arenaId": null,
-   "home": "Frisch Saftig Steirisch Graz 99 Juniors",
-   "away": "Black Wings Linz",
-   "homeShort": "99J",
-   "awayShort": "BWL",
-   "url": "https://www.eishockey.at/game-center/u14/spiel/3650652b-5df7-4c11-b4ef-c172a68db472?saison=21579"
   },
   {
    "id": "27babb10-49c7-4655-9d52-3e926ab57f56",
@@ -1817,18 +2969,6 @@
    "url": "https://www.eishockey.at/game-center/u14/spiel/27babb10-49c7-4655-9d52-3e926ab57f56?saison=21579"
   },
   {
-   "id": "3e70ae3f-80b8-4806-bf86-0dcd8bc7a174",
-   "league": "u16",
-   "date": "2027-01-16",
-   "time": null,
-   "arenaId": null,
-   "home": "EC-KAC",
-   "away": "EC iDM VSV",
-   "homeShort": "KAC",
-   "awayShort": "VSV",
-   "url": "https://www.eishockey.at/game-center/u16/spiel/3e70ae3f-80b8-4806-bf86-0dcd8bc7a174?saison=21576"
-  },
-  {
    "id": "46281030-5d7e-4f3c-a0d6-d0480e60d3bb",
    "league": "u16",
    "date": "2027-01-16",
@@ -1841,16 +2981,16 @@
    "url": "https://www.eishockey.at/game-center/u16/spiel/46281030-5d7e-4f3c-a0d6-d0480e60d3bb?saison=21576"
   },
   {
-   "id": "6a2b7edc-d0d5-4f76-9a7f-9f23da8b25d1",
+   "id": "3e70ae3f-80b8-4806-bf86-0dcd8bc7a174",
    "league": "u16",
    "date": "2027-01-16",
    "time": null,
    "arenaId": null,
-   "home": "EV Vienna Capitals",
-   "away": "Eishockey Akademie Steiermark",
-   "homeShort": "VIC",
-   "awayShort": "EAS",
-   "url": "https://www.eishockey.at/game-center/u16/spiel/6a2b7edc-d0d5-4f76-9a7f-9f23da8b25d1?saison=21576"
+   "home": "EC-KAC",
+   "away": "EC iDM VSV",
+   "homeShort": "KAC",
+   "awayShort": "VSV",
+   "url": "https://www.eishockey.at/game-center/u16/spiel/3e70ae3f-80b8-4806-bf86-0dcd8bc7a174?saison=21576"
   },
   {
    "id": "57a684a4-d659-471d-a7d5-a0fc07d96f92",
@@ -1865,18 +3005,6 @@
    "url": "https://www.eishockey.at/game-center/u18/spiel/57a684a4-d659-471d-a7d5-a0fc07d96f92?saison=21491"
   },
   {
-   "id": "580d3d05-64a1-40f1-9ea7-19018bc9e505",
-   "league": "u18",
-   "date": "2027-01-16",
-   "time": null,
-   "arenaId": null,
-   "home": "Ujpesti Jegkorong Akademia",
-   "away": "DVTK Jegesmedvek Jegkorong Sp.",
-   "homeShort": "UJA",
-   "awayShort": "DJA",
-   "url": "https://www.eishockey.at/game-center/u18/spiel/580d3d05-64a1-40f1-9ea7-19018bc9e505?saison=21491"
-  },
-  {
    "id": "cb27033d-1c50-4cf2-ae07-f100266a8a59",
    "league": "u18",
    "date": "2027-01-16",
@@ -1887,6 +3015,18 @@
    "homeShort": "EAS",
    "awayShort": "KAC",
    "url": "https://www.eishockey.at/game-center/u18/spiel/cb27033d-1c50-4cf2-ae07-f100266a8a59?saison=21491"
+  },
+  {
+   "id": "580d3d05-64a1-40f1-9ea7-19018bc9e505",
+   "league": "u18",
+   "date": "2027-01-16",
+   "time": null,
+   "arenaId": null,
+   "home": "Ujpesti Jegkorong Akademia",
+   "away": "DVTK Jegesmedvek Jegkorong Sp.",
+   "homeShort": "UJA",
+   "awayShort": "DJA",
+   "url": "https://www.eishockey.at/game-center/u18/spiel/580d3d05-64a1-40f1-9ea7-19018bc9e505?saison=21491"
   },
   {
    "id": "aec5c369-55a0-4ce9-8cea-79608e02c3c6",
@@ -1901,42 +3041,6 @@
    "url": "https://www.eishockey.at/game-center/u20/spiel/aec5c369-55a0-4ce9-8cea-79608e02c3c6?saison=21488"
   },
   {
-   "id": "d2e03a45-3e07-4ae3-80f1-2086ffccf0d4",
-   "league": "u20",
-   "date": "2027-01-16",
-   "time": null,
-   "arenaId": null,
-   "home": "Budapest Jegkorong Akademia",
-   "away": "HKMK Bled",
-   "homeShort": "BJA",
-   "awayShort": "HKMK",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/d2e03a45-3e07-4ae3-80f1-2086ffccf0d4?saison=21488"
-  },
-  {
-   "id": "43f00a2d-ba83-46fd-bc33-cdc637d826d6",
-   "league": "u20",
-   "date": "2027-01-16",
-   "time": null,
-   "arenaId": null,
-   "home": "DVTK Jegesmedvek Jegkorong Sportakademia",
-   "away": "EC IDM VSV",
-   "homeShort": "DJA",
-   "awayShort": "VSV",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/43f00a2d-ba83-46fd-bc33-cdc637d826d6?saison=21488"
-  },
-  {
-   "id": "4c4693b7-18bb-4fdf-81bf-a9ebc0b56c38",
-   "league": "u20",
-   "date": "2027-01-16",
-   "time": null,
-   "arenaId": null,
-   "home": "Vasas SC",
-   "away": "EC Red Bull Salzburg",
-   "homeShort": "VAS",
-   "awayShort": "RBS",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/4c4693b7-18bb-4fdf-81bf-a9ebc0b56c38?saison=21488"
-  },
-  {
    "id": "37a429a4-cad9-401a-99c1-75d59a1d6ddc",
    "league": "u20",
    "date": "2027-01-16",
@@ -1947,6 +3051,30 @@
    "homeShort": "UJA",
    "awayShort": "EAS",
    "url": "https://www.eishockey.at/game-center/u20/spiel/37a429a4-cad9-401a-99c1-75d59a1d6ddc?saison=21488"
+  },
+  {
+   "id": "b6e50e17-fe9d-4411-ab64-3e43b4d0b202",
+   "league": "u20",
+   "date": "2027-01-16",
+   "time": null,
+   "arenaId": null,
+   "home": "Icehawks Hockey Club",
+   "away": "HD - mladi - Jesenice",
+   "homeShort": "IHC",
+   "awayShort": "HDJ",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/b6e50e17-fe9d-4411-ab64-3e43b4d0b202?saison=21488"
+  },
+  {
+   "id": "d2e03a45-3e07-4ae3-80f1-2086ffccf0d4",
+   "league": "u20",
+   "date": "2027-01-16",
+   "time": null,
+   "arenaId": null,
+   "home": "Budapest Jegkorong Akademia",
+   "away": "HKMK Bled",
+   "homeShort": "BJA",
+   "awayShort": "HKMK",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/d2e03a45-3e07-4ae3-80f1-2086ffccf0d4?saison=21488"
   },
   {
    "id": "312ab100-f2f4-4cb3-b569-393cbceae115",
@@ -1961,16 +3089,28 @@
    "url": "https://www.eishockey.at/game-center/u20/spiel/312ab100-f2f4-4cb3-b569-393cbceae115?saison=21488"
   },
   {
-   "id": "b6e50e17-fe9d-4411-ab64-3e43b4d0b202",
+   "id": "4c4693b7-18bb-4fdf-81bf-a9ebc0b56c38",
    "league": "u20",
    "date": "2027-01-16",
    "time": null,
    "arenaId": null,
-   "home": "Icehawks Hockey Club",
-   "away": "HD - mladi - Jesenice",
-   "homeShort": "IHC",
-   "awayShort": "HDJ",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/b6e50e17-fe9d-4411-ab64-3e43b4d0b202?saison=21488"
+   "home": "Vasas SC",
+   "away": "EC Red Bull Salzburg",
+   "homeShort": "VAS",
+   "awayShort": "RBS",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/4c4693b7-18bb-4fdf-81bf-a9ebc0b56c38?saison=21488"
+  },
+  {
+   "id": "43f00a2d-ba83-46fd-bc33-cdc637d826d6",
+   "league": "u20",
+   "date": "2027-01-16",
+   "time": null,
+   "arenaId": null,
+   "home": "DVTK Jegesmedvek Jegkorong Sportakademia",
+   "away": "EC IDM VSV",
+   "homeShort": "DJA",
+   "awayShort": "VSV",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/43f00a2d-ba83-46fd-bc33-cdc637d826d6?saison=21488"
   },
   {
    "id": "0f0b284d-c2c0-4a73-90f6-546ba5a1c857",
@@ -1995,6 +3135,18 @@
    "homeShort": "VIC",
    "awayShort": "AIA",
    "url": "https://www.eishockey.at/game-center/u20/spiel/587694b2-1286-4947-a967-e987d77a656f?saison=21488"
+  },
+  {
+   "id": "a867bee5-f71e-4ff2-8618-02cf402dd1de",
+   "league": "u18",
+   "date": "2027-01-17",
+   "time": "11:00",
+   "arenaId": "salzburg-red-bull-akademie-ice2",
+   "home": "EC Red Bull Salzburg",
+   "away": "Alps Ice Academy",
+   "homeShort": "RBS",
+   "awayShort": "AIA",
+   "url": "https://www.eishockey.at/game-center/u18/spiel/a867bee5-f71e-4ff2-8618-02cf402dd1de?saison=21491"
   },
   {
    "id": "19afb5e5-4845-4cae-9975-ac32e9fbc679",
@@ -2033,6 +3185,42 @@
    "url": "https://www.eishockey.at/game-center/debl2/spiel/ecb8205d-3bb3-45df-9402-7ce86d6ba229?saison=22326"
   },
   {
+   "id": "2a7fafae-0681-4f0e-9301-486c24313ddf",
+   "league": "u16",
+   "date": "2027-01-17",
+   "time": "12:25",
+   "arenaId": "wien-neuro-io-arena-halle-2",
+   "home": "EV Vienna Capitals",
+   "away": "Eishockey Akademie Steiermark",
+   "homeShort": "VIC",
+   "awayShort": "EAS",
+   "url": "https://www.eishockey.at/game-center/u16/spiel/2a7fafae-0681-4f0e-9301-486c24313ddf?saison=21576"
+  },
+  {
+   "id": "cc2f9a8e-ba4d-40ff-ab7f-2800c855bb3e",
+   "league": "u20",
+   "date": "2027-01-17",
+   "time": "15:45",
+   "arenaId": "bruck-an-der-leitha-eisarena",
+   "home": "Icehawks Hockey Club",
+   "away": "Nordic Hockey Academy",
+   "homeShort": "IHC",
+   "awayShort": "NHA",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/cc2f9a8e-ba4d-40ff-ab7f-2800c855bb3e?saison=21488"
+  },
+  {
+   "id": "icehl-8451",
+   "league": "ice",
+   "date": "2027-01-17",
+   "time": "16:00",
+   "arenaId": "linz-linz-ag-eisarena-a",
+   "home": "Steinbach Black Wings Linz",
+   "away": "HCB Südtirol Alperia",
+   "homeShort": "BWL",
+   "awayShort": "HCB",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8451?saison=2026"
+  },
+  {
    "id": "6e7d00f1-a01b-4e2b-b43d-c47caf47778b",
    "league": "u18",
    "date": "2027-01-17",
@@ -2043,6 +3231,30 @@
    "homeShort": "EAS",
    "awayShort": "VSV",
    "url": "https://www.eishockey.at/game-center/u18/spiel/6e7d00f1-a01b-4e2b-b43d-c47caf47778b?saison=21491"
+  },
+  {
+   "id": "icehl-8452",
+   "league": "ice",
+   "date": "2027-01-17",
+   "time": "17:00",
+   "arenaId": "feldkirch-vorarlberghalle",
+   "home": "Pioneers Vorarlberg",
+   "away": "Vienna Capitals",
+   "homeShort": "PIV",
+   "awayShort": "VIC",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8452?saison=2026"
+  },
+  {
+   "id": "icehl-8453",
+   "league": "ice",
+   "date": "2027-01-17",
+   "time": "17:30",
+   "arenaId": "villach-stadthalle",
+   "home": "EC iDM Wärmepumpen VSV",
+   "away": "EC Red Bull Salzburg",
+   "homeShort": "VSV",
+   "awayShort": "RBS",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8453?saison=2026"
   },
   {
    "id": "db9eb579-2199-438d-a672-fe6f4315bad0",
@@ -2057,18 +3269,6 @@
    "url": "https://www.eishockey.at/game-center/debl/spiel/db9eb579-2199-438d-a672-fe6f4315bad0?saison=22297"
   },
   {
-   "id": "895a63fa-293d-4315-af0e-fda4049f7436",
-   "league": "debl",
-   "date": "2027-01-17",
-   "time": null,
-   "arenaId": null,
-   "home": "Ferencvarosi Torna Club",
-   "away": "MAC Marilyn Budapest",
-   "homeShort": "FTC",
-   "awayShort": "MAC",
-   "url": "https://www.eishockey.at/game-center/debl/spiel/895a63fa-293d-4315-af0e-fda4049f7436?saison=22297"
-  },
-  {
    "id": "58d38033-6cd1-4bd7-9c2e-5ce4023d1926",
    "league": "debl",
    "date": "2027-01-17",
@@ -2079,6 +3279,18 @@
    "homeShort": "HKS",
    "awayShort": "ICE",
    "url": "https://www.eishockey.at/game-center/debl/spiel/58d38033-6cd1-4bd7-9c2e-5ce4023d1926?saison=22297"
+  },
+  {
+   "id": "895a63fa-293d-4315-af0e-fda4049f7436",
+   "league": "debl",
+   "date": "2027-01-17",
+   "time": null,
+   "arenaId": null,
+   "home": "Ferencvarosi Torna Club",
+   "away": "MAC Marilyn Budapest",
+   "homeShort": "FTC",
+   "awayShort": "MAC",
+   "url": "https://www.eishockey.at/game-center/debl/spiel/895a63fa-293d-4315-af0e-fda4049f7436?saison=22297"
   },
   {
    "id": "c16fbcf6-7254-43b5-9231-3ff5344fbea3",
@@ -2117,30 +3329,6 @@
    "url": "https://www.eishockey.at/game-center/u16/spiel/bf1ea8b1-1a57-4546-8d56-b89aa248f931?saison=21576"
   },
   {
-   "id": "2a7fafae-0681-4f0e-9301-486c24313ddf",
-   "league": "u16",
-   "date": "2027-01-17",
-   "time": null,
-   "arenaId": null,
-   "home": "EV Vienna Capitals",
-   "away": "Eishockey Akademie Steiermark",
-   "homeShort": "VIC",
-   "awayShort": "EAS",
-   "url": "https://www.eishockey.at/game-center/u16/spiel/2a7fafae-0681-4f0e-9301-486c24313ddf?saison=21576"
-  },
-  {
-   "id": "a867bee5-f71e-4ff2-8618-02cf402dd1de",
-   "league": "u18",
-   "date": "2027-01-17",
-   "time": null,
-   "arenaId": null,
-   "home": "EC Red Bull Salzburg",
-   "away": "Alps Ice Academy",
-   "homeShort": "RBS",
-   "awayShort": "AIA",
-   "url": "https://www.eishockey.at/game-center/u18/spiel/a867bee5-f71e-4ff2-8618-02cf402dd1de?saison=21491"
-  },
-  {
    "id": "a3aec1f7-94b7-4157-a9d3-bbc3efd3a255",
    "league": "u18",
    "date": "2027-01-17",
@@ -2153,18 +3341,6 @@
    "url": "https://www.eishockey.at/game-center/u18/spiel/a3aec1f7-94b7-4157-a9d3-bbc3efd3a255?saison=21491"
   },
   {
-   "id": "d29f70c0-a536-419e-ade8-73100ca080fc",
-   "league": "u18",
-   "date": "2027-01-17",
-   "time": null,
-   "arenaId": null,
-   "home": "DVTK Jegesmedvek Jegkorong Sp.",
-   "away": "Fehervar Hockey Academy 19",
-   "homeShort": "DJA",
-   "awayShort": "FEHA19",
-   "url": "https://www.eishockey.at/game-center/u18/spiel/d29f70c0-a536-419e-ade8-73100ca080fc?saison=21491"
-  },
-  {
    "id": "4eab6ddb-4f74-4654-81e5-4534604054ee",
    "league": "u18",
    "date": "2027-01-17",
@@ -2175,6 +3351,18 @@
    "homeShort": "UJA",
    "awayShort": "VAS",
    "url": "https://www.eishockey.at/game-center/u18/spiel/4eab6ddb-4f74-4654-81e5-4534604054ee?saison=21491"
+  },
+  {
+   "id": "d29f70c0-a536-419e-ade8-73100ca080fc",
+   "league": "u18",
+   "date": "2027-01-17",
+   "time": null,
+   "arenaId": null,
+   "home": "DVTK Jegesmedvek Jegkorong Sp.",
+   "away": "Fehervar Hockey Academy 19",
+   "homeShort": "DJA",
+   "awayShort": "FEHA19",
+   "url": "https://www.eishockey.at/game-center/u18/spiel/d29f70c0-a536-419e-ade8-73100ca080fc?saison=21491"
   },
   {
    "id": "63d8cd36-90de-494c-a206-9a1e536dc4df",
@@ -2213,16 +3401,16 @@
    "url": "https://www.eishockey.at/game-center/u20/spiel/797d4225-b622-4c4d-918b-73c6917d23b7?saison=21488"
   },
   {
-   "id": "cc2f9a8e-ba4d-40ff-ab7f-2800c855bb3e",
-   "league": "u20",
-   "date": "2027-01-17",
-   "time": null,
-   "arenaId": null,
-   "home": "Icehawks Hockey Club",
-   "away": "Nordic Hockey Academy",
-   "homeShort": "IHC",
-   "awayShort": "NHA",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/cc2f9a8e-ba4d-40ff-ab7f-2800c855bb3e?saison=21488"
+   "id": "d3307bef-fdbe-4885-9948-abfa22a7d754",
+   "league": "alps",
+   "date": "2027-01-19",
+   "time": "19:15",
+   "arenaId": "salzburg-volksgarten-eisarena",
+   "home": "Red Bull Hockey Juniors",
+   "away": "EC-KAC Future Team",
+   "homeShort": "RBJ",
+   "awayShort": "KFT",
+   "url": "https://www.eishockey.at/game-center/alps/spiel/d3307bef-fdbe-4885-9948-abfa22a7d754?saison=21947"
   },
   {
    "id": "bdcef841-598c-4774-997e-7dfac7bf0d52",
@@ -2235,6 +3423,18 @@
    "homeShort": "BWL",
    "awayShort": "VIC",
    "url": "https://www.eishockey.at/game-center/u20/spiel/bdcef841-598c-4774-997e-7dfac7bf0d52?saison=21488"
+  },
+  {
+   "id": "icehl-8454",
+   "league": "ice",
+   "date": "2027-01-20",
+   "time": "19:15",
+   "arenaId": "wien-neuro-io-arena-haupthalle",
+   "home": "Vienna Capitals",
+   "away": "EC iDM Wärmepumpen VSV",
+   "homeShort": "VIC",
+   "awayShort": "VSV",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8454?saison=2026"
   },
   {
    "id": "948be74a-d574-4125-9fae-b4ce28846827",
@@ -2285,6 +3485,90 @@
    "url": "https://www.eishockey.at/game-center/u20/spiel/0a6cb531-0c45-4584-879f-7494c2f971cc?saison=21488"
   },
   {
+   "id": "56ca4791-666b-48ef-8b77-8a96f42cbbfd",
+   "league": "alps",
+   "date": "2027-01-21",
+   "time": "19:00",
+   "arenaId": "klagenfurt-heidi-horten-arena",
+   "home": "EC-KAC Future Team",
+   "away": "HC Gherdeina valgardena.it",
+   "homeShort": "KFT",
+   "awayShort": "GHE",
+   "url": "https://www.eishockey.at/game-center/alps/spiel/56ca4791-666b-48ef-8b77-8a96f42cbbfd?saison=21947"
+  },
+  {
+   "id": "61534245-15fd-4a8c-bb68-3ff68149003e",
+   "league": "u20",
+   "date": "2027-01-22",
+   "time": "16:15",
+   "arenaId": "bruck-an-der-leitha-eisarena",
+   "home": "Icehawks Hockey Club",
+   "away": "Hiti Academy Bled Hawks",
+   "homeShort": "IHC",
+   "awayShort": "HABH",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/61534245-15fd-4a8c-bb68-3ff68149003e?saison=21488"
+  },
+  {
+   "id": "icehl-8456",
+   "league": "ice",
+   "date": "2027-01-22",
+   "time": "19:15",
+   "arenaId": "klagenfurt-heidi-horten-arena",
+   "home": "EC-KAC",
+   "away": "HC Falkensteiner Pustertal",
+   "homeShort": "KAC",
+   "awayShort": "HCP",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8456?saison=2026"
+  },
+  {
+   "id": "icehl-8457",
+   "league": "ice",
+   "date": "2027-01-22",
+   "time": "19:15",
+   "arenaId": "salzburg-volksgarten-eisarena",
+   "home": "EC Red Bull Salzburg",
+   "away": "Milano HC",
+   "homeShort": "RBS",
+   "awayShort": "MHC",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8457?saison=2026"
+  },
+  {
+   "id": "icehl-8458",
+   "league": "ice",
+   "date": "2027-01-22",
+   "time": "19:15",
+   "arenaId": "linz-linz-ag-eisarena-a",
+   "home": "Steinbach Black Wings Linz",
+   "away": "Olimpija Ljubljana",
+   "homeShort": "BWL",
+   "awayShort": "OLL",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8458?saison=2026"
+  },
+  {
+   "id": "icehl-8459",
+   "league": "ice",
+   "date": "2027-01-22",
+   "time": "19:30",
+   "arenaId": "feldkirch-vorarlberghalle",
+   "home": "Pioneers Vorarlberg",
+   "away": "Moser Medical Graz99ers",
+   "homeShort": "PIV",
+   "awayShort": "G99",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8459?saison=2026"
+  },
+  {
+   "id": "a098a813-f987-4607-8d65-848aebc352ab",
+   "league": "oeel",
+   "date": "2027-01-22",
+   "time": "19:30",
+   "arenaId": "kundl-eisarena",
+   "home": "EHC Kundl",
+   "away": "EHC Lustenau",
+   "homeShort": "KUN",
+   "awayShort": "EHC",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/a098a813-f987-4607-8d65-848aebc352ab?saison=21405"
+  },
+  {
    "id": "4655ed20-7f49-46dc-9677-3ddf9a3b53cd",
    "league": "debl",
    "date": "2027-01-22",
@@ -2297,16 +3581,16 @@
    "url": "https://www.eishockey.at/game-center/debl/spiel/4655ed20-7f49-46dc-9677-3ddf9a3b53cd?saison=22297"
   },
   {
-   "id": "ef0bc0cb-7fe8-4a3e-a326-b2fe03f1ee3b",
+   "id": "22fd06d1-166e-4e6d-b03e-7bcdbc40d07c",
    "league": "u20",
    "date": "2027-01-22",
    "time": null,
    "arenaId": null,
-   "home": "EC IDM VSV",
-   "away": "Eishockey Akademie Steiermark",
-   "homeShort": "VSV",
-   "awayShort": "EAS",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/ef0bc0cb-7fe8-4a3e-a326-b2fe03f1ee3b?saison=21488"
+   "home": "HKMK Bled",
+   "away": "Nordic Hockey Academy",
+   "homeShort": "HKMK",
+   "awayShort": "NHA",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/22fd06d1-166e-4e6d-b03e-7bcdbc40d07c?saison=21488"
   },
   {
    "id": "89ca9ceb-9f1f-437b-84f8-3f2828f8e54b",
@@ -2321,28 +3605,16 @@
    "url": "https://www.eishockey.at/game-center/u20/spiel/89ca9ceb-9f1f-437b-84f8-3f2828f8e54b?saison=21488"
   },
   {
-   "id": "61534245-15fd-4a8c-bb68-3ff68149003e",
+   "id": "ef0bc0cb-7fe8-4a3e-a326-b2fe03f1ee3b",
    "league": "u20",
    "date": "2027-01-22",
    "time": null,
    "arenaId": null,
-   "home": "Icehawks Hockey Club",
-   "away": "Hiti Academy Bled Hawks",
-   "homeShort": "IHC",
-   "awayShort": "HABH",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/61534245-15fd-4a8c-bb68-3ff68149003e?saison=21488"
-  },
-  {
-   "id": "22fd06d1-166e-4e6d-b03e-7bcdbc40d07c",
-   "league": "u20",
-   "date": "2027-01-22",
-   "time": null,
-   "arenaId": null,
-   "home": "HKMK Bled",
-   "away": "Nordic Hockey Academy",
-   "homeShort": "HKMK",
-   "awayShort": "NHA",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/22fd06d1-166e-4e6d-b03e-7bcdbc40d07c?saison=21488"
+   "home": "EC IDM VSV",
+   "away": "Eishockey Akademie Steiermark",
+   "homeShort": "VSV",
+   "awayShort": "EAS",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/ef0bc0cb-7fe8-4a3e-a326-b2fe03f1ee3b?saison=21488"
   },
   {
    "id": "18d7c1e6-ef92-467e-9437-4da5bf20da5c",
@@ -2405,6 +3677,54 @@
    "url": "https://www.eishockey.at/game-center/u16/spiel/03f0c39e-4690-45f5-9001-fd99a21481c2?saison=21576"
   },
   {
+   "id": "7981633c-04f5-4bff-aa20-13bb850556a1",
+   "league": "oeel",
+   "date": "2027-01-23",
+   "time": "17:30",
+   "arenaId": "hohenems-eisstadion",
+   "home": "SC Samina Hohenems",
+   "away": "HC Kufstein",
+   "homeShort": "SCH",
+   "awayShort": "HCK",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/7981633c-04f5-4bff-aa20-13bb850556a1?saison=21405"
+  },
+  {
+   "id": "2c7dbcfc-8c3e-4b8b-aa5c-b406422ac60f",
+   "league": "oeel",
+   "date": "2027-01-23",
+   "time": "18:30",
+   "arenaId": "kapfenberg-stadthalle",
+   "home": "KSV Kängurus",
+   "away": "UEHV CAM4DENT Sharks Gmunden",
+   "homeShort": "KSV",
+   "awayShort": "TSG",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/2c7dbcfc-8c3e-4b8b-aa5c-b406422ac60f?saison=21405"
+  },
+  {
+   "id": "fd406614-f1cb-4136-8316-9a0d67a98e79",
+   "league": "alps",
+   "date": "2027-01-23",
+   "time": "19:30",
+   "arenaId": "zell-am-see-hockey-arena",
+   "home": "EK Die Zeller Eisbären",
+   "away": "HC Meran/o Pircher",
+   "homeShort": "EKZ",
+   "awayShort": "HCM",
+   "url": "https://www.eishockey.at/game-center/alps/spiel/fd406614-f1cb-4136-8316-9a0d67a98e79?saison=21947"
+  },
+  {
+   "id": "02aeb066-7a93-40c2-bcc7-87402ce967e2",
+   "league": "oeel",
+   "date": "2027-01-23",
+   "time": "19:30",
+   "arenaId": "dornbirn-messestadion",
+   "home": "Dornbirner Eishockey Club",
+   "away": "WSG Swarovski Wattens - Penguins",
+   "homeShort": "DEC",
+   "awayShort": "WSG",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/02aeb066-7a93-40c2-bcc7-87402ce967e2?saison=21405"
+  },
+  {
    "id": "c153e4d2-a3ad-4f75-8b6f-711145bc7803",
    "league": "debl",
    "date": "2027-01-23",
@@ -2441,16 +3761,28 @@
    "url": "https://www.eishockey.at/game-center/debl2/spiel/1b4f8ecd-60a4-48a1-8657-569306958e53?saison=22326"
   },
   {
-   "id": "c0a645b2-6d30-472d-a00f-e94ed7f16a90",
-   "league": "u12",
+   "id": "bd1733de-2ccd-426e-a4cc-a541e840d6ff",
+   "league": "oeel",
    "date": "2027-01-23",
    "time": null,
-   "arenaId": null,
-   "home": "HC Ferlach",
-   "away": "Black Wings Linz",
-   "homeShort": "HCF",
-   "awayShort": "BWL",
-   "url": "https://www.eishockey.at/game-center/u12/spiel/c0a645b2-6d30-472d-a00f-e94ed7f16a90?saison=21582"
+   "arenaId": "wien-heumarkt-eislaufplatz",
+   "home": "Wiener Eislauf-Verein",
+   "away": "ATSE Graz - Eishockey",
+   "homeShort": "WEV",
+   "awayShort": "ATSE",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/bd1733de-2ccd-426e-a4cc-a541e840d6ff?saison=21405"
+  },
+  {
+   "id": "14f7066e-8e2e-40a3-9ac8-1783b6fe23f2",
+   "league": "oeel",
+   "date": "2027-01-23",
+   "time": null,
+   "arenaId": "linz-linz-ag-eisarena-a",
+   "home": "ASKÖ Grizzlies Linz",
+   "away": "HDK Maribor",
+   "homeShort": "AGL",
+   "awayShort": "MAR",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/14f7066e-8e2e-40a3-9ac8-1783b6fe23f2?saison=21405"
   },
   {
    "id": "a0c635bc-bae7-49fb-80bb-61b62577348a",
@@ -2465,16 +3797,16 @@
    "url": "https://www.eishockey.at/game-center/u12/spiel/a0c635bc-bae7-49fb-80bb-61b62577348a?saison=21582"
   },
   {
-   "id": "23fd4c51-a9d6-42c7-8811-732711472575",
+   "id": "c0a645b2-6d30-472d-a00f-e94ed7f16a90",
    "league": "u12",
    "date": "2027-01-23",
    "time": null,
    "arenaId": null,
-   "home": "EC iDM VSV",
-   "away": "EC-KAC",
-   "homeShort": "VSV",
-   "awayShort": "KAC",
-   "url": "https://www.eishockey.at/game-center/u12/spiel/23fd4c51-a9d6-42c7-8811-732711472575?saison=21582"
+   "home": "HC Ferlach",
+   "away": "Black Wings Linz",
+   "homeShort": "HCF",
+   "awayShort": "BWL",
+   "url": "https://www.eishockey.at/game-center/u12/spiel/c0a645b2-6d30-472d-a00f-e94ed7f16a90?saison=21582"
   },
   {
    "id": "65ea14e7-705c-4663-8f32-127159f758ac",
@@ -2487,6 +3819,18 @@
    "homeShort": "RBS",
    "awayShort": "99J",
    "url": "https://www.eishockey.at/game-center/u12/spiel/65ea14e7-705c-4663-8f32-127159f758ac?saison=21582"
+  },
+  {
+   "id": "23fd4c51-a9d6-42c7-8811-732711472575",
+   "league": "u12",
+   "date": "2027-01-23",
+   "time": null,
+   "arenaId": null,
+   "home": "EC iDM VSV",
+   "away": "EC-KAC",
+   "homeShort": "VSV",
+   "awayShort": "KAC",
+   "url": "https://www.eishockey.at/game-center/u12/spiel/23fd4c51-a9d6-42c7-8811-732711472575?saison=21582"
   },
   {
    "id": "ee9a18ec-3303-4e53-8b76-b07cd9375f4b",
@@ -2525,16 +3869,16 @@
    "url": "https://www.eishockey.at/game-center/u16/spiel/28566d0c-10e3-4c81-90a5-cf2fa9a561ff?saison=21576"
   },
   {
-   "id": "77db6b47-5ded-4d49-89e1-910dd9bc9ded",
+   "id": "99732075-82ea-4cee-a9c1-2d5c604de9b2",
    "league": "u18",
    "date": "2027-01-23",
    "time": null,
    "arenaId": null,
-   "home": "Budapest Jegkorong Akademia",
-   "away": "EC Red Bull Salzburg",
-   "homeShort": "BJA",
-   "awayShort": "RBS",
-   "url": "https://www.eishockey.at/game-center/u18/spiel/77db6b47-5ded-4d49-89e1-910dd9bc9ded?saison=21491"
+   "home": "EC iDM VSV",
+   "away": "Fehervar Hockey Academy 19",
+   "homeShort": "VSV",
+   "awayShort": "FEHA19",
+   "url": "https://www.eishockey.at/game-center/u18/spiel/99732075-82ea-4cee-a9c1-2d5c604de9b2?saison=21491"
   },
   {
    "id": "f9ceb3e3-2bda-423d-b0a8-a603611b423d",
@@ -2549,18 +3893,6 @@
    "url": "https://www.eishockey.at/game-center/u18/spiel/f9ceb3e3-2bda-423d-b0a8-a603611b423d?saison=21491"
   },
   {
-   "id": "99732075-82ea-4cee-a9c1-2d5c604de9b2",
-   "league": "u18",
-   "date": "2027-01-23",
-   "time": null,
-   "arenaId": null,
-   "home": "EC iDM VSV",
-   "away": "Fehervar Hockey Academy 19",
-   "homeShort": "VSV",
-   "awayShort": "FEHA19",
-   "url": "https://www.eishockey.at/game-center/u18/spiel/99732075-82ea-4cee-a9c1-2d5c604de9b2?saison=21491"
-  },
-  {
    "id": "6008a69f-cdbe-447a-87a5-a89280321eb1",
    "league": "u18",
    "date": "2027-01-23",
@@ -2571,6 +3903,18 @@
    "homeShort": "VAS",
    "awayShort": "ELZV",
    "url": "https://www.eishockey.at/game-center/u18/spiel/6008a69f-cdbe-447a-87a5-a89280321eb1?saison=21491"
+  },
+  {
+   "id": "77db6b47-5ded-4d49-89e1-910dd9bc9ded",
+   "league": "u18",
+   "date": "2027-01-23",
+   "time": null,
+   "arenaId": null,
+   "home": "Budapest Jegkorong Akademia",
+   "away": "EC Red Bull Salzburg",
+   "homeShort": "BJA",
+   "awayShort": "RBS",
+   "url": "https://www.eishockey.at/game-center/u18/spiel/77db6b47-5ded-4d49-89e1-910dd9bc9ded?saison=21491"
   },
   {
    "id": "03b3b542-037d-43d1-8efd-9912902e0480",
@@ -2585,30 +3929,6 @@
    "url": "https://www.eishockey.at/game-center/u18/spiel/03b3b542-037d-43d1-8efd-9912902e0480?saison=21491"
   },
   {
-   "id": "6279a92e-0a2b-4e2c-ab18-6fa092a989ba",
-   "league": "u20",
-   "date": "2027-01-23",
-   "time": null,
-   "arenaId": null,
-   "home": "Nordic Hockey Academy",
-   "away": "Black Wings Linz",
-   "homeShort": "NHA",
-   "awayShort": "BWL",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/6279a92e-0a2b-4e2c-ab18-6fa092a989ba?saison=21488"
-  },
-  {
-   "id": "b6e8c1f9-f51f-42b8-b97f-5f6d90d39e83",
-   "league": "u20",
-   "date": "2027-01-23",
-   "time": null,
-   "arenaId": null,
-   "home": "Budapest Jegkorong Akademia",
-   "away": "Vasas SC",
-   "homeShort": "BJA",
-   "awayShort": "VAS",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/b6e8c1f9-f51f-42b8-b97f-5f6d90d39e83?saison=21488"
-  },
-  {
    "id": "d462c991-0060-4f09-abe1-6d42a8e083a3",
    "league": "u20",
    "date": "2027-01-23",
@@ -2619,42 +3939,6 @@
    "homeShort": "OHA",
    "awayShort": "DJA",
    "url": "https://www.eishockey.at/game-center/u20/spiel/d462c991-0060-4f09-abe1-6d42a8e083a3?saison=21488"
-  },
-  {
-   "id": "686938b7-b50a-4a32-a683-6aa38d840f4d",
-   "league": "u20",
-   "date": "2027-01-23",
-   "time": null,
-   "arenaId": null,
-   "home": "Ujpesti Jegkorong Akademia",
-   "away": "EC Red Bull Salzburg",
-   "homeShort": "UJA",
-   "awayShort": "RBS",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/686938b7-b50a-4a32-a683-6aa38d840f4d?saison=21488"
-  },
-  {
-   "id": "db5f0633-c910-4b24-bb7f-827384f914cd",
-   "league": "u20",
-   "date": "2027-01-23",
-   "time": null,
-   "arenaId": null,
-   "home": "HKMK Bled",
-   "away": "Eishockey Akademie Steiermark",
-   "homeShort": "HKMK",
-   "awayShort": "EAS",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/db5f0633-c910-4b24-bb7f-827384f914cd?saison=21488"
-  },
-  {
-   "id": "853b9877-efe7-46a0-a666-05986d28429e",
-   "league": "u20",
-   "date": "2027-01-23",
-   "time": null,
-   "arenaId": null,
-   "home": "EV Vienna Capitals",
-   "away": "HD - mladi - Jesenice",
-   "homeShort": "VIC",
-   "awayShort": "HDJ",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/853b9877-efe7-46a0-a666-05986d28429e?saison=21488"
   },
   {
    "id": "d337fcc1-486c-48cc-bfa4-76ea9d860311",
@@ -2681,6 +3965,66 @@
    "url": "https://www.eishockey.at/game-center/u20/spiel/64e5dd14-ca75-4659-9f87-eab428e9d234?saison=21488"
   },
   {
+   "id": "853b9877-efe7-46a0-a666-05986d28429e",
+   "league": "u20",
+   "date": "2027-01-23",
+   "time": null,
+   "arenaId": null,
+   "home": "EV Vienna Capitals",
+   "away": "HD - mladi - Jesenice",
+   "homeShort": "VIC",
+   "awayShort": "HDJ",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/853b9877-efe7-46a0-a666-05986d28429e?saison=21488"
+  },
+  {
+   "id": "686938b7-b50a-4a32-a683-6aa38d840f4d",
+   "league": "u20",
+   "date": "2027-01-23",
+   "time": null,
+   "arenaId": null,
+   "home": "Ujpesti Jegkorong Akademia",
+   "away": "EC Red Bull Salzburg",
+   "homeShort": "UJA",
+   "awayShort": "RBS",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/686938b7-b50a-4a32-a683-6aa38d840f4d?saison=21488"
+  },
+  {
+   "id": "6279a92e-0a2b-4e2c-ab18-6fa092a989ba",
+   "league": "u20",
+   "date": "2027-01-23",
+   "time": null,
+   "arenaId": null,
+   "home": "Nordic Hockey Academy",
+   "away": "Black Wings Linz",
+   "homeShort": "NHA",
+   "awayShort": "BWL",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/6279a92e-0a2b-4e2c-ab18-6fa092a989ba?saison=21488"
+  },
+  {
+   "id": "b6e8c1f9-f51f-42b8-b97f-5f6d90d39e83",
+   "league": "u20",
+   "date": "2027-01-23",
+   "time": null,
+   "arenaId": null,
+   "home": "Budapest Jegkorong Akademia",
+   "away": "Vasas SC",
+   "homeShort": "BJA",
+   "awayShort": "VAS",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/b6e8c1f9-f51f-42b8-b97f-5f6d90d39e83?saison=21488"
+  },
+  {
+   "id": "db5f0633-c910-4b24-bb7f-827384f914cd",
+   "league": "u20",
+   "date": "2027-01-23",
+   "time": null,
+   "arenaId": null,
+   "home": "HKMK Bled",
+   "away": "Eishockey Akademie Steiermark",
+   "homeShort": "HKMK",
+   "awayShort": "EAS",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/db5f0633-c910-4b24-bb7f-827384f914cd?saison=21488"
+  },
+  {
    "id": "a94c0bf3-d079-4fac-a767-cd30de95527e",
    "league": "u14",
    "date": "2027-01-24",
@@ -2691,6 +4035,18 @@
    "homeShort": "BWL",
    "awayShort": "KSV",
    "url": "https://www.eishockey.at/game-center/u14/spiel/a94c0bf3-d079-4fac-a767-cd30de95527e?saison=21579"
+  },
+  {
+   "id": "f6d5f577-0d89-4d33-bdbc-46b81fb5ccfc",
+   "league": "u18",
+   "date": "2027-01-24",
+   "time": "12:45",
+   "arenaId": "graz-merkur-eisstadion-halle-a",
+   "home": "Eishockey Akademie Steiermark",
+   "away": "EV Vienna Capitals",
+   "homeShort": "EAS",
+   "awayShort": "VIC",
+   "url": "https://www.eishockey.at/game-center/u18/spiel/f6d5f577-0d89-4d33-bdbc-46b81fb5ccfc?saison=21491"
   },
   {
    "id": "6ed3f2f6-fda2-4d24-9049-99cabaabf79e",
@@ -2705,6 +4061,18 @@
    "url": "https://www.eishockey.at/game-center/u16/spiel/6ed3f2f6-fda2-4d24-9049-99cabaabf79e?saison=21576"
   },
   {
+   "id": "icehl-8463",
+   "league": "ice",
+   "date": "2027-01-24",
+   "time": "15:00",
+   "arenaId": "salzburg-volksgarten-eisarena",
+   "home": "EC Red Bull Salzburg",
+   "away": "Hydro Fehervar AV 19",
+   "homeShort": "RBS",
+   "awayShort": "AVS",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8463?saison=2026"
+  },
+  {
    "id": "dc777542-7145-4683-b8d4-123313d75dc7",
    "league": "debl2",
    "date": "2027-01-24",
@@ -2717,16 +4085,28 @@
    "url": "https://www.eishockey.at/game-center/debl2/spiel/dc777542-7145-4683-b8d4-123313d75dc7?saison=22326"
   },
   {
-   "id": "a8eac275-e37a-41d8-ac36-9e25ad17ca32",
-   "league": "u12",
+   "id": "icehl-8462",
+   "league": "ice",
    "date": "2027-01-24",
-   "time": null,
-   "arenaId": null,
-   "home": "HC Ferlach",
-   "away": "Black Wings Linz",
-   "homeShort": "HCF",
-   "awayShort": "BWL",
-   "url": "https://www.eishockey.at/game-center/u12/spiel/a8eac275-e37a-41d8-ac36-9e25ad17ca32?saison=21582"
+   "time": "17:30",
+   "arenaId": "villach-stadthalle",
+   "home": "EC iDM Wärmepumpen VSV",
+   "away": "Pioneers Vorarlberg",
+   "homeShort": "VSV",
+   "awayShort": "PIV",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8462?saison=2026"
+  },
+  {
+   "id": "icehl-8466",
+   "league": "ice",
+   "date": "2027-01-24",
+   "time": "17:30",
+   "arenaId": "wien-neuro-io-arena-haupthalle",
+   "home": "Vienna Capitals",
+   "away": "HCB Südtirol Alperia",
+   "homeShort": "VIC",
+   "awayShort": "HCB",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8466?saison=2026"
   },
   {
    "id": "421ee145-2385-441b-b97e-89a48fbb7709",
@@ -2739,6 +4119,18 @@
    "homeShort": "LAS",
    "awayShort": "HCI",
    "url": "https://www.eishockey.at/game-center/u12/spiel/421ee145-2385-441b-b97e-89a48fbb7709?saison=21582"
+  },
+  {
+   "id": "a8eac275-e37a-41d8-ac36-9e25ad17ca32",
+   "league": "u12",
+   "date": "2027-01-24",
+   "time": null,
+   "arenaId": null,
+   "home": "HC Ferlach",
+   "away": "Black Wings Linz",
+   "homeShort": "HCF",
+   "awayShort": "BWL",
+   "url": "https://www.eishockey.at/game-center/u12/spiel/a8eac275-e37a-41d8-ac36-9e25ad17ca32?saison=21582"
   },
   {
    "id": "ccd76e4a-432c-491f-8203-1e88b2c88b90",
@@ -2765,18 +4157,6 @@
    "url": "https://www.eishockey.at/game-center/u14/spiel/6191fee8-b297-4646-a137-c5a1cd6e2de6?saison=21579"
   },
   {
-   "id": "8ff7f53a-0bfb-4564-8805-4ee281945541",
-   "league": "u14",
-   "date": "2027-01-24",
-   "time": null,
-   "arenaId": null,
-   "home": "EC Lower Austria Stars",
-   "away": "Frisch Saftig Steirisch Graz 99 Juniors",
-   "homeShort": "LAS",
-   "awayShort": "99J",
-   "url": "https://www.eishockey.at/game-center/u14/spiel/8ff7f53a-0bfb-4564-8805-4ee281945541?saison=21579"
-  },
-  {
    "id": "0652fc28-94a3-4303-a0ad-8dd14f0aee47",
    "league": "u14",
    "date": "2027-01-24",
@@ -2787,6 +4167,18 @@
    "homeShort": "RBS",
    "awayShort": "KAC",
    "url": "https://www.eishockey.at/game-center/u14/spiel/0652fc28-94a3-4303-a0ad-8dd14f0aee47?saison=21579"
+  },
+  {
+   "id": "8ff7f53a-0bfb-4564-8805-4ee281945541",
+   "league": "u14",
+   "date": "2027-01-24",
+   "time": null,
+   "arenaId": null,
+   "home": "EC Lower Austria Stars",
+   "away": "Frisch Saftig Steirisch Graz 99 Juniors",
+   "homeShort": "LAS",
+   "awayShort": "99J",
+   "url": "https://www.eishockey.at/game-center/u14/spiel/8ff7f53a-0bfb-4564-8805-4ee281945541?saison=21579"
   },
   {
    "id": "de506f1c-8520-47a6-b962-56b9dd2b7021",
@@ -2801,16 +4193,16 @@
    "url": "https://www.eishockey.at/game-center/u16/spiel/de506f1c-8520-47a6-b962-56b9dd2b7021?saison=21576"
   },
   {
-   "id": "a1c8a914-640b-4c84-b48c-288497db2ac4",
+   "id": "6e290b0f-db2f-4420-8e53-794a3819e821",
    "league": "u18",
    "date": "2027-01-24",
    "time": null,
    "arenaId": null,
-   "home": "Budapest Jegkorong Akademia",
-   "away": "ELZ Vorarlberg",
-   "homeShort": "BJA",
-   "awayShort": "ELZV",
-   "url": "https://www.eishockey.at/game-center/u18/spiel/a1c8a914-640b-4c84-b48c-288497db2ac4?saison=21491"
+   "home": "EC KAC",
+   "away": "Fehervar Hockey Academy 19",
+   "homeShort": "KAC",
+   "awayShort": "FEHA19",
+   "url": "https://www.eishockey.at/game-center/u18/spiel/6e290b0f-db2f-4420-8e53-794a3819e821?saison=21491"
   },
   {
    "id": "a67a8099-2a69-40be-9428-0b4fb7becf2a",
@@ -2825,16 +4217,16 @@
    "url": "https://www.eishockey.at/game-center/u18/spiel/a67a8099-2a69-40be-9428-0b4fb7becf2a?saison=21491"
   },
   {
-   "id": "6e290b0f-db2f-4420-8e53-794a3819e821",
+   "id": "a1c8a914-640b-4c84-b48c-288497db2ac4",
    "league": "u18",
    "date": "2027-01-24",
    "time": null,
    "arenaId": null,
-   "home": "EC KAC",
-   "away": "Fehervar Hockey Academy 19",
-   "homeShort": "KAC",
-   "awayShort": "FEHA19",
-   "url": "https://www.eishockey.at/game-center/u18/spiel/6e290b0f-db2f-4420-8e53-794a3819e821?saison=21491"
+   "home": "Budapest Jegkorong Akademia",
+   "away": "ELZ Vorarlberg",
+   "homeShort": "BJA",
+   "awayShort": "ELZV",
+   "url": "https://www.eishockey.at/game-center/u18/spiel/a1c8a914-640b-4c84-b48c-288497db2ac4?saison=21491"
   },
   {
    "id": "ae4e1fb7-9fd8-4012-b844-b3b5a409735a",
@@ -2847,30 +4239,6 @@
    "homeShort": "VAS",
    "awayShort": "RBS",
    "url": "https://www.eishockey.at/game-center/u18/spiel/ae4e1fb7-9fd8-4012-b844-b3b5a409735a?saison=21491"
-  },
-  {
-   "id": "f6d5f577-0d89-4d33-bdbc-46b81fb5ccfc",
-   "league": "u18",
-   "date": "2027-01-24",
-   "time": null,
-   "arenaId": null,
-   "home": "Eishockey Akademie Steiermark",
-   "away": "EV Vienna Capitals",
-   "homeShort": "EAS",
-   "awayShort": "VIC",
-   "url": "https://www.eishockey.at/game-center/u18/spiel/f6d5f577-0d89-4d33-bdbc-46b81fb5ccfc?saison=21491"
-  },
-  {
-   "id": "07f02664-155a-42ae-a3bc-2c730bc532c8",
-   "league": "u20",
-   "date": "2027-01-24",
-   "time": null,
-   "arenaId": null,
-   "home": "Budapest Jegkorong Akademia",
-   "away": "EC Red Bull Salzburg",
-   "homeShort": "BJA",
-   "awayShort": "RBS",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/07f02664-155a-42ae-a3bc-2c730bc532c8?saison=21488"
   },
   {
    "id": "c19bc579-e3ea-4105-b0c8-b31f038591ca",
@@ -2897,6 +4265,18 @@
    "url": "https://www.eishockey.at/game-center/u20/spiel/a0ea2f73-c69d-4aab-91f0-aa4004463ff3?saison=21488"
   },
   {
+   "id": "07f02664-155a-42ae-a3bc-2c730bc532c8",
+   "league": "u20",
+   "date": "2027-01-24",
+   "time": null,
+   "arenaId": null,
+   "home": "Budapest Jegkorong Akademia",
+   "away": "EC Red Bull Salzburg",
+   "homeShort": "BJA",
+   "awayShort": "RBS",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/07f02664-155a-42ae-a3bc-2c730bc532c8?saison=21488"
+  },
+  {
    "id": "dbf38360-d0d6-446a-bedf-069ffaa89360",
    "league": "u20",
    "date": "2027-01-24",
@@ -2907,6 +4287,18 @@
    "homeShort": "VAS",
    "awayShort": "UJA",
    "url": "https://www.eishockey.at/game-center/u20/spiel/dbf38360-d0d6-446a-bedf-069ffaa89360?saison=21488"
+  },
+  {
+   "id": "142e87b2-a212-47ff-b4ae-96c1eabcf19c",
+   "league": "alps",
+   "date": "2027-01-26",
+   "time": "19:30",
+   "arenaId": "kitzbuhel-sportpark",
+   "home": "Adler Stadtwerke Kitzbühel",
+   "away": "EK Die Zeller Eisbären",
+   "homeShort": "KEC",
+   "awayShort": "EKZ",
+   "url": "https://www.eishockey.at/game-center/alps/spiel/142e87b2-a212-47ff-b4ae-96c1eabcf19c?saison=21947"
   },
   {
    "id": "5d3d3f46-f171-410e-aef7-a04b5925626e",
@@ -2921,11 +4313,71 @@
    "url": "https://www.eishockey.at/game-center/u20/spiel/5d3d3f46-f171-410e-aef7-a04b5925626e?saison=21488"
   },
   {
+   "id": "icehl-8470",
+   "league": "ice",
+   "date": "2027-01-27",
+   "time": "18:30",
+   "arenaId": "graz-merkur-eisstadion-halle-a",
+   "home": "Moser Medical Graz99ers",
+   "away": "Milano HC",
+   "homeShort": "G99",
+   "awayShort": "MHC",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8470?saison=2026"
+  },
+  {
+   "id": "icehl-8471",
+   "league": "ice",
+   "date": "2027-01-27",
+   "time": "19:15",
+   "arenaId": "klagenfurt-heidi-horten-arena",
+   "home": "EC-KAC",
+   "away": "Pioneers Vorarlberg",
+   "homeShort": "KAC",
+   "awayShort": "PIV",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8471?saison=2026"
+  },
+  {
+   "id": "icehl-8472",
+   "league": "ice",
+   "date": "2027-01-27",
+   "time": "19:15",
+   "arenaId": "innsbruck-tiwag-arena",
+   "home": "HC TIWAG Innsbruck - Die Haie",
+   "away": "Vienna Capitals",
+   "homeShort": "HCI",
+   "awayShort": "VIC",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8472?saison=2026"
+  },
+  {
+   "id": "bd5c19f0-7eea-49ca-b52d-876596c83d15",
+   "league": "alps",
+   "date": "2027-01-28",
+   "time": "19:00",
+   "arenaId": "klagenfurt-heidi-horten-arena",
+   "home": "EC-KAC Future Team",
+   "away": "Rittner Buam SkyAlps",
+   "homeShort": "KFT",
+   "awayShort": "RIT",
+   "url": "https://www.eishockey.at/game-center/alps/spiel/bd5c19f0-7eea-49ca-b52d-876596c83d15?saison=21947"
+  },
+  {
+   "id": "d935031e-7d32-4dfe-ace1-94a832f6c005",
+   "league": "alps",
+   "date": "2027-01-28",
+   "time": "19:30",
+   "arenaId": "salzburg-volksgarten-eisarena",
+   "home": "Red Bull Hockey Juniors",
+   "away": "HC Gherdeina valgardena.it",
+   "homeShort": "RBJ",
+   "awayShort": "GHE",
+   "url": "https://www.eishockey.at/game-center/alps/spiel/d935031e-7d32-4dfe-ace1-94a832f6c005?saison=21947"
+  },
+  {
    "id": "00bd4524-b97b-46a1-a0cd-277bdb424211",
    "league": "u20",
    "date": "2027-01-28",
    "time": "19:30",
-   "arenaId": null,
+   "arenaId": "salzburg-red-bull-akademie-ice1",
    "home": "EC Red Bull Salzburg",
    "away": "EV Vienna Capitals",
    "homeShort": "RBS",
@@ -2957,6 +4409,30 @@
    "url": "https://www.eishockey.at/game-center/u14/spiel/4982eece-5bd6-4254-b55f-d9ef633368ed?saison=21579"
   },
   {
+   "id": "0682633f-680d-4a0c-93fa-c35e85695a1a",
+   "league": "oeel",
+   "date": "2027-01-29",
+   "time": "19:00",
+   "arenaId": "hohenems-eisstadion",
+   "home": "SC Samina Hohenems",
+   "away": "EHC Lustenau",
+   "homeShort": "SCH",
+   "awayShort": "EHC",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/0682633f-680d-4a0c-93fa-c35e85695a1a?saison=21405"
+  },
+  {
+   "id": "icehl-8475",
+   "league": "ice",
+   "date": "2027-01-29",
+   "time": "19:15",
+   "arenaId": "innsbruck-tiwag-arena",
+   "home": "HC TIWAG Innsbruck - Die Haie",
+   "away": "HC Falkensteiner Pustertal",
+   "homeShort": "HCI",
+   "awayShort": "HCP",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8475?saison=2026"
+  },
+  {
    "id": "3fc85f67-049c-4de7-8494-eb8d710ec70a",
    "league": "u16",
    "date": "2027-01-29",
@@ -2967,6 +4443,18 @@
    "homeShort": "BWL",
    "awayShort": "RBS",
    "url": "https://www.eishockey.at/game-center/u16/spiel/3fc85f67-049c-4de7-8494-eb8d710ec70a?saison=21576"
+  },
+  {
+   "id": "aac2ad58-eef3-4b92-8990-8e2c7a249505",
+   "league": "oeel",
+   "date": "2027-01-29",
+   "time": "19:30",
+   "arenaId": "wattens-alpenstadion",
+   "home": "WSG Swarovski Wattens - Penguins",
+   "away": "EHC Kundl",
+   "homeShort": "WSG",
+   "awayShort": "KUN",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/aac2ad58-eef3-4b92-8990-8e2c7a249505?saison=21405"
   },
   {
    "id": "64a3891b-52a1-455c-a8c0-ccdbdd67ca4a",
@@ -3017,6 +4505,18 @@
    "url": "https://www.eishockey.at/game-center/debl2/spiel/5dfae37b-0e8e-4d4e-a462-e71626b8d7dd?saison=22326"
   },
   {
+   "id": "060352b1-069e-436b-a471-01d0b91d3a63",
+   "league": "u18",
+   "date": "2027-01-30",
+   "time": "11:30",
+   "arenaId": "linz-linz-ag-eisarena-a",
+   "home": "Black Wings Linz",
+   "away": "DVTK Jegesmedvek Jegkorong Sp.",
+   "homeShort": "BWL",
+   "awayShort": "DJA",
+   "url": "https://www.eishockey.at/game-center/u18/spiel/060352b1-069e-436b-a471-01d0b91d3a63?saison=21491"
+  },
+  {
    "id": "41b13488-d0a1-4c61-bf09-e06f9bf7b0fa",
    "league": "u14",
    "date": "2027-01-30",
@@ -3041,6 +4541,18 @@
    "url": "https://www.eishockey.at/game-center/u12/spiel/0a87c7cc-3ca4-448c-b6e4-68b6915a5d73?saison=21582"
   },
   {
+   "id": "6d4b3549-b940-4c12-b307-e506585bb9f5",
+   "league": "alps",
+   "date": "2027-01-30",
+   "time": "13:30",
+   "arenaId": "salzburg-volksgarten-eisarena",
+   "home": "Red Bull Hockey Juniors",
+   "away": "EK Die Zeller Eisbären",
+   "homeShort": "RBJ",
+   "awayShort": "EKZ",
+   "url": "https://www.eishockey.at/game-center/alps/spiel/6d4b3549-b940-4c12-b307-e506585bb9f5?saison=21947"
+  },
+  {
    "id": "5028c060-32e8-4260-9ac3-8268acd67495",
    "league": "u20",
    "date": "2027-01-30",
@@ -3053,16 +4565,40 @@
    "url": "https://www.eishockey.at/game-center/u20/spiel/5028c060-32e8-4260-9ac3-8268acd67495?saison=21488"
   },
   {
-   "id": "0f819ad4-ad94-4e70-a051-fb5771d613f1",
-   "league": "debl",
+   "id": "icehl-8268",
+   "league": "ice",
    "date": "2027-01-30",
-   "time": null,
-   "arenaId": null,
-   "home": "Hokiklub Budapest II",
-   "away": "Ferencvarosi Torna Club",
-   "homeShort": "HKB",
-   "awayShort": "FTC",
-   "url": "https://www.eishockey.at/game-center/debl/spiel/0f819ad4-ad94-4e70-a051-fb5771d613f1?saison=22297"
+   "time": "17:30",
+   "arenaId": "villach-stadthalle",
+   "home": "EC iDM Wärmepumpen VSV",
+   "away": "Steinbach Black Wings Linz",
+   "homeShort": "VSV",
+   "awayShort": "BWL",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8268?saison=2026"
+  },
+  {
+   "id": "575c7aed-148b-4bfa-b0f6-39baedc0e5de",
+   "league": "oeel",
+   "date": "2027-01-30",
+   "time": "17:30",
+   "arenaId": "kufstein-eisarena",
+   "home": "HC Kufstein",
+   "away": "Dornbirner Eishockey Club",
+   "homeShort": "HCK",
+   "awayShort": "DEC",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/575c7aed-148b-4bfa-b0f6-39baedc0e5de?saison=21405"
+  },
+  {
+   "id": "59ba4841-d35b-478d-9f7a-8c6889f355d3",
+   "league": "oeel",
+   "date": "2027-01-30",
+   "time": "18:30",
+   "arenaId": "graz-merkur-eisstadion-halle-a",
+   "home": "ATSE Graz - Eishockey",
+   "away": "ASKÖ Grizzlies Linz",
+   "homeShort": "ATSE",
+   "awayShort": "AGL",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/59ba4841-d35b-478d-9f7a-8c6889f355d3?saison=21405"
   },
   {
    "id": "469d50e5-5649-4564-8fd7-9aa7bb85e160",
@@ -3077,6 +4613,18 @@
    "url": "https://www.eishockey.at/game-center/debl/spiel/469d50e5-5649-4564-8fd7-9aa7bb85e160?saison=22297"
   },
   {
+   "id": "0f819ad4-ad94-4e70-a051-fb5771d613f1",
+   "league": "debl",
+   "date": "2027-01-30",
+   "time": null,
+   "arenaId": null,
+   "home": "Hokiklub Budapest II",
+   "away": "Ferencvarosi Torna Club",
+   "homeShort": "HKB",
+   "awayShort": "FTC",
+   "url": "https://www.eishockey.at/game-center/debl/spiel/0f819ad4-ad94-4e70-a051-fb5771d613f1?saison=22297"
+  },
+  {
    "id": "326763c6-6ece-4075-bd56-0fa318fe6d30",
    "league": "debl2",
    "date": "2027-01-30",
@@ -3089,16 +4637,16 @@
    "url": "https://www.eishockey.at/game-center/debl2/spiel/326763c6-6ece-4075-bd56-0fa318fe6d30?saison=22326"
   },
   {
-   "id": "6a18fcaa-1ae7-4a65-9559-d28a3da7057e",
-   "league": "u12",
+   "id": "b15af6f1-4aec-4bd7-948c-89bd38f6c594",
+   "league": "oeel",
    "date": "2027-01-30",
    "time": null,
-   "arenaId": null,
-   "home": "EC Red Bull Salzburg",
-   "away": "Black Wings Linz",
-   "homeShort": "RBS",
-   "awayShort": "BWL",
-   "url": "https://www.eishockey.at/game-center/u12/spiel/6a18fcaa-1ae7-4a65-9559-d28a3da7057e?saison=21582"
+   "arenaId": "kapfenberg-stadthalle",
+   "home": "KSV Kängurus",
+   "away": "Wiener Eislauf-Verein",
+   "homeShort": "KSV",
+   "awayShort": "WEV",
+   "url": "https://www.eishockey.at/game-center/oeel/spiel/b15af6f1-4aec-4bd7-948c-89bd38f6c594?saison=21405"
   },
   {
    "id": "ab193d38-5fd2-495f-bbca-fdf10b710a64",
@@ -3125,6 +4673,42 @@
    "url": "https://www.eishockey.at/game-center/u12/spiel/97826bca-50c8-46c2-aaf0-469fd89f1d9a?saison=21582"
   },
   {
+   "id": "6a18fcaa-1ae7-4a65-9559-d28a3da7057e",
+   "league": "u12",
+   "date": "2027-01-30",
+   "time": null,
+   "arenaId": null,
+   "home": "EC Red Bull Salzburg",
+   "away": "Black Wings Linz",
+   "homeShort": "RBS",
+   "awayShort": "BWL",
+   "url": "https://www.eishockey.at/game-center/u12/spiel/6a18fcaa-1ae7-4a65-9559-d28a3da7057e?saison=21582"
+  },
+  {
+   "id": "3dcdbdc7-0142-4bb4-a674-da47b6b231f2",
+   "league": "u14",
+   "date": "2027-01-30",
+   "time": null,
+   "arenaId": null,
+   "home": "EC-KAC",
+   "away": "EC Lower Austria Stars",
+   "homeShort": "KAC",
+   "awayShort": "LAS",
+   "url": "https://www.eishockey.at/game-center/u14/spiel/3dcdbdc7-0142-4bb4-a674-da47b6b231f2?saison=21579"
+  },
+  {
+   "id": "d6c019b0-ba97-4afe-b715-aa21630ad88b",
+   "league": "u14",
+   "date": "2027-01-30",
+   "time": null,
+   "arenaId": null,
+   "home": "HC TIWAG Innsbruck",
+   "away": "EV Zeltweg-Murtal Lions",
+   "homeShort": "HCI",
+   "awayShort": "EVZ",
+   "url": "https://www.eishockey.at/game-center/u14/spiel/d6c019b0-ba97-4afe-b715-aa21630ad88b?saison=21579"
+  },
+  {
    "id": "54b5b039-ece3-49ff-a1c0-980291850e2b",
    "league": "u14",
    "date": "2027-01-30",
@@ -3149,28 +4733,16 @@
    "url": "https://www.eishockey.at/game-center/u14/spiel/73b44967-6aec-4e8a-989b-5877450483d2?saison=21579"
   },
   {
-   "id": "3dcdbdc7-0142-4bb4-a674-da47b6b231f2",
-   "league": "u14",
-   "date": "2027-01-30",
-   "time": null,
-   "arenaId": "klagenfurt-sepp-puschnig-halle",
-   "home": "EC-KAC",
-   "away": "EC Lower Austria Stars",
-   "homeShort": "KAC",
-   "awayShort": "LAS",
-   "url": "https://www.eishockey.at/game-center/u14/spiel/3dcdbdc7-0142-4bb4-a674-da47b6b231f2?saison=21579"
-  },
-  {
-   "id": "d6c019b0-ba97-4afe-b715-aa21630ad88b",
-   "league": "u14",
+   "id": "55a1f4ba-f547-4154-b78e-6d46d91052f6",
+   "league": "u16",
    "date": "2027-01-30",
    "time": null,
    "arenaId": null,
-   "home": "HC TIWAG Innsbruck",
-   "away": "EV Zeltweg-Murtal Lions",
-   "homeShort": "HCI",
-   "awayShort": "EVZ",
-   "url": "https://www.eishockey.at/game-center/u14/spiel/d6c019b0-ba97-4afe-b715-aa21630ad88b?saison=21579"
+   "home": "EV Vienna Capitals",
+   "away": "Eishockey Akademie Steiermark",
+   "homeShort": "VIC",
+   "awayShort": "EAS",
+   "url": "https://www.eishockey.at/game-center/u16/spiel/55a1f4ba-f547-4154-b78e-6d46d91052f6?saison=21576"
   },
   {
    "id": "4d76ba5d-3f01-4cea-b675-2feae3eb2319",
@@ -3185,16 +4757,16 @@
    "url": "https://www.eishockey.at/game-center/u16/spiel/4d76ba5d-3f01-4cea-b675-2feae3eb2319?saison=21576"
   },
   {
-   "id": "55a1f4ba-f547-4154-b78e-6d46d91052f6",
-   "league": "u16",
+   "id": "18924736-d014-4bd0-8b37-ab5be357ba69",
+   "league": "u18",
    "date": "2027-01-30",
    "time": null,
    "arenaId": null,
-   "home": "EV Vienna Capitals",
-   "away": "Eishockey Akademie Steiermark",
-   "homeShort": "VIC",
-   "awayShort": "EAS",
-   "url": "https://www.eishockey.at/game-center/u16/spiel/55a1f4ba-f547-4154-b78e-6d46d91052f6?saison=21576"
+   "home": "HC TIWAG Innsbruck - Die Haie",
+   "away": "Nordic Hockey Academy",
+   "homeShort": "HCI",
+   "awayShort": "NHA",
+   "url": "https://www.eishockey.at/game-center/u18/spiel/18924736-d014-4bd0-8b37-ab5be357ba69?saison=21491"
   },
   {
    "id": "46383dad-55db-4d21-bd28-15b035e9f6b5",
@@ -3209,40 +4781,16 @@
    "url": "https://www.eishockey.at/game-center/u18/spiel/46383dad-55db-4d21-bd28-15b035e9f6b5?saison=21491"
   },
   {
-   "id": "060352b1-069e-436b-a471-01d0b91d3a63",
+   "id": "52f02373-fb35-445d-9bda-36c2d309c87a",
    "league": "u18",
    "date": "2027-01-30",
    "time": null,
    "arenaId": null,
-   "home": "Black Wings Linz",
-   "away": "DVTK Jegesmedvek Jegkorong Sp.",
-   "homeShort": "BWL",
-   "awayShort": "DJA",
-   "url": "https://www.eishockey.at/game-center/u18/spiel/060352b1-069e-436b-a471-01d0b91d3a63?saison=21491"
-  },
-  {
-   "id": "c528a0fb-b807-4e98-9169-6b0c61578dfa",
-   "league": "u18",
-   "date": "2027-01-30",
-   "time": null,
-   "arenaId": null,
-   "home": "Fehervar Hockey Academy 19",
-   "away": "Budapest Jegkorong Akademia",
-   "homeShort": "FEHA19",
-   "awayShort": "BJA",
-   "url": "https://www.eishockey.at/game-center/u18/spiel/c528a0fb-b807-4e98-9169-6b0c61578dfa?saison=21491"
-  },
-  {
-   "id": "e294cbb1-f007-4594-ad23-49aa6a9f85b9",
-   "league": "u18",
-   "date": "2027-01-30",
-   "time": null,
-   "arenaId": null,
-   "home": "EC Red Bull Salzburg",
-   "away": "EC iDM VSV",
-   "homeShort": "RBS",
-   "awayShort": "VSV",
-   "url": "https://www.eishockey.at/game-center/u18/spiel/e294cbb1-f007-4594-ad23-49aa6a9f85b9?saison=21491"
+   "home": "EV Vienna Capitals",
+   "away": "Vasas SC",
+   "homeShort": "VIC",
+   "awayShort": "VAS",
+   "url": "https://www.eishockey.at/game-center/u18/spiel/52f02373-fb35-445d-9bda-36c2d309c87a?saison=21491"
   },
   {
    "id": "c5bbdc6a-4082-4ee0-9829-6b6f5e4642dc",
@@ -3257,52 +4805,28 @@
    "url": "https://www.eishockey.at/game-center/u18/spiel/c5bbdc6a-4082-4ee0-9829-6b6f5e4642dc?saison=21491"
   },
   {
-   "id": "52f02373-fb35-445d-9bda-36c2d309c87a",
+   "id": "e294cbb1-f007-4594-ad23-49aa6a9f85b9",
    "league": "u18",
    "date": "2027-01-30",
    "time": null,
    "arenaId": null,
-   "home": "EV Vienna Capitals",
-   "away": "Vasas SC",
-   "homeShort": "VIC",
-   "awayShort": "VAS",
-   "url": "https://www.eishockey.at/game-center/u18/spiel/52f02373-fb35-445d-9bda-36c2d309c87a?saison=21491"
+   "home": "EC Red Bull Salzburg",
+   "away": "EC iDM VSV",
+   "homeShort": "RBS",
+   "awayShort": "VSV",
+   "url": "https://www.eishockey.at/game-center/u18/spiel/e294cbb1-f007-4594-ad23-49aa6a9f85b9?saison=21491"
   },
   {
-   "id": "18924736-d014-4bd0-8b37-ab5be357ba69",
+   "id": "c528a0fb-b807-4e98-9169-6b0c61578dfa",
    "league": "u18",
-   "date": "2027-01-30",
-   "time": null,
-   "arenaId": null,
-   "home": "HC TIWAG Innsbruck - Die Haie",
-   "away": "Nordic Hockey Academy",
-   "homeShort": "HCI",
-   "awayShort": "NHA",
-   "url": "https://www.eishockey.at/game-center/u18/spiel/18924736-d014-4bd0-8b37-ab5be357ba69?saison=21491"
-  },
-  {
-   "id": "d87f26fd-9f9f-43e0-824f-ff4aef9f286d",
-   "league": "u20",
-   "date": "2027-01-30",
-   "time": null,
-   "arenaId": null,
-   "home": "Budapest Jegkorong Akademia",
-   "away": "DVTK Jegesmedvek Jegkorong Sportakademia",
-   "homeShort": "BJA",
-   "awayShort": "DJA",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/d87f26fd-9f9f-43e0-824f-ff4aef9f286d?saison=21488"
-  },
-  {
-   "id": "6b26bd4e-e47b-4a2d-ba9c-21d58ab37205",
-   "league": "u20",
    "date": "2027-01-30",
    "time": null,
    "arenaId": null,
    "home": "Fehervar Hockey Academy 19",
-   "away": "EC IDM VSV",
+   "away": "Budapest Jegkorong Akademia",
    "homeShort": "FEHA19",
-   "awayShort": "VSV",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/6b26bd4e-e47b-4a2d-ba9c-21d58ab37205?saison=21488"
+   "awayShort": "BJA",
+   "url": "https://www.eishockey.at/game-center/u18/spiel/c528a0fb-b807-4e98-9169-6b0c61578dfa?saison=21491"
   },
   {
    "id": "824b3236-8247-4784-bb74-924530d4973f",
@@ -3329,6 +4853,18 @@
    "url": "https://www.eishockey.at/game-center/u20/spiel/ca4a01e8-de5d-4b61-8e5d-7e3f268e8482?saison=21488"
   },
   {
+   "id": "6b26bd4e-e47b-4a2d-ba9c-21d58ab37205",
+   "league": "u20",
+   "date": "2027-01-30",
+   "time": null,
+   "arenaId": null,
+   "home": "Fehervar Hockey Academy 19",
+   "away": "EC IDM VSV",
+   "homeShort": "FEHA19",
+   "awayShort": "VSV",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/6b26bd4e-e47b-4a2d-ba9c-21d58ab37205?saison=21488"
+  },
+  {
    "id": "7be0d28e-8c30-411c-8e8f-2d0408615f09",
    "league": "u20",
    "date": "2027-01-30",
@@ -3339,6 +4875,18 @@
    "homeShort": "UJA",
    "awayShort": "OHA",
    "url": "https://www.eishockey.at/game-center/u20/spiel/7be0d28e-8c30-411c-8e8f-2d0408615f09?saison=21488"
+  },
+  {
+   "id": "d87f26fd-9f9f-43e0-824f-ff4aef9f286d",
+   "league": "u20",
+   "date": "2027-01-30",
+   "time": null,
+   "arenaId": null,
+   "home": "Budapest Jegkorong Akademia",
+   "away": "DVTK Jegesmedvek Jegkorong Sportakademia",
+   "homeShort": "BJA",
+   "awayShort": "DJA",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/d87f26fd-9f9f-43e0-824f-ff4aef9f286d?saison=21488"
   },
   {
    "id": "e4b663a4-b522-4f00-8860-22a2b8fda805",
@@ -3401,6 +4949,18 @@
    "url": "https://www.eishockey.at/game-center/u18/spiel/d1687abd-e64d-4505-9ba9-d23393c85dba?saison=21491"
   },
   {
+   "id": "icehl-8381",
+   "league": "ice",
+   "date": "2027-01-31",
+   "time": "17:30",
+   "arenaId": "salzburg-volksgarten-eisarena",
+   "home": "EC Red Bull Salzburg",
+   "away": "EC-KAC",
+   "homeShort": "RBS",
+   "awayShort": "KAC",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8381?saison=2026"
+  },
+  {
    "id": "d3e8a506-3e6f-4bd4-94f2-92b97765dad3",
    "league": "debl",
    "date": "2027-01-31",
@@ -3437,18 +4997,6 @@
    "url": "https://www.eishockey.at/game-center/u12/spiel/56088828-d3ee-4d76-b05d-32e2aac11828?saison=21582"
   },
   {
-   "id": "02325061-2c47-4fe3-b402-79f466d16179",
-   "league": "u14",
-   "date": "2027-01-31",
-   "time": null,
-   "arenaId": null,
-   "home": "EC iDM VSV",
-   "away": "EAC Junior Capitals",
-   "homeShort": "VSV",
-   "awayShort": "EAC",
-   "url": "https://www.eishockey.at/game-center/u14/spiel/02325061-2c47-4fe3-b402-79f466d16179?saison=21579"
-  },
-  {
    "id": "6886e10a-1dc0-4d21-a390-23817f46180c",
    "league": "u14",
    "date": "2027-01-31",
@@ -3473,16 +5021,16 @@
    "url": "https://www.eishockey.at/game-center/u14/spiel/1746dbe5-2dec-4699-a636-e27096b82209?saison=21579"
   },
   {
-   "id": "9bf5acce-cb04-46f5-8c30-c0da903c5efc",
-   "league": "u16",
+   "id": "02325061-2c47-4fe3-b402-79f466d16179",
+   "league": "u14",
    "date": "2027-01-31",
    "time": null,
    "arenaId": null,
    "home": "EC iDM VSV",
-   "away": "EC-KAC",
+   "away": "EAC Junior Capitals",
    "homeShort": "VSV",
-   "awayShort": "KAC",
-   "url": "https://www.eishockey.at/game-center/u16/spiel/9bf5acce-cb04-46f5-8c30-c0da903c5efc?saison=21576"
+   "awayShort": "EAC",
+   "url": "https://www.eishockey.at/game-center/u14/spiel/02325061-2c47-4fe3-b402-79f466d16179?saison=21579"
   },
   {
    "id": "bbfebde7-a447-432d-9c1e-8780b8793e04",
@@ -3497,40 +5045,16 @@
    "url": "https://www.eishockey.at/game-center/u16/spiel/bbfebde7-a447-432d-9c1e-8780b8793e04?saison=21576"
   },
   {
-   "id": "a04901dc-20d4-4948-b397-87f7b3eaa5d9",
-   "league": "u18",
+   "id": "9bf5acce-cb04-46f5-8c30-c0da903c5efc",
+   "league": "u16",
    "date": "2027-01-31",
    "time": null,
    "arenaId": null,
-   "home": "EV Vienna Capitals",
-   "away": "DVTK Jegesmedvek Jegkorong Sp.",
-   "homeShort": "VIC",
-   "awayShort": "DJA",
-   "url": "https://www.eishockey.at/game-center/u18/spiel/a04901dc-20d4-4948-b397-87f7b3eaa5d9?saison=21491"
-  },
-  {
-   "id": "35947de3-f7d7-4f21-8303-751261e34bd3",
-   "league": "u18",
-   "date": "2027-01-31",
-   "time": null,
-   "arenaId": null,
-   "home": "ELZ Vorarlberg",
-   "away": "EC iDM VSV",
-   "homeShort": "ELZV",
-   "awayShort": "VSV",
-   "url": "https://www.eishockey.at/game-center/u18/spiel/35947de3-f7d7-4f21-8303-751261e34bd3?saison=21491"
-  },
-  {
-   "id": "8eb1b3a4-9db7-4c86-b673-00c58fab380c",
-   "league": "u18",
-   "date": "2027-01-31",
-   "time": null,
-   "arenaId": null,
-   "home": "EC Red Bull Salzburg",
-   "away": "EC KAC",
-   "homeShort": "RBS",
+   "home": "EC iDM VSV",
+   "away": "EC-KAC",
+   "homeShort": "VSV",
    "awayShort": "KAC",
-   "url": "https://www.eishockey.at/game-center/u18/spiel/8eb1b3a4-9db7-4c86-b673-00c58fab380c?saison=21491"
+   "url": "https://www.eishockey.at/game-center/u16/spiel/9bf5acce-cb04-46f5-8c30-c0da903c5efc?saison=21576"
   },
   {
    "id": "e9023c9f-a990-416b-a553-ce09e86ff265",
@@ -3545,6 +5069,42 @@
    "url": "https://www.eishockey.at/game-center/u18/spiel/e9023c9f-a990-416b-a553-ce09e86ff265?saison=21491"
   },
   {
+   "id": "a04901dc-20d4-4948-b397-87f7b3eaa5d9",
+   "league": "u18",
+   "date": "2027-01-31",
+   "time": null,
+   "arenaId": null,
+   "home": "EV Vienna Capitals",
+   "away": "DVTK Jegesmedvek Jegkorong Sp.",
+   "homeShort": "VIC",
+   "awayShort": "DJA",
+   "url": "https://www.eishockey.at/game-center/u18/spiel/a04901dc-20d4-4948-b397-87f7b3eaa5d9?saison=21491"
+  },
+  {
+   "id": "8eb1b3a4-9db7-4c86-b673-00c58fab380c",
+   "league": "u18",
+   "date": "2027-01-31",
+   "time": null,
+   "arenaId": null,
+   "home": "EC Red Bull Salzburg",
+   "away": "EC KAC",
+   "homeShort": "RBS",
+   "awayShort": "KAC",
+   "url": "https://www.eishockey.at/game-center/u18/spiel/8eb1b3a4-9db7-4c86-b673-00c58fab380c?saison=21491"
+  },
+  {
+   "id": "35947de3-f7d7-4f21-8303-751261e34bd3",
+   "league": "u18",
+   "date": "2027-01-31",
+   "time": null,
+   "arenaId": null,
+   "home": "ELZ Vorarlberg",
+   "away": "EC iDM VSV",
+   "homeShort": "ELZV",
+   "awayShort": "VSV",
+   "url": "https://www.eishockey.at/game-center/u18/spiel/35947de3-f7d7-4f21-8303-751261e34bd3?saison=21491"
+  },
+  {
    "id": "4c824de3-bf36-4fae-bed8-394cf3f68462",
    "league": "u18",
    "date": "2027-01-31",
@@ -3555,6 +5115,42 @@
    "homeShort": "FEHA19",
    "awayShort": "UJA",
    "url": "https://www.eishockey.at/game-center/u18/spiel/4c824de3-bf36-4fae-bed8-394cf3f68462?saison=21491"
+  },
+  {
+   "id": "397d0b69-9b29-4390-b80a-af66adf30655",
+   "league": "u20",
+   "date": "2027-01-31",
+   "time": null,
+   "arenaId": null,
+   "home": "Nordic Hockey Academy",
+   "away": "HC TIWAG Innsbruck - Die Haie",
+   "homeShort": "NHA",
+   "awayShort": "HCI",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/397d0b69-9b29-4390-b80a-af66adf30655?saison=21488"
+  },
+  {
+   "id": "723db716-a166-4d72-93f0-24e12ccaae0b",
+   "league": "u20",
+   "date": "2027-01-31",
+   "time": null,
+   "arenaId": null,
+   "home": "Eishockey Akademie Steiermark",
+   "away": "Vasas SC",
+   "homeShort": "EAS",
+   "awayShort": "VAS",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/723db716-a166-4d72-93f0-24e12ccaae0b?saison=21488"
+  },
+  {
+   "id": "135bc2be-c8c9-4df3-9372-81edf8e293ee",
+   "league": "u20",
+   "date": "2027-01-31",
+   "time": null,
+   "arenaId": null,
+   "home": "Icehawks Hockey Club",
+   "away": "EC IDM VSV",
+   "homeShort": "IHC",
+   "awayShort": "VSV",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/135bc2be-c8c9-4df3-9372-81edf8e293ee?saison=21488"
   },
   {
    "id": "465558b4-6382-4566-be88-86d5a88602b0",
@@ -3581,42 +5177,6 @@
    "url": "https://www.eishockey.at/game-center/u20/spiel/380074ec-3cbc-4a8f-ae2a-689ee27819eb?saison=21488"
   },
   {
-   "id": "135bc2be-c8c9-4df3-9372-81edf8e293ee",
-   "league": "u20",
-   "date": "2027-01-31",
-   "time": null,
-   "arenaId": null,
-   "home": "Icehawks Hockey Club",
-   "away": "EC IDM VSV",
-   "homeShort": "IHC",
-   "awayShort": "VSV",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/135bc2be-c8c9-4df3-9372-81edf8e293ee?saison=21488"
-  },
-  {
-   "id": "723db716-a166-4d72-93f0-24e12ccaae0b",
-   "league": "u20",
-   "date": "2027-01-31",
-   "time": null,
-   "arenaId": null,
-   "home": "Eishockey Akademie Steiermark",
-   "away": "Vasas SC",
-   "homeShort": "EAS",
-   "awayShort": "VAS",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/723db716-a166-4d72-93f0-24e12ccaae0b?saison=21488"
-  },
-  {
-   "id": "397d0b69-9b29-4390-b80a-af66adf30655",
-   "league": "u20",
-   "date": "2027-01-31",
-   "time": null,
-   "arenaId": null,
-   "home": "Nordic Hockey Academy",
-   "away": "HC TIWAG Innsbruck - Die Haie",
-   "homeShort": "NHA",
-   "awayShort": "HCI",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/397d0b69-9b29-4390-b80a-af66adf30655?saison=21488"
-  },
-  {
    "id": "9dc4bfd2-f81c-41c4-9876-b6e057ad3efe",
    "league": "u16",
    "date": "2027-02-01",
@@ -3627,6 +5187,42 @@
    "homeShort": "HCI",
    "awayShort": "VIC",
    "url": "https://www.eishockey.at/game-center/u16/spiel/9dc4bfd2-f81c-41c4-9876-b6e057ad3efe?saison=21576"
+  },
+  {
+   "id": "icehl-8481",
+   "league": "ice",
+   "date": "2027-02-03",
+   "time": "19:15",
+   "arenaId": "klagenfurt-heidi-horten-arena",
+   "home": "EC-KAC",
+   "away": "FTC-Telekom",
+   "homeShort": "KAC",
+   "awayShort": "FTC",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8481?saison=2026"
+  },
+  {
+   "id": "icehl-8482",
+   "league": "ice",
+   "date": "2027-02-03",
+   "time": "19:15",
+   "arenaId": "salzburg-volksgarten-eisarena",
+   "home": "EC Red Bull Salzburg",
+   "away": "Vienna Capitals",
+   "homeShort": "RBS",
+   "awayShort": "VIC",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8482?saison=2026"
+  },
+  {
+   "id": "icehl-8484",
+   "league": "ice",
+   "date": "2027-02-03",
+   "time": "19:30",
+   "arenaId": "feldkirch-vorarlberghalle",
+   "home": "Pioneers Vorarlberg",
+   "away": "Steinbach Black Wings Linz",
+   "homeShort": "PIV",
+   "awayShort": "BWL",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8484?saison=2026"
   },
   {
    "id": "732f1db9-7054-401a-9e80-c58378fea15e",
@@ -3653,6 +5249,42 @@
    "url": "https://www.eishockey.at/game-center/u20/spiel/b7752b2f-91df-4e2e-9d9d-bd9335c2b200?saison=21488"
   },
   {
+   "id": "icehl-8488",
+   "league": "ice",
+   "date": "2027-02-05",
+   "time": "19:15",
+   "arenaId": "salzburg-volksgarten-eisarena",
+   "home": "EC Red Bull Salzburg",
+   "away": "EC iDM Wärmepumpen VSV",
+   "homeShort": "RBS",
+   "awayShort": "VSV",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8488?saison=2026"
+  },
+  {
+   "id": "icehl-8489",
+   "league": "ice",
+   "date": "2027-02-05",
+   "time": "19:15",
+   "arenaId": "innsbruck-tiwag-arena",
+   "home": "HC TIWAG Innsbruck - Die Haie",
+   "away": "HCB Südtirol Alperia",
+   "homeShort": "HCI",
+   "awayShort": "HCB",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8489?saison=2026"
+  },
+  {
+   "id": "icehl-8490",
+   "league": "ice",
+   "date": "2027-02-05",
+   "time": "19:15",
+   "arenaId": "linz-linz-ag-eisarena-a",
+   "home": "Steinbach Black Wings Linz",
+   "away": "EC-KAC",
+   "homeShort": "BWL",
+   "awayShort": "KAC",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8490?saison=2026"
+  },
+  {
    "id": "2364a98b-4905-4b17-8fe3-db647db359fb",
    "league": "debl",
    "date": "2027-02-05",
@@ -3677,18 +5309,6 @@
    "url": "https://www.eishockey.at/game-center/u20/spiel/d637facf-08ce-4904-b421-4fda64ce1b9d?saison=21488"
   },
   {
-   "id": "dc86dce1-bdd8-4463-836a-771b2716d1a2",
-   "league": "u20",
-   "date": "2027-02-05",
-   "time": null,
-   "arenaId": null,
-   "home": "HKMK Bled",
-   "away": "EC Red Bull Salzburg",
-   "homeShort": "HKMK",
-   "awayShort": "RBS",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/dc86dce1-bdd8-4463-836a-771b2716d1a2?saison=21488"
-  },
-  {
    "id": "98c5e681-feac-4806-ae47-8c6788936630",
    "league": "u20",
    "date": "2027-02-05",
@@ -3699,6 +5319,18 @@
    "homeShort": "HDJ",
    "awayShort": "EAS",
    "url": "https://www.eishockey.at/game-center/u20/spiel/98c5e681-feac-4806-ae47-8c6788936630?saison=21488"
+  },
+  {
+   "id": "dc86dce1-bdd8-4463-836a-771b2716d1a2",
+   "league": "u20",
+   "date": "2027-02-05",
+   "time": null,
+   "arenaId": null,
+   "home": "HKMK Bled",
+   "away": "EC Red Bull Salzburg",
+   "homeShort": "HKMK",
+   "awayShort": "RBS",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/dc86dce1-bdd8-4463-836a-771b2716d1a2?saison=21488"
   },
   {
    "id": "505401f9-36ca-4bce-b816-f699efe72094",
@@ -3737,16 +5369,40 @@
    "url": "https://www.eishockey.at/game-center/u14/spiel/1967b61f-ca03-42f6-b266-fcc66e5ef494?saison=21579"
   },
   {
-   "id": "c9bf8226-8435-4b59-91fc-c0625ca814ce",
-   "league": "debl",
+   "id": "bf442684-944c-43a3-9fa4-4ddf301ddc78",
+   "league": "u20",
    "date": "2027-02-06",
-   "time": null,
-   "arenaId": null,
-   "home": "EAC Women Capitals",
-   "away": "Ferencvarosi Torna Club",
-   "homeShort": "EAC",
-   "awayShort": "FTC",
-   "url": "https://www.eishockey.at/game-center/debl/spiel/c9bf8226-8435-4b59-91fc-c0625ca814ce?saison=22297"
+   "time": "16:15",
+   "arenaId": "bruck-an-der-leitha-eisarena",
+   "home": "Icehawks Hockey Club",
+   "away": "EV Vienna Capitals",
+   "homeShort": "IHC",
+   "awayShort": "VIC",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/bf442684-944c-43a3-9fa4-4ddf301ddc78?saison=21488"
+  },
+  {
+   "id": "icehl-8493",
+   "league": "ice",
+   "date": "2027-02-06",
+   "time": "17:30",
+   "arenaId": "graz-merkur-eisstadion-halle-a",
+   "home": "Moser Medical Graz99ers",
+   "away": "Pioneers Vorarlberg",
+   "homeShort": "G99",
+   "awayShort": "PIV",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8493?saison=2026"
+  },
+  {
+   "id": "icehl-8494",
+   "league": "ice",
+   "date": "2027-02-06",
+   "time": "19:15",
+   "arenaId": "wien-neuro-io-arena-haupthalle",
+   "home": "Vienna Capitals",
+   "away": "Milano HC",
+   "homeShort": "VIC",
+   "awayShort": "MHC",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8494?saison=2026"
   },
   {
    "id": "970e2253-b6c3-4210-b10c-3fb518210ca9",
@@ -3759,6 +5415,18 @@
    "homeShort": "HKM",
    "awayShort": "HKS",
    "url": "https://www.eishockey.at/game-center/debl/spiel/970e2253-b6c3-4210-b10c-3fb518210ca9?saison=22297"
+  },
+  {
+   "id": "c9bf8226-8435-4b59-91fc-c0625ca814ce",
+   "league": "debl",
+   "date": "2027-02-06",
+   "time": null,
+   "arenaId": null,
+   "home": "EAC Women Capitals",
+   "away": "Ferencvarosi Torna Club",
+   "homeShort": "EAC",
+   "awayShort": "FTC",
+   "url": "https://www.eishockey.at/game-center/debl/spiel/c9bf8226-8435-4b59-91fc-c0625ca814ce?saison=22297"
   },
   {
    "id": "6d425f24-db3d-420b-8293-53e0679287a5",
@@ -3785,18 +5453,6 @@
    "url": "https://www.eishockey.at/game-center/debl2/spiel/6e02d0b9-529d-468b-823e-af75a8866f27?saison=22326"
   },
   {
-   "id": "aeb974cb-18e4-420b-94ef-0f478aae29d0",
-   "league": "u12",
-   "date": "2027-02-06",
-   "time": null,
-   "arenaId": null,
-   "home": "EC Lower Austria Stars",
-   "away": "EC iDM VSV",
-   "homeShort": "LAS",
-   "awayShort": "VSV",
-   "url": "https://www.eishockey.at/game-center/u12/spiel/aeb974cb-18e4-420b-94ef-0f478aae29d0?saison=21582"
-  },
-  {
    "id": "f0762254-279c-4dd6-bdf8-9dbb14b31161",
    "league": "u12",
    "date": "2027-02-06",
@@ -3807,6 +5463,18 @@
    "homeShort": "HCI",
    "awayShort": "KAC",
    "url": "https://www.eishockey.at/game-center/u12/spiel/f0762254-279c-4dd6-bdf8-9dbb14b31161?saison=21582"
+  },
+  {
+   "id": "aeb974cb-18e4-420b-94ef-0f478aae29d0",
+   "league": "u12",
+   "date": "2027-02-06",
+   "time": null,
+   "arenaId": null,
+   "home": "EC Lower Austria Stars",
+   "away": "EC iDM VSV",
+   "homeShort": "LAS",
+   "awayShort": "VSV",
+   "url": "https://www.eishockey.at/game-center/u12/spiel/aeb974cb-18e4-420b-94ef-0f478aae29d0?saison=21582"
   },
   {
    "id": "6c541e83-a81b-481e-beee-a992738d7fd5",
@@ -3845,18 +5513,6 @@
    "url": "https://www.eishockey.at/game-center/u14/spiel/70834f1e-c154-4a60-aa7d-3ed9facb692f?saison=21579"
   },
   {
-   "id": "380910e7-4ccd-4502-80bc-10726faf22c2",
-   "league": "u16",
-   "date": "2027-02-06",
-   "time": null,
-   "arenaId": null,
-   "home": "EV Vienna Capitals",
-   "away": "Black Wings Linz",
-   "homeShort": "VIC",
-   "awayShort": "BWL",
-   "url": "https://www.eishockey.at/game-center/u16/spiel/380910e7-4ccd-4502-80bc-10726faf22c2?saison=21576"
-  },
-  {
    "id": "f0b32bce-5ba3-41c8-8588-ed9fb3484c7a",
    "league": "u16",
    "date": "2027-02-06",
@@ -3869,6 +5525,18 @@
    "url": "https://www.eishockey.at/game-center/u16/spiel/f0b32bce-5ba3-41c8-8588-ed9fb3484c7a?saison=21576"
   },
   {
+   "id": "380910e7-4ccd-4502-80bc-10726faf22c2",
+   "league": "u16",
+   "date": "2027-02-06",
+   "time": null,
+   "arenaId": null,
+   "home": "EV Vienna Capitals",
+   "away": "Black Wings Linz",
+   "homeShort": "VIC",
+   "awayShort": "BWL",
+   "url": "https://www.eishockey.at/game-center/u16/spiel/380910e7-4ccd-4502-80bc-10726faf22c2?saison=21576"
+  },
+  {
    "id": "3a4f3e5a-ea22-4174-b17c-1f9766629fac",
    "league": "u16",
    "date": "2027-02-06",
@@ -3879,6 +5547,30 @@
    "homeShort": "HCI",
    "awayShort": "EAS",
    "url": "https://www.eishockey.at/game-center/u16/spiel/3a4f3e5a-ea22-4174-b17c-1f9766629fac?saison=21576"
+  },
+  {
+   "id": "ceea2979-1970-40f7-8026-3a6a7420a708",
+   "league": "u18",
+   "date": "2027-02-06",
+   "time": null,
+   "arenaId": null,
+   "home": "Budapest Jegkorong Akademia",
+   "away": "DVTK Jegesmedvek Jegkorong Sp.",
+   "homeShort": "BJA",
+   "awayShort": "DJA",
+   "url": "https://www.eishockey.at/game-center/u18/spiel/ceea2979-1970-40f7-8026-3a6a7420a708?saison=21491"
+  },
+  {
+   "id": "3ffb1d86-d422-404c-8a68-e69d92fa6a4d",
+   "league": "u18",
+   "date": "2027-02-06",
+   "time": null,
+   "arenaId": null,
+   "home": "Nordic Hockey Academy",
+   "away": "Ujpesti Jegkorong Akademia",
+   "homeShort": "NHA",
+   "awayShort": "UJA",
+   "url": "https://www.eishockey.at/game-center/u18/spiel/3ffb1d86-d422-404c-8a68-e69d92fa6a4d?saison=21491"
   },
   {
    "id": "4dc3b83e-dd22-4ba4-aa92-a4db442370f9",
@@ -3905,18 +5597,6 @@
    "url": "https://www.eishockey.at/game-center/u18/spiel/bef12aed-355d-489a-94ba-6a04a19a3ba4?saison=21491"
   },
   {
-   "id": "ceea2979-1970-40f7-8026-3a6a7420a708",
-   "league": "u18",
-   "date": "2027-02-06",
-   "time": null,
-   "arenaId": null,
-   "home": "Budapest Jegkorong Akademia",
-   "away": "DVTK Jegesmedvek Jegkorong Sp.",
-   "homeShort": "BJA",
-   "awayShort": "DJA",
-   "url": "https://www.eishockey.at/game-center/u18/spiel/ceea2979-1970-40f7-8026-3a6a7420a708?saison=21491"
-  },
-  {
    "id": "0d119dc9-eccc-48ac-bbf8-9f1d005dd5c8",
    "league": "u18",
    "date": "2027-02-06",
@@ -3939,30 +5619,6 @@
    "homeShort": "FEHA19",
    "awayShort": "VAS",
    "url": "https://www.eishockey.at/game-center/u18/spiel/cb3a7be5-c89b-485b-9f25-81d2e827455c?saison=21491"
-  },
-  {
-   "id": "3ffb1d86-d422-404c-8a68-e69d92fa6a4d",
-   "league": "u18",
-   "date": "2027-02-06",
-   "time": null,
-   "arenaId": null,
-   "home": "Nordic Hockey Academy",
-   "away": "Ujpesti Jegkorong Akademia",
-   "homeShort": "NHA",
-   "awayShort": "UJA",
-   "url": "https://www.eishockey.at/game-center/u18/spiel/3ffb1d86-d422-404c-8a68-e69d92fa6a4d?saison=21491"
-  },
-  {
-   "id": "14c92d8e-dadd-4a07-be47-be70fffd92bd",
-   "league": "u20",
-   "date": "2027-02-06",
-   "time": null,
-   "arenaId": null,
-   "home": "Alps Ice Academy",
-   "away": "Ujpesti Jegkorong Akademia",
-   "homeShort": "AIA",
-   "awayShort": "UJA",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/14c92d8e-dadd-4a07-be47-be70fffd92bd?saison=21488"
   },
   {
    "id": "cc407760-024d-4f00-9746-eea8cfc87acc",
@@ -3989,30 +5645,6 @@
    "url": "https://www.eishockey.at/game-center/u20/spiel/4e830bb8-ce42-4e33-954c-e6f43c62e1ad?saison=21488"
   },
   {
-   "id": "09e30cce-70b4-48e5-b78f-24870c289fd0",
-   "league": "u20",
-   "date": "2027-02-06",
-   "time": null,
-   "arenaId": null,
-   "home": "EC Red Bull Salzburg",
-   "away": "Vasas SC",
-   "homeShort": "RBS",
-   "awayShort": "VAS",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/09e30cce-70b4-48e5-b78f-24870c289fd0?saison=21488"
-  },
-  {
-   "id": "bf442684-944c-43a3-9fa4-4ddf301ddc78",
-   "league": "u20",
-   "date": "2027-02-06",
-   "time": null,
-   "arenaId": null,
-   "home": "Icehawks Hockey Club",
-   "away": "EV Vienna Capitals",
-   "homeShort": "IHC",
-   "awayShort": "VIC",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/bf442684-944c-43a3-9fa4-4ddf301ddc78?saison=21488"
-  },
-  {
    "id": "94ba4b61-b3bf-46e3-8408-129f8e180108",
    "league": "u20",
    "date": "2027-02-06",
@@ -4023,6 +5655,30 @@
    "homeShort": "OHA",
    "awayShort": "FEHA19",
    "url": "https://www.eishockey.at/game-center/u20/spiel/94ba4b61-b3bf-46e3-8408-129f8e180108?saison=21488"
+  },
+  {
+   "id": "14c92d8e-dadd-4a07-be47-be70fffd92bd",
+   "league": "u20",
+   "date": "2027-02-06",
+   "time": null,
+   "arenaId": null,
+   "home": "Alps Ice Academy",
+   "away": "Ujpesti Jegkorong Akademia",
+   "homeShort": "AIA",
+   "awayShort": "UJA",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/14c92d8e-dadd-4a07-be47-be70fffd92bd?saison=21488"
+  },
+  {
+   "id": "09e30cce-70b4-48e5-b78f-24870c289fd0",
+   "league": "u20",
+   "date": "2027-02-06",
+   "time": null,
+   "arenaId": null,
+   "home": "EC Red Bull Salzburg",
+   "away": "Vasas SC",
+   "homeShort": "RBS",
+   "awayShort": "VAS",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/09e30cce-70b4-48e5-b78f-24870c289fd0?saison=21488"
   },
   {
    "id": "e4e6c103-f369-4e3a-a432-0d1fc421acc7",
@@ -4061,6 +5717,54 @@
    "url": "https://www.eishockey.at/game-center/u20/spiel/94c7290a-dfc1-42ff-94ab-5b50997de655?saison=21488"
   },
   {
+   "id": "icehl-8497",
+   "league": "ice",
+   "date": "2027-02-07",
+   "time": "17:30",
+   "arenaId": "villach-stadthalle",
+   "home": "EC iDM Wärmepumpen VSV",
+   "away": "HC Falkensteiner Pustertal",
+   "homeShort": "VSV",
+   "awayShort": "HCP",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8497?saison=2026"
+  },
+  {
+   "id": "icehl-8498",
+   "league": "ice",
+   "date": "2027-02-07",
+   "time": "17:30",
+   "arenaId": "klagenfurt-heidi-horten-arena",
+   "home": "EC-KAC",
+   "away": "EC Red Bull Salzburg",
+   "homeShort": "KAC",
+   "awayShort": "RBS",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8498?saison=2026"
+  },
+  {
+   "id": "icehl-8499",
+   "league": "ice",
+   "date": "2027-02-07",
+   "time": "17:30",
+   "arenaId": "innsbruck-tiwag-arena",
+   "home": "HC TIWAG Innsbruck - Die Haie",
+   "away": "Moser Medical Graz99ers",
+   "homeShort": "HCI",
+   "awayShort": "G99",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8499?saison=2026"
+  },
+  {
+   "id": "icehl-8500",
+   "league": "ice",
+   "date": "2027-02-07",
+   "time": "17:30",
+   "arenaId": "wien-neuro-io-arena-haupthalle",
+   "home": "Vienna Capitals",
+   "away": "Pioneers Vorarlberg",
+   "homeShort": "VIC",
+   "awayShort": "PIV",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8500?saison=2026"
+  },
+  {
    "id": "14a2a1ba-14cf-4bd8-bf8d-a92aaecc0ac9",
    "league": "debl",
    "date": "2027-02-07",
@@ -4085,18 +5789,6 @@
    "url": "https://www.eishockey.at/game-center/debl/spiel/386af28d-f856-4182-b95c-e773b8998958?saison=22297"
   },
   {
-   "id": "33e9bfc4-e07b-4a49-b17b-4e87fa3150a2",
-   "league": "u12",
-   "date": "2027-02-07",
-   "time": null,
-   "arenaId": null,
-   "home": "EAC Junior Capitals",
-   "away": "EC iDM VSV",
-   "homeShort": "EAC",
-   "awayShort": "VSV",
-   "url": "https://www.eishockey.at/game-center/u12/spiel/33e9bfc4-e07b-4a49-b17b-4e87fa3150a2?saison=21582"
-  },
-  {
    "id": "41246645-a542-475d-8b0c-77feef6c1c3b",
    "league": "u12",
    "date": "2027-02-07",
@@ -4107,6 +5799,18 @@
    "homeShort": "RBS",
    "awayShort": "KAC",
    "url": "https://www.eishockey.at/game-center/u12/spiel/41246645-a542-475d-8b0c-77feef6c1c3b?saison=21582"
+  },
+  {
+   "id": "33e9bfc4-e07b-4a49-b17b-4e87fa3150a2",
+   "league": "u12",
+   "date": "2027-02-07",
+   "time": null,
+   "arenaId": null,
+   "home": "EAC Junior Capitals",
+   "away": "EC iDM VSV",
+   "homeShort": "EAC",
+   "awayShort": "VSV",
+   "url": "https://www.eishockey.at/game-center/u12/spiel/33e9bfc4-e07b-4a49-b17b-4e87fa3150a2?saison=21582"
   },
   {
    "id": "92133064-383c-48ee-9c75-92b05d4508c1",
@@ -4133,6 +5837,18 @@
    "url": "https://www.eishockey.at/game-center/u14/spiel/e5518453-106b-4750-8fe5-561154107541?saison=21579"
   },
   {
+   "id": "84a4a330-b1de-40d3-a249-c4bb5e60132d",
+   "league": "u16",
+   "date": "2027-02-07",
+   "time": null,
+   "arenaId": null,
+   "home": "EC Red Bull Salzburg",
+   "away": "EC iDM VSV",
+   "homeShort": "RBS",
+   "awayShort": "VSV",
+   "url": "https://www.eishockey.at/game-center/u16/spiel/84a4a330-b1de-40d3-a249-c4bb5e60132d?saison=21576"
+  },
+  {
    "id": "cfc085e9-2594-402c-9eca-047218738721",
    "league": "u16",
    "date": "2027-02-07",
@@ -4145,16 +5861,28 @@
    "url": "https://www.eishockey.at/game-center/u16/spiel/cfc085e9-2594-402c-9eca-047218738721?saison=21576"
   },
   {
-   "id": "84a4a330-b1de-40d3-a249-c4bb5e60132d",
-   "league": "u16",
+   "id": "29588c5e-e1fa-4ed9-87f7-8ca69cbdbf04",
+   "league": "u18",
+   "date": "2027-02-07",
+   "time": null,
+   "arenaId": null,
+   "home": "Eishockey Akademie Steiermark",
+   "away": "Ujpesti Jegkorong Akademia",
+   "homeShort": "EAS",
+   "awayShort": "UJA",
+   "url": "https://www.eishockey.at/game-center/u18/spiel/29588c5e-e1fa-4ed9-87f7-8ca69cbdbf04?saison=21491"
+  },
+  {
+   "id": "c4ba913f-7b41-492a-9a39-2165baa53610",
+   "league": "u18",
    "date": "2027-02-07",
    "time": null,
    "arenaId": null,
    "home": "EC Red Bull Salzburg",
-   "away": "EC iDM VSV",
+   "away": "ELZ Vorarlberg",
    "homeShort": "RBS",
-   "awayShort": "VSV",
-   "url": "https://www.eishockey.at/game-center/u16/spiel/84a4a330-b1de-40d3-a249-c4bb5e60132d?saison=21576"
+   "awayShort": "ELZV",
+   "url": "https://www.eishockey.at/game-center/u18/spiel/c4ba913f-7b41-492a-9a39-2165baa53610?saison=21491"
   },
   {
    "id": "f9a3e2a8-16b9-4d7a-8c44-23c0625ddc03",
@@ -4193,30 +5921,6 @@
    "url": "https://www.eishockey.at/game-center/u18/spiel/4db315bc-e207-41e6-9fc0-bd3676ec8a26?saison=21491"
   },
   {
-   "id": "c4ba913f-7b41-492a-9a39-2165baa53610",
-   "league": "u18",
-   "date": "2027-02-07",
-   "time": null,
-   "arenaId": null,
-   "home": "EC Red Bull Salzburg",
-   "away": "ELZ Vorarlberg",
-   "homeShort": "RBS",
-   "awayShort": "ELZV",
-   "url": "https://www.eishockey.at/game-center/u18/spiel/c4ba913f-7b41-492a-9a39-2165baa53610?saison=21491"
-  },
-  {
-   "id": "29588c5e-e1fa-4ed9-87f7-8ca69cbdbf04",
-   "league": "u18",
-   "date": "2027-02-07",
-   "time": null,
-   "arenaId": null,
-   "home": "Eishockey Akademie Steiermark",
-   "away": "Ujpesti Jegkorong Akademia",
-   "homeShort": "EAS",
-   "awayShort": "UJA",
-   "url": "https://www.eishockey.at/game-center/u18/spiel/29588c5e-e1fa-4ed9-87f7-8ca69cbdbf04?saison=21491"
-  },
-  {
    "id": "c1901c35-a08a-40a2-a9b6-ed2334ed938f",
    "league": "u20",
    "date": "2027-02-07",
@@ -4229,16 +5933,16 @@
    "url": "https://www.eishockey.at/game-center/u20/spiel/c1901c35-a08a-40a2-a9b6-ed2334ed938f?saison=21488"
   },
   {
-   "id": "53eb6d4f-d1b3-4622-bb25-6d7041bffc1a",
+   "id": "13827636-c55d-45f1-a527-0f54daf7aa18",
    "league": "u20",
    "date": "2027-02-07",
    "time": null,
    "arenaId": null,
-   "home": "EC IDM VSV",
-   "away": "Budapest Jegkorong Akademia",
-   "homeShort": "VSV",
-   "awayShort": "BJA",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/53eb6d4f-d1b3-4622-bb25-6d7041bffc1a?saison=21488"
+   "home": "HC TIWAG Innsbruck - Die Haie",
+   "away": "Ujpesti Jegkorong Akademia",
+   "homeShort": "HCI",
+   "awayShort": "UJA",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/13827636-c55d-45f1-a527-0f54daf7aa18?saison=21488"
   },
   {
    "id": "43bd009d-f91e-40c8-a846-5ab785f10344",
@@ -4253,16 +5957,16 @@
    "url": "https://www.eishockey.at/game-center/u20/spiel/43bd009d-f91e-40c8-a846-5ab785f10344?saison=21488"
   },
   {
-   "id": "13827636-c55d-45f1-a527-0f54daf7aa18",
+   "id": "53eb6d4f-d1b3-4622-bb25-6d7041bffc1a",
    "league": "u20",
    "date": "2027-02-07",
    "time": null,
    "arenaId": null,
-   "home": "HC TIWAG Innsbruck - Die Haie",
-   "away": "Ujpesti Jegkorong Akademia",
-   "homeShort": "HCI",
-   "awayShort": "UJA",
-   "url": "https://www.eishockey.at/game-center/u20/spiel/13827636-c55d-45f1-a527-0f54daf7aa18?saison=21488"
+   "home": "EC IDM VSV",
+   "away": "Budapest Jegkorong Akademia",
+   "homeShort": "VSV",
+   "awayShort": "BJA",
+   "url": "https://www.eishockey.at/game-center/u20/spiel/53eb6d4f-d1b3-4622-bb25-6d7041bffc1a?saison=21488"
   },
   {
    "id": "9083c360-7598-4517-bf88-6a91fdc34f8e",
@@ -4397,6 +6101,78 @@
    "url": "https://www.eishockey.at/game-center/u14/spiel/e97fd878-3245-49ca-a260-702a7b024a12?saison=21579"
   },
   {
+   "id": "icehl-8502",
+   "league": "ice",
+   "date": "2027-02-17",
+   "time": "19:00",
+   "arenaId": "wien-neuro-io-arena-haupthalle",
+   "home": "Vienna Capitals",
+   "away": "EC iDM Wärmepumpen VSV",
+   "homeShort": "VIC",
+   "awayShort": "VSV",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8502?saison=2026"
+  },
+  {
+   "id": "icehl-8503",
+   "league": "ice",
+   "date": "2027-02-17",
+   "time": "19:30",
+   "arenaId": "feldkirch-vorarlberghalle",
+   "home": "Pioneers Vorarlberg",
+   "away": "FTC-Telekom",
+   "homeShort": "PIV",
+   "awayShort": "FTC",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8503?saison=2026"
+  },
+  {
+   "id": "icehl-8504",
+   "league": "ice",
+   "date": "2027-02-19",
+   "time": "18:30",
+   "arenaId": "graz-merkur-eisstadion-halle-a",
+   "home": "Moser Medical Graz99ers",
+   "away": "Hydro Fehervar AV 19",
+   "homeShort": "G99",
+   "awayShort": "AVS",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8504?saison=2026"
+  },
+  {
+   "id": "icehl-8505",
+   "league": "ice",
+   "date": "2027-02-19",
+   "time": "19:15",
+   "arenaId": "klagenfurt-heidi-horten-arena",
+   "home": "EC-KAC",
+   "away": "HC TIWAG Innsbruck - Die Haie",
+   "homeShort": "KAC",
+   "awayShort": "HCI",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8505?saison=2026"
+  },
+  {
+   "id": "icehl-8507",
+   "league": "ice",
+   "date": "2027-02-19",
+   "time": "19:15",
+   "arenaId": "linz-linz-ag-eisarena-a",
+   "home": "Steinbach Black Wings Linz",
+   "away": "FTC-Telekom",
+   "homeShort": "BWL",
+   "awayShort": "FTC",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8507?saison=2026"
+  },
+  {
+   "id": "icehl-8508",
+   "league": "ice",
+   "date": "2027-02-19",
+   "time": "19:30",
+   "arenaId": "feldkirch-vorarlberghalle",
+   "home": "Pioneers Vorarlberg",
+   "away": "EC Red Bull Salzburg",
+   "homeShort": "PIV",
+   "awayShort": "RBS",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8508?saison=2026"
+  },
+  {
    "id": "910bdd7b-59a6-4eea-a20a-432cb529bd93",
    "league": "debl",
    "date": "2027-02-19",
@@ -4421,16 +6197,16 @@
    "url": "https://www.eishockey.at/game-center/u14/spiel/3245ed1b-f609-4ffc-b303-7d3ce7ce33b5?saison=21579"
   },
   {
-   "id": "3c5a56ae-0627-4a93-bc5e-51c214d9d189",
-   "league": "debl",
+   "id": "37ef0640-833f-4bba-b365-c08613d0d1e2",
+   "league": "u16",
    "date": "2027-02-20",
-   "time": null,
-   "arenaId": null,
-   "home": "Ferencvarosi Torna Club",
-   "away": "Hokiklub Budapest II",
-   "homeShort": "FTC",
-   "awayShort": "HKB",
-   "url": "https://www.eishockey.at/game-center/debl/spiel/3c5a56ae-0627-4a93-bc5e-51c214d9d189?saison=22297"
+   "time": "13:30",
+   "arenaId": "graz-merkur-eisstadion-halle-a",
+   "home": "Eishockey Akademie Steiermark",
+   "away": "EV Vienna Capitals",
+   "homeShort": "EAS",
+   "awayShort": "VIC",
+   "url": "https://www.eishockey.at/game-center/u16/spiel/37ef0640-833f-4bba-b365-c08613d0d1e2?saison=21576"
   },
   {
    "id": "92de122e-41bb-498b-91a9-5659cf1cdd94",
@@ -4443,6 +6219,18 @@
    "homeShort": "RPV",
    "awayShort": "HKM",
    "url": "https://www.eishockey.at/game-center/debl/spiel/92de122e-41bb-498b-91a9-5659cf1cdd94?saison=22297"
+  },
+  {
+   "id": "3c5a56ae-0627-4a93-bc5e-51c214d9d189",
+   "league": "debl",
+   "date": "2027-02-20",
+   "time": null,
+   "arenaId": null,
+   "home": "Ferencvarosi Torna Club",
+   "away": "Hokiklub Budapest II",
+   "homeShort": "FTC",
+   "awayShort": "HKB",
+   "url": "https://www.eishockey.at/game-center/debl/spiel/3c5a56ae-0627-4a93-bc5e-51c214d9d189?saison=22297"
   },
   {
    "id": "f47b346c-5a43-42aa-a7ce-78d79477eb3d",
@@ -4469,6 +6257,18 @@
    "url": "https://www.eishockey.at/game-center/debl2/spiel/4180d732-19c4-41d4-b57c-91374a391715?saison=22326"
   },
   {
+   "id": "ad4dd409-c53a-45c3-9146-8752393106cb",
+   "league": "u12",
+   "date": "2027-02-20",
+   "time": null,
+   "arenaId": null,
+   "home": "EC Lower Austria Stars",
+   "away": "HC TIWAG Innsbruck",
+   "homeShort": "LAS",
+   "awayShort": "HCI",
+   "url": "https://www.eishockey.at/game-center/u12/spiel/ad4dd409-c53a-45c3-9146-8752393106cb?saison=21582"
+  },
+  {
    "id": "3fe8a3a8-0c26-447f-ab4e-4262c9426ad8",
    "league": "u12",
    "date": "2027-02-20",
@@ -4493,18 +6293,6 @@
    "url": "https://www.eishockey.at/game-center/u12/spiel/85b2fc5a-e9b7-475e-b5d0-03c01a0322be?saison=21582"
   },
   {
-   "id": "ad4dd409-c53a-45c3-9146-8752393106cb",
-   "league": "u12",
-   "date": "2027-02-20",
-   "time": null,
-   "arenaId": null,
-   "home": "EC Lower Austria Stars",
-   "away": "HC TIWAG Innsbruck",
-   "homeShort": "LAS",
-   "awayShort": "HCI",
-   "url": "https://www.eishockey.at/game-center/u12/spiel/ad4dd409-c53a-45c3-9146-8752393106cb?saison=21582"
-  },
-  {
    "id": "3461c3c4-c075-46d8-998a-4c3b0323cd18",
    "league": "u14",
    "date": "2027-02-20",
@@ -4515,18 +6303,6 @@
    "homeShort": "HCI",
    "awayShort": "BWL",
    "url": "https://www.eishockey.at/game-center/u14/spiel/3461c3c4-c075-46d8-998a-4c3b0323cd18?saison=21579"
-  },
-  {
-   "id": "1ac3e992-a2d8-4306-ac84-e68b1d91e05c",
-   "league": "u14",
-   "date": "2027-02-20",
-   "time": null,
-   "arenaId": null,
-   "home": "EC Lower Austria Stars",
-   "away": "EAC Junior Capitals",
-   "homeShort": "LAS",
-   "awayShort": "EAC",
-   "url": "https://www.eishockey.at/game-center/u14/spiel/1ac3e992-a2d8-4306-ac84-e68b1d91e05c?saison=21579"
   },
   {
    "id": "bf206a52-6de9-4058-9c3f-200b18cae900",
@@ -4541,16 +6317,16 @@
    "url": "https://www.eishockey.at/game-center/u14/spiel/bf206a52-6de9-4058-9c3f-200b18cae900?saison=21579"
   },
   {
-   "id": "015688cd-e3cc-4d0b-880b-a02cb806fcb0",
-   "league": "u16",
+   "id": "1ac3e992-a2d8-4306-ac84-e68b1d91e05c",
+   "league": "u14",
    "date": "2027-02-20",
    "time": null,
-   "arenaId": "villach-stadthalle",
-   "home": "EC iDM VSV",
-   "away": "EC-KAC",
-   "homeShort": "VSV",
-   "awayShort": "KAC",
-   "url": "https://www.eishockey.at/game-center/u16/spiel/015688cd-e3cc-4d0b-880b-a02cb806fcb0?saison=21576"
+   "arenaId": null,
+   "home": "EC Lower Austria Stars",
+   "away": "EAC Junior Capitals",
+   "homeShort": "LAS",
+   "awayShort": "EAC",
+   "url": "https://www.eishockey.at/game-center/u14/spiel/1ac3e992-a2d8-4306-ac84-e68b1d91e05c?saison=21579"
   },
   {
    "id": "74e0426f-01e1-4cbc-97da-eb26714a5c4a",
@@ -4565,16 +6341,16 @@
    "url": "https://www.eishockey.at/game-center/u16/spiel/74e0426f-01e1-4cbc-97da-eb26714a5c4a?saison=21576"
   },
   {
-   "id": "37ef0640-833f-4bba-b365-c08613d0d1e2",
+   "id": "015688cd-e3cc-4d0b-880b-a02cb806fcb0",
    "league": "u16",
    "date": "2027-02-20",
    "time": null,
-   "arenaId": "graz-merkur-eisstadion-halle-a",
-   "home": "Eishockey Akademie Steiermark",
-   "away": "EV Vienna Capitals",
-   "homeShort": "EAS",
-   "awayShort": "VIC",
-   "url": "https://www.eishockey.at/game-center/u16/spiel/37ef0640-833f-4bba-b365-c08613d0d1e2?saison=21576"
+   "arenaId": "villach-stadthalle",
+   "home": "EC iDM VSV",
+   "away": "EC-KAC",
+   "homeShort": "VSV",
+   "awayShort": "KAC",
+   "url": "https://www.eishockey.at/game-center/u16/spiel/015688cd-e3cc-4d0b-880b-a02cb806fcb0?saison=21576"
   },
   {
    "id": "5e593d9c-0763-44cd-8596-7334cd340e91",
@@ -4587,6 +6363,30 @@
    "homeShort": "99H",
    "awayShort": "ICE",
    "url": "https://www.eishockey.at/game-center/debl2/spiel/5e593d9c-0763-44cd-8596-7334cd340e91?saison=22326"
+  },
+  {
+   "id": "icehl-8512",
+   "league": "ice",
+   "date": "2027-02-21",
+   "time": "15:00",
+   "arenaId": "salzburg-volksgarten-eisarena",
+   "home": "EC Red Bull Salzburg",
+   "away": "HCB Südtirol Alperia",
+   "homeShort": "RBS",
+   "awayShort": "HCB",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8512?saison=2026"
+  },
+  {
+   "id": "icehl-8516",
+   "league": "ice",
+   "date": "2027-02-21",
+   "time": "17:30",
+   "arenaId": "villach-stadthalle",
+   "home": "EC iDM Wärmepumpen VSV",
+   "away": "Moser Medical Graz99ers",
+   "homeShort": "VSV",
+   "awayShort": "G99",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8516?saison=2026"
   },
   {
    "id": "e3d6b708-0505-4060-b143-5d12d7272a5b",
@@ -4613,18 +6413,6 @@
    "url": "https://www.eishockey.at/game-center/u12/spiel/1039cf54-955d-4ed3-8c90-0062bf5adbc3?saison=21582"
   },
   {
-   "id": "8aeb2750-60d8-442d-8f55-b5d57d1c69cd",
-   "league": "u12",
-   "date": "2027-02-21",
-   "time": null,
-   "arenaId": null,
-   "home": "EC iDM VSV",
-   "away": "HC Ferlach",
-   "homeShort": "VSV",
-   "awayShort": "HCF",
-   "url": "https://www.eishockey.at/game-center/u12/spiel/8aeb2750-60d8-442d-8f55-b5d57d1c69cd?saison=21582"
-  },
-  {
    "id": "b972b705-8673-481d-84b1-1561f260a467",
    "league": "u12",
    "date": "2027-02-21",
@@ -4637,16 +6425,16 @@
    "url": "https://www.eishockey.at/game-center/u12/spiel/b972b705-8673-481d-84b1-1561f260a467?saison=21582"
   },
   {
-   "id": "9d12577d-a608-459f-94b1-4a6e5deb63bc",
-   "league": "u14",
+   "id": "8aeb2750-60d8-442d-8f55-b5d57d1c69cd",
+   "league": "u12",
    "date": "2027-02-21",
    "time": null,
    "arenaId": null,
-   "home": "EC Red Bull Salzburg",
-   "away": "Black Wings Linz",
-   "homeShort": "RBS",
-   "awayShort": "BWL",
-   "url": "https://www.eishockey.at/game-center/u14/spiel/9d12577d-a608-459f-94b1-4a6e5deb63bc?saison=21579"
+   "home": "EC iDM VSV",
+   "away": "HC Ferlach",
+   "homeShort": "VSV",
+   "awayShort": "HCF",
+   "url": "https://www.eishockey.at/game-center/u12/spiel/8aeb2750-60d8-442d-8f55-b5d57d1c69cd?saison=21582"
   },
   {
    "id": "66037bf9-a403-4dd0-8219-ed2ef3d70e3b",
@@ -4673,6 +6461,18 @@
    "url": "https://www.eishockey.at/game-center/u14/spiel/60209dbe-4642-4be5-bab2-f068570fb2ff?saison=21579"
   },
   {
+   "id": "62ceae6b-70c1-4b72-b38f-1e6c23e0559c",
+   "league": "u14",
+   "date": "2027-02-21",
+   "time": null,
+   "arenaId": null,
+   "home": "HC TIWAG Innsbruck",
+   "away": "EK Zeller Eisbären",
+   "homeShort": "HCI",
+   "awayShort": "EKZ",
+   "url": "https://www.eishockey.at/game-center/u14/spiel/62ceae6b-70c1-4b72-b38f-1e6c23e0559c?saison=21579"
+  },
+  {
    "id": "f47dea24-dcbd-4d42-a5cf-1ac1c058b7dc",
    "league": "u14",
    "date": "2027-02-21",
@@ -4685,16 +6485,28 @@
    "url": "https://www.eishockey.at/game-center/u14/spiel/f47dea24-dcbd-4d42-a5cf-1ac1c058b7dc?saison=21579"
   },
   {
-   "id": "62ceae6b-70c1-4b72-b38f-1e6c23e0559c",
+   "id": "9d12577d-a608-459f-94b1-4a6e5deb63bc",
    "league": "u14",
    "date": "2027-02-21",
    "time": null,
    "arenaId": null,
-   "home": "HC TIWAG Innsbruck",
-   "away": "EK Zeller Eisbären",
-   "homeShort": "HCI",
-   "awayShort": "EKZ",
-   "url": "https://www.eishockey.at/game-center/u14/spiel/62ceae6b-70c1-4b72-b38f-1e6c23e0559c?saison=21579"
+   "home": "EC Red Bull Salzburg",
+   "away": "Black Wings Linz",
+   "homeShort": "RBS",
+   "awayShort": "BWL",
+   "url": "https://www.eishockey.at/game-center/u14/spiel/9d12577d-a608-459f-94b1-4a6e5deb63bc?saison=21579"
+  },
+  {
+   "id": "b8279e53-36fa-4058-a220-5c8af53266e0",
+   "league": "u14",
+   "date": "2027-02-22",
+   "time": "17:30",
+   "arenaId": "kapfenberg-stadthalle",
+   "home": "KSV Eishockey Juniors",
+   "away": "EV Zeltweg-Murtal Lions",
+   "homeShort": "KSV",
+   "awayShort": "EVZ",
+   "url": "https://www.eishockey.at/game-center/u14/spiel/b8279e53-36fa-4058-a220-5c8af53266e0?saison=21579"
   },
   {
    "id": "9aef97b4-c7d7-44b0-9738-857c9cc1eca1",
@@ -4709,16 +6521,76 @@
    "url": "https://www.eishockey.at/game-center/debl2/spiel/9aef97b4-c7d7-44b0-9738-857c9cc1eca1?saison=22326"
   },
   {
-   "id": "f0eaf1b9-4f6c-441f-a7cf-aa476061d1c4",
-   "league": "debl",
-   "date": "2027-02-27",
-   "time": null,
-   "arenaId": null,
-   "home": "HDK Maribor",
-   "away": "MAC Marilyn Budapest",
-   "homeShort": "HKM",
-   "awayShort": "MAC",
-   "url": "https://www.eishockey.at/game-center/debl/spiel/f0eaf1b9-4f6c-441f-a7cf-aa476061d1c4?saison=22297"
+   "id": "icehl-8518",
+   "league": "ice",
+   "date": "2027-02-24",
+   "time": "19:15",
+   "arenaId": "villach-stadthalle",
+   "home": "EC iDM Wärmepumpen VSV",
+   "away": "Olimpija Ljubljana",
+   "homeShort": "VSV",
+   "awayShort": "OLL",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8518?saison=2026"
+  },
+  {
+   "id": "icehl-8519",
+   "league": "ice",
+   "date": "2027-02-24",
+   "time": "19:15",
+   "arenaId": "salzburg-volksgarten-eisarena",
+   "home": "EC Red Bull Salzburg",
+   "away": "HC Falkensteiner Pustertal",
+   "homeShort": "RBS",
+   "awayShort": "HCP",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8519?saison=2026"
+  },
+  {
+   "id": "icehl-8520",
+   "league": "ice",
+   "date": "2027-02-24",
+   "time": "19:15",
+   "arenaId": "innsbruck-tiwag-arena",
+   "home": "HC TIWAG Innsbruck - Die Haie",
+   "away": "Milano HC",
+   "homeShort": "HCI",
+   "awayShort": "MHC",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8520?saison=2026"
+  },
+  {
+   "id": "icehl-8522",
+   "league": "ice",
+   "date": "2027-02-24",
+   "time": "19:15",
+   "arenaId": "graz-merkur-eisstadion-halle-a",
+   "home": "Moser Medical Graz99ers",
+   "away": "FTC-Telekom",
+   "homeShort": "G99",
+   "awayShort": "FTC",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8522?saison=2026"
+  },
+  {
+   "id": "icehl-8523",
+   "league": "ice",
+   "date": "2027-02-24",
+   "time": "19:15",
+   "arenaId": "feldkirch-vorarlberghalle",
+   "home": "Pioneers Vorarlberg",
+   "away": "EC-KAC",
+   "homeShort": "PIV",
+   "awayShort": "KAC",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8523?saison=2026"
+  },
+  {
+   "id": "icehl-8524",
+   "league": "ice",
+   "date": "2027-02-24",
+   "time": "19:15",
+   "arenaId": "linz-linz-ag-eisarena-a",
+   "home": "Steinbach Black Wings Linz",
+   "away": "Vienna Capitals",
+   "homeShort": "BWL",
+   "awayShort": "VIC",
+   "url": "https://www.eishockey.at/game-center/ice/spiel/icehl-8524?saison=2026"
   },
   {
    "id": "cbd55b22-0570-4d03-ae22-99b28541efe0",
@@ -4731,6 +6603,30 @@
    "homeShort": "HKB",
    "awayShort": "HKS",
    "url": "https://www.eishockey.at/game-center/debl/spiel/cbd55b22-0570-4d03-ae22-99b28541efe0?saison=22297"
+  },
+  {
+   "id": "f0eaf1b9-4f6c-441f-a7cf-aa476061d1c4",
+   "league": "debl",
+   "date": "2027-02-27",
+   "time": null,
+   "arenaId": null,
+   "home": "HDK Maribor",
+   "away": "MAC Marilyn Budapest",
+   "homeShort": "HKM",
+   "awayShort": "MAC",
+   "url": "https://www.eishockey.at/game-center/debl/spiel/f0eaf1b9-4f6c-441f-a7cf-aa476061d1c4?saison=22297"
+  },
+  {
+   "id": "91ad0a89-0ac3-4606-b41d-6498ac85e97e",
+   "league": "debl",
+   "date": "2027-02-28",
+   "time": null,
+   "arenaId": null,
+   "home": "Sportunion DHC IceCats Linz AG",
+   "away": "Rampage Veszprem",
+   "homeShort": "ICE",
+   "awayShort": "RPV",
+   "url": "https://www.eishockey.at/game-center/debl/spiel/91ad0a89-0ac3-4606-b41d-6498ac85e97e?saison=22297"
   },
   {
    "id": "f7ee635f-56cd-42cd-a086-e664b272c832",
@@ -4767,18 +6663,6 @@
    "homeShort": "99H",
    "awayShort": "VLH",
    "url": "https://www.eishockey.at/game-center/debl/spiel/1c0cd6ab-ca3c-4c2c-81dd-ab01ef3f2387?saison=22297"
-  },
-  {
-   "id": "91ad0a89-0ac3-4606-b41d-6498ac85e97e",
-   "league": "debl",
-   "date": "2027-02-28",
-   "time": null,
-   "arenaId": null,
-   "home": "Sportunion DHC IceCats Linz AG",
-   "away": "Rampage Veszprem",
-   "homeShort": "ICE",
-   "awayShort": "RPV",
-   "url": "https://www.eishockey.at/game-center/debl/spiel/91ad0a89-0ac3-4606-b41d-6498ac85e97e?saison=22297"
   }
  ]
 }
