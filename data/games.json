@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T08:38:59.428Z",
+ "generatedAt": "2026-12-17T10:56:00.989Z",
  "season": "2026-27",
  "leagues": [
   {
@@ -2985,7 +2985,7 @@
    "league": "u16",
    "date": "2027-01-16",
    "time": null,
-   "arenaId": null,
+   "arenaId": "klagenfurt-heidi-horten-arena",
    "home": "EC-KAC",
    "away": "EC iDM VSV",
    "homeShort": "KAC",
